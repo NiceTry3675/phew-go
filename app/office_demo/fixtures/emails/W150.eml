@@ -1,0 +1,17 @@
+From: =?utf-8?b?7ZWc7KeA7Zi4?= <jiho@skala.example>
+To: =?utf-8?b?7KCV7IiY7KeE?= <sujin@skala.example>, =?utf-8?b?7KCV7ZWY64qY?= <haneul@skala.example>
+Subject: Re: Orbit =?utf-8?b?7J6l67mEIOykgOu5hOyZgCDqs4TsoJUg7KSA67mE7J2YIOyxheyehCDqtazrtoQ=?=
+Date: Mon, 16 Nov 2026 11:56:00 +0900
+Message-ID: <w150@mail.skala.example>
+X-Synthetic-Data: true
+In-Reply-To: <w149@mail.skala.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+요청, 확인 중, 준비 중, 준비 완료를 상태값으로 사용하겠습니다. 장비와 도구는 각각 상태를 표시하고 요청을 되돌릴 때 사유를 남기겠습니다.
+팀장 조회는 팀 범위를 서버에서 확인하는 방식으로 구현합니다. 자유 서술 메모를 상태 로그에 그대로 기록하지 않겠습니다.
+
+관련 현재 문서: DOC-OR01, DOC-OR02, DOC-OR03
+
+[가상 업무 기록]

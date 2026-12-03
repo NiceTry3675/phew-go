@@ -1,0 +1,15 @@
+From: =?utf-8?b?7JWI7Jyg7KeE?= <yujin@skala.example>
+To: =?utf-8?b?67CV66+87KSA?= <minjun@skala.example>, =?utf-8?b?7KCV7ZWY64qY?= <haneul@skala.example>
+Subject: =?utf-8?b?6rOg6rCd67OEIOyjvOusuCDsobDtmowg7KGw6rG0IOqygO2GoA==?=
+Date: Tue, 17 Nov 2026 11:14:00 +0900
+Message-ID: <w004@mail.skala.example>
+X-Synthetic-Data: true
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+주문 조회에서 고객 범위를 화면 필터에만 의존하지 않는지 확인 부탁드립니다. 목록과 상세 모두 서버에서 확인해야 합니다.
+
+관련 현재 문서: DOC-AT01, DOC-AT03
+
+[가상 업무 기록]

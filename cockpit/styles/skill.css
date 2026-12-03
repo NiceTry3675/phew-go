@@ -1,0 +1,45 @@
+/* 스킬 만들기와 저장소 파일 미리보기 */
+.skill-layout { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap: 24px; align-items: start; }
+.skill-editor, .skill-preview { display: grid; grid-auto-rows: max-content; align-content: start; gap: 16px; min-width: 0; }
+.skill-import, .skill-actions, .skill-selects { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.skill-selects > * { flex: 1; min-width: 160px; }
+.skill-preview { position: sticky; top: 0; }
+.skill-preview pre, .repo-preview pre { white-space: pre-wrap; overflow-wrap: anywhere; overflow: auto; max-height: 400px; padding: 16px; border: 1px solid var(--border); border-radius: 12px; font-size: var(--fs-sm); background: var(--bg); }
+.skill-catalog { list-style: none; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; min-width: 0; }
+.skill-catalog .btn { width: 100%; height: auto; min-height: 56px; padding: 12px; justify-content: start; align-items: start; text-align: left; white-space: normal; overflow-wrap: anywhere; line-height: 1.5; }
+.skill-catalog .btn > span { min-width: 0; }
+.skill-catalog .btn > .i { flex: none; margin-top: 3px; }
+.skill-actions .btn { height: auto; min-height: 36px; max-width: 100%; padding-block: 8px; white-space: normal; overflow-wrap: anywhere; }
+.skill-catalog small { display: block; font-size: var(--fs-xs); color: var(--text-secondary); }
+.skill-error { padding: 12px; border: 1px solid var(--danger); color: var(--danger); border-radius: 8px; }
+.repo-layout { display: grid; grid-template-columns: minmax(160px, 1fr) minmax(0, 2fr); gap: 16px; }
+.repo-tree { list-style: none; padding: 0; max-height: 320px; overflow: auto; }
+.repo-tree button { text-align: left; overflow-wrap: anywhere; width: 100%; padding: 8px; }
+.repo-tree [aria-pressed="true"] { background: var(--bg); font-weight: 600; }
+.repo-preview { min-width: 0; }
+@media (max-width: 900px) { .skill-layout, .repo-layout { grid-template-columns: minmax(0, 1fr); } .skill-preview { position: static; } }
+
+.source-code { overflow: auto; max-height: 320px; white-space: pre-wrap; overflow-wrap: anywhere; font-size: var(--fs-sm); }
+.pop.src-pop { max-height: calc(100dvh - 16px); overflow-y: auto; overscroll-behavior: contain; }
+.pop.file-pop { width: min(580px, calc(100vw - 16px)); }
+.source-diff { margin-top: 12px; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+.diff-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 10px 12px; background: var(--bg); font-size: var(--fs-xs); }
+.diff-head b { margin-right: auto; }
+.diff-stat { font-variant-numeric: tabular-nums; font-weight: 600; }
+.diff-stat[data-kind="remove"] { color: var(--danger); }
+.diff-stat[data-kind="add"] { color: var(--success); }
+.diff-legend { padding: 6px 12px; border-top: 1px solid var(--border); font-size: var(--fs-xs); color: var(--text-secondary); }
+.diff-code { max-height: 320px; overflow: auto; padding-block: 4px; font: 12px/1.8 ui-monospace, SFMono-Regular, Consolas, monospace; }
+.diff-line { display: grid; grid-template-columns: 28px 28px 20px minmax(0, 1fr); padding: 2px 8px 2px 0; }
+.diff-line[data-kind="remove"] { background: color-mix(in srgb, var(--danger) 12%, var(--bg-raised)); }
+.diff-line[data-kind="add"] { background: color-mix(in srgb, var(--success) 14%, var(--bg-raised)); }
+.diff-num { color: var(--text-secondary); text-align: right; user-select: none; padding-right: 6px; font-variant-numeric: tabular-nums; }
+.diff-sign { text-align: center; font-weight: 700; user-select: none; }
+.diff-line code { font: inherit; white-space: pre-wrap; overflow-wrap: anywhere; min-width: 0; }
+.skill-editor { padding-right: 4px; }
+.skill-actions { background: var(--bg); padding: 12px 0; }
+.srcgrp summary { grid-template-columns: 20px minmax(0, 1fr) auto auto 40px 16px; }
+.source-view { display: inline-flex; align-items: center; gap: 8px; color: var(--accent); font-size: var(--fs-sm); font-weight: var(--fw-medium); }
+.source-files { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 8px; padding: 0 0 12px 28px; }
+.source-files .chip { white-space: normal; text-align: left; overflow-wrap: anywhere; }
+@media (max-width: 720px) { .srcgrp summary { grid-template-columns: 20px minmax(0, 1fr) auto 16px; } .srcgrp summary > .badge { display: none; } .source-files { padding-left: 0; } }

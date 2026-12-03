@@ -1,0 +1,11 @@
+{
+  "version": "eval-20261126",
+  "documentCount": 60,
+  "tableDocumentCount": 8,
+  "rules": [
+    "keep_source",
+    "preserve_merged_cell_context",
+    "include_version_and_acl"
+  ],
+  "tableProcessing": "8개 문서 재처리 완료"
+}

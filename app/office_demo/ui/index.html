@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>스칼라 / 조직과 업무</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="common.css" />
+    <link rel="stylesheet" href="library.css" />
+    <link rel="stylesheet" href="hierarchy.css" />
+    <link rel="stylesheet" href="api-boot.css" />
+    <script type="module" src="api-boot.js" data-page="library"></script>
+  </head>
+  <body class="library">
+    <header class="l-header">
+      <a class="l-brand" href="index.html"><span class="l-symbol">P</span>Phew, Go! <span>시연 워크스페이스</span></a>
+      <nav class="app-links">
+        <a role="button" href="files.html">PC 파일 ↗</a><a role="button" href="gmail.html">메일 ↗</a
+        ><a role="button" href="slack.html">Slack ↗</a><a role="button" href="portal.html">업무포털 ↗</a>
+      </nav>
+    </header>
+    <main>
+      <div class="l-heading">
+        <div>
+          <p class="l-kicker">SKALA / FICTIONAL COMPANY</p>
+          <h1>스칼라</h1>
+          <p class="l-subtitle">12개 부서 / 내부 31명과 외부 협업 4명 / 8개 프로젝트</p>
+        </div>
+        <span class="l-synthetic">합성 시연 데이터</span>
+      </div>
+      <nav class="l-tabs" aria-label="자료 탐색">
+        <button data-view="org" class="active">조직도</button><button data-view="network">업무 관계도</button
+        ><button data-view="projects">프로젝트</button><button data-view="documents">문서 <small>41</small></button>
+      </nav>
+      <section id="l-content"></section>
+      <footer class="l-footer">
+        SK AX의 공개 직무 / 사업을 참고한 가상 회사입니다. 실제 조직 / 직원 / 내부 문서가 아닙니다.<a
+          href="research/공식근거.md"
+          >공식 근거 기록 ↗</a
+        >
+      </footer>
+    </main>
+  </body>
+</html>

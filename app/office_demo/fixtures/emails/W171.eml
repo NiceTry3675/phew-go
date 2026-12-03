@@ -1,0 +1,18 @@
+From: =?utf-8?b?7ISc7KeA7JuQ?= <jiwon@skala.example>
+To: =?utf-8?b?7ZWc7KeA7Zi4?= <jiho@skala.example>, =?utf-8?b?67CV66+87KSA?= <minjun@skala.example>
+Cc: =?utf-8?b?7KCV7ZWY64qY?= <haneul@skala.example>
+Subject: Re: =?utf-8?b?7KO866y4IOuqqeuhnSDrp4jsp4Drp4kg7Y6Y7J207KeA7JmAIDDqsbQg7ZGc7IucIO2ZleyduA==?=
+Date: Tue, 24 Nov 2026 13:10:00 +0900
+Message-ID: <w171@mail.skala.example>
+X-Synthetic-Data: true
+In-Reply-To: <w170@mail.skala.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+페이지 1에서 20건, 페이지 3에서 1건, 검색 결과 0건, 잘못된 상태값 네 경우로 확인하겠습니다. 화면의 건수 표시는 전체 건수를 기준으로 봅니다.
+필터 변경 후 페이지를 초기화하는 동작과 상세 화면 복귀 시 이전 페이지를 복원하는 동작도 분리해서 기록하겠습니다.
+
+관련 현재 문서: DOC-AT02, DOC-AT03, DOC-AT04
+
+[가상 업무 기록]

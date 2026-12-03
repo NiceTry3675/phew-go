@@ -1,0 +1,57 @@
+// 카드 만들기(extractInput) 평가용 입력과 정답. 메일, 메신저 글, 이름표가 붙은 메모, 번호가 붙은 순서, 파일 한 건.
+// 정답(gold)은 글을 사람이 읽고 붙였다. 엔진 출력을 보고 붙이지 않았다.
+//   due      기한 (ISO 날짜). 글에 기한이 없으면 빈 문자열
+//   people   글에 나온 사람의 id (이름 두 자만 적힌 사람도 넣는다)
+//   files    글에 나온 파일 이름 (올린 파일 자체도 넣는다)
+//   steps    번호가 붙은 순서의 개수
+//   why, caution, faq   그 내용이 글에 있는지
+
+export const extractSet = [
+  { id: 'x01', kind: 'paste', name: '메일: 수수료 조정표 검토 요청',
+    text: '제목: 파트너 B 수수료 조정표 검토 요청\n보낸 사람: 정하은\n12월 9일(수)까지 수수료 조정표를 검토해 주세요.\n첨부: 수수료 조정표.xlsx\n이수아 님도 함께 봐 주세요.',
+    gold: { due: '2026-12-09', people: ['haeun', 'sua'], files: ['수수료 조정표.xlsx'], steps: 0, why: false, caution: false, faq: false } },
+  { id: 'x02', kind: 'paste', name: '메신저: QA 시트 채우기',
+    text: '하린 님, QA 시트 12/3까지 채워 주세요. 실패 항목은 심각도 순으로요.',
+    gold: { due: '2026-12-03', people: ['harin'], files: [], steps: 0, why: false, caution: false, faq: false } },
+  { id: 'x03', kind: 'paste', name: '노하우: 월간 정산 메일',
+    text: '제목: 월간 정산 메일 보내기\n왜: 정산 안내가 늦으면 파트너 문의가 몰려요\n언제: 12월 1일\n누가: 이수아 님\n자료: 정산 시트.xlsx, 수신자 목록.csv\n1. 정산 시트를 PDF로 만들어요\n2. 받는 사람 목록을 지난달과 견줘요\n3. 같으면 보내요\n조심: 목록이 다르면 보내지 않아요\n물으면: 목록이 다르면 어떻게 하나요?\n답: 멈추고 이수아 님에게 넘겨요',
+    gold: { due: '2026-12-01', people: ['sua'], files: ['정산 시트.xlsx', '수신자 목록.csv'], steps: 3, why: true, caution: true, faq: true } },
+  { id: 'x04', kind: 'paste', name: '메모: 출시 점검 준비',
+    text: '출시 점검 준비\n1) 체크리스트 24개를 확인해요\n2) 결제와 환불을 한 번씩 해 봐요\n3) 결과를 최민재 님에게 알려요\n4) #mobile-release에 올려요\n주의: 결제 실패율이 0.5%를 넘으면 멈춰요',
+    gold: { due: '', people: ['minjae'], files: [], steps: 4, why: false, caution: true, faq: false } },
+  { id: 'x05', kind: 'paste', name: '메일: 연동 규격 확인',
+    text: '제목: 연동 규격 확인 부탁드립니다\n보낸 사람: 파트너 B 담당자\n날짜: 11월 25일\n오픈 뒤 영수증 재발송 규격이 바뀌는지 12월 5일(토)까지 알려 주시면 감사하겠습니다.\n박도윤 님께 전달 부탁드립니다.',
+    gold: { due: '2026-12-05', people: ['partnerb', 'doyun'], files: [], steps: 0, why: false, caution: false, faq: false } },
+  { id: 'x06', kind: 'paste', name: '메모: 4.2 출시 기준',
+    text: '모바일 4.2 출시 기준 메모\n4.1 때는 결제 실패율이 0.5%를 넘으면 출시를 미뤘어요.\n이번에도 같은 기준인지 최민재 님에게 확인이 필요해요.',
+    gold: { due: '', people: ['minjae'], files: [], steps: 0, why: false, caution: false, faq: false } },
+  { id: 'x07', kind: 'paste', name: '메모: 체크리스트 진행 상황',
+    text: '체크리스트 진행 상황\n24개 중 19개 완료, 진행률 19/24.\n남은 항목은 윤하린 님과 최민재 님이 나눠 맡아요.',
+    gold: { due: '', people: ['harin', 'minjae'], files: [], steps: 0, why: false, caution: false, faq: false } },
+  { id: 'x08', kind: 'paste', name: '노하우: QA 결과 공유',
+    text: '제목: QA 결과 공유하기\n이유: 안정화 이틀 동안 고칠 순서가 이 표에서 정해져요\n기한: 12/3\n승인: 한지우 님\n파일: QA 시트.xlsx\n다음: QA가 끝나면 실패한 항목을 심각도 순으로 정리해요\n기준: 심각도가 높은 것부터 고쳐요\n하지 말 것: 통과한 항목은 올리지 않아요',
+    gold: { due: '2026-12-03', people: ['jiwoo'], files: ['QA 시트.xlsx'], steps: 0, why: true, caution: true, faq: false } },
+  { id: 'x09', kind: 'paste', name: '메신저: 스크린샷 요청',
+    text: '민재 님 스크린샷 5장 12월 2일(수)까지 부탁드려요! 스토어 스크린샷.pptx에 모아 둘게요',
+    gold: { due: '2026-12-02', people: ['minjae'], files: ['스토어 스크린샷.pptx'], steps: 0, why: false, caution: false, faq: false } },
+  { id: 'x10', kind: 'paste', name: '메일: 11월 집계 전달 요청',
+    text: '제목: 11월 집계 전달 요청\n보낸 사람: 이수아\n강태오 님, 11월 활동 집계를 12월 4일(금)까지 넘겨 주세요.\n필요한 파일: 11월 활동 집계.xlsx, 지표 정의.pdf',
+    gold: { due: '2026-12-04', people: ['sua', 'taeo'], files: ['11월 활동 집계.xlsx', '지표 정의.pdf'], steps: 0, why: false, caution: false, faq: false } },
+  { id: 'x11', kind: 'paste', name: '메모: 환불 예외 문의 대응',
+    text: '환불 예외 문의 대응 메모\n물으면: 7일이 지난 환불도 받아 주나요?\n답: 정책 문서에는 7일 안에만 받는다고 적혀 있어요. 예외는 한지우 님에게 넘겨요\n질문: 부분 환불도 되나요?\n답: 정책 문서에 없어서 답하지 않고 넘겨요\n조심: 예외를 약속하지 않아요',
+    gold: { due: '', people: ['jiwoo'], files: [], steps: 0, why: false, caution: true, faq: true } },
+  { id: 'x12', kind: 'paste', name: '메모: 디자인 가이드 정리',
+    text: '디자인 가이드 정리 메모\n화면 문구 정리는 2/3 정도 끝났어요.\n나머지는 오세린 님이 돌아오면 마무리해요.',
+    gold: { due: '', people: ['serin'], files: [], steps: 0, why: false, caution: false, faq: false } },
+  { id: 'x13', kind: 'paste', name: '메일: 4.3 계획 회의 준비',
+    text: '제목: 4.3 계획 회의 준비\n1월 12일(화)까지 4.3 범위 초안을 최민재 님에게 보내 주세요.\n자료: 4.3 범위 초안.docx',
+    gold: { due: '2027-01-12', people: ['minjae'], files: ['4.3 범위 초안.docx'], steps: 0, why: false, caution: false, faq: false } },
+  { id: 'x14', kind: 'file', name: '파트너 B 연동 일정안.pdf', text: '',
+    gold: { due: '', people: [], files: ['파트너 B 연동 일정안.pdf'], steps: 0, why: false, caution: false, faq: false } },
+  { id: 'x15', kind: 'paste', name: '메일: QA plan review',
+    text: 'Subject: Re: QA plan review\nFrom: 윤하린\nPlease review QA plan v3.pdf by 12/3.\n한지우 님께도 공유했습니다.',
+    gold: { due: '2026-12-03', people: ['harin', 'jiwoo'], files: ['QA plan v3.pdf'], steps: 0, why: false, caution: false, faq: false } },
+  { id: 'x16', kind: 'paste', name: '메모: 회의',
+    text: '회의 메모\n14:00에 7층 QA룸에서 봐요. 윤하린 님이 진행해요.',
+    gold: { due: '', people: ['harin'], files: [], steps: 0, why: false, caution: false, faq: false } },
+];

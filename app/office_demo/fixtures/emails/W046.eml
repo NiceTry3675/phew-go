@@ -1,0 +1,15 @@
+From: =?utf-8?b?67Cw7IiY66+8?= <soomin@skala.example>
+To: =?utf-8?b?7J207LGE7J2A?= <client_jieun@bareun-logistics.example>, =?utf-8?b?7KCV7ZWY64qY?= <haneul@skala.example>
+Subject: 429 =?utf-8?b?7J6s7Iuc64+EIOq4sOykgCDtmZXsnbgg7JqU7LKt?=
+Date: Fri, 20 Nov 2026 11:22:00 +0900
+Message-ID: <w046@mail.skala.example>
+X-Synthetic-Data: true
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+429 응답에서 Retry-After를 받을 수 있는지 확인 부탁드립니다. 무조건 5초 후 다시 보내면 같은 구간에 요청이 몰릴 수 있습니다.
+
+관련 현재 문서: DOC-PU03
+
+[가상 업무 기록]

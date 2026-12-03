@@ -1,0 +1,17 @@
+From: =?utf-8?b?7ZWc7KeA7Zi4?= <jiho@skala.example>
+To: =?utf-8?b?7JWI7Jyg7KeE?= <yujin@skala.example>, =?utf-8?b?64W47ISc7ZiE?= <seohyun@skala.example>
+Cc: =?utf-8?b?7KCV7ZWY64qY?= <haneul@skala.example>
+Subject: Re: =?utf-8?b?7YyA7J6lIOyhsO2ajCDqtoztlZwg7Iuc7ZeYIOuylOychA==?=
+Date: Mon, 23 Nov 2026 13:43:00 +0900
+Message-ID: <w032@mail.skala.example>
+X-Synthetic-Data: true
+In-Reply-To: <w031@mail.skala.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+상세 API에 팀 범위 검사를 적용했습니다. teamId 파라미터를 바꿔도 권한은 로그인 사용자 기준으로 판단합니다.
+
+관련 현재 문서: DOC-OR03
+
+[가상 업무 기록]

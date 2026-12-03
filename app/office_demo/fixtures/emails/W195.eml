@@ -1,0 +1,18 @@
+From: =?utf-8?b?7LCo7ISx66+8?= <seongmin@skala.example>
+To: =?utf-8?b?7J207LGE7J2A?= <client_jieun@bareun-logistics.example>, =?utf-8?b?67Cw7IiY66+8?= <soomin@skala.example>
+Cc: =?utf-8?b?7KCV7ZWY64qY?= <haneul@skala.example>
+Subject: Re: =?utf-8?b?64qm6rKMIOuPhOywqe2VnCDrsLDshqEg7J2067Kk7Yq47J2YIOq4sOuhneqzvCDtmITsnqwg7IOB7YOc?=
+Date: Wed, 25 Nov 2026 14:56:00 +0900
+Message-ID: <w195@mail.skala.example>
+X-Synthetic-Data: true
+In-Reply-To: <w194@mail.skala.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+조사에는 이벤트 발생 시각, 수신 시각, 처리 결과와 trace_id가 필요합니다. 서명 원문과 인증 헤더는 로그에 남기지 않습니다.
+늦게 도착했다는 이유로 서명 검증을 생략하지 않는지도 12월 1일 확인하겠습니다.
+
+관련 현재 문서: DOC-PU01, DOC-PU03, DOC-HB04
+
+[가상 업무 기록]

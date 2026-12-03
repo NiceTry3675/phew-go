@@ -1,0 +1,575 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phew, Go! 로고</title>
+<link rel="icon" id="favicon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600&display=swap">
+<style>
+/* 배치: 회색 바탕 위 한 단 구성. 맨 위에 밝은 판과 네이비 판 두 장으로 로고를 크게 보이고,
+   아래로 뜻, 구성, 크기, 색, 쓰는 곳, 모션, 하지 않을 것, 파일 순서로 이어집니다. */
+
+/* 워드마크 글자만 담은 Pretendard Bold 부분 글꼴 (P h e w G o ! , 공백) */
+@font-face {
+  font-family: 'Pretendard Wordmark';
+  font-weight: 700;
+  font-style: normal;
+  font-display: block;
+  src: url(data:font/woff;base64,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) format('woff');
+}
+@font-face {
+  font-family: 'Pretendard Variable';
+  font-weight: 45 920;
+  src: local('Pretendard Variable');
+}
+
+:root {
+  color-scheme: light;
+  --c-navy: #112d53;
+  --c-blue: #1f5fbf;
+  --c-blue-hover: #174a96;
+  --c-blue-tint: #dbe8fb;
+  --c-bg: #f4f6f9;
+  --c-surface: #ffffff;
+  --c-line: #e2e6ec;
+  --c-text: #1a2433;
+  --c-text-2: #5a6678;
+  --c-done: #1f6e4f;
+  --c-on-navy: #ffffff;
+  --c-on-navy-2: #a9c9f5;
+  --c-ink: #0d141c;
+
+  --logo-tile: var(--c-navy);
+  --logo-tile-comma: #ffffff;
+  --logo-text: var(--c-navy);
+  --logo-word-comma: var(--c-blue);
+  --logo-dark-tile: #ffffff;
+  --logo-dark-tile-comma: var(--c-navy);
+  --logo-dark-text: #ffffff;
+  --logo-dark-word-comma: var(--c-on-navy-2);
+  --favicon-dark-tile: var(--c-on-navy-2);
+  --favicon-dark-comma: var(--c-ink);
+
+  --font-sans: 'Pretendard Variable', 'Noto Sans KR', system-ui, sans-serif;
+  --font-logo: 'Pretendard Variable', 'Pretendard Wordmark', 'Noto Sans KR', system-ui, sans-serif;
+  --font-mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+  --fs-12: 12px;
+  --fs-14: 14px;
+  --fs-16: 16px;
+  --fs-20: 20px;
+  --fs-28: 28px;
+  --lh-body: 1.55;
+  --lh-title: 1.3;
+  --r-control: 6px;
+  --r-card: 8px;
+  --dur-press: 100ms;
+  --dur-2: 240ms;
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+html { background: var(--c-bg); }
+body {
+  margin: 0; background: var(--c-bg); color: var(--c-text);
+  font-family: var(--font-sans); font-size: var(--fs-14); line-height: var(--lh-body);
+  word-break: keep-all; overflow-wrap: break-word; -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; }
+h1, h2, h3 { font-weight: 600; line-height: var(--lh-title); text-wrap: balance; }
+:focus-visible { outline: 2px solid var(--c-blue); outline-offset: 2px; }
+.num { font-variant-numeric: tabular-nums; }
+.muted { color: var(--c-text-2); }
+.t12 { font-size: var(--fs-12); }
+.t16 { font-size: var(--fs-16); }
+
+.wrap {
+  max-width: 960px; margin: 0 auto; box-sizing: border-box;
+  padding-block: 48px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: flex; flex-direction: column; gap: 48px;
+}
+.head { display: flex; flex-direction: column; gap: 8px; }
+.eyebrow { font-size: var(--fs-14); font-weight: 500; color: var(--c-text-2); }
+.title { font-size: var(--fs-28); letter-spacing: -0.01em; }
+.sub { font-size: var(--fs-16); color: var(--c-text-2); max-width: 40em; }
+
+.section { display: flex; flex-direction: column; gap: 16px; }
+.section > h2 { font-size: var(--fs-20); }
+.section > p { max-width: 44em; }
+.card { background: var(--c-surface); border: 1px solid var(--c-line); border-radius: var(--r-card); padding: 24px; display: flex; flex-direction: column; gap: 16px; min-width: 0; box-sizing: border-box; }
+.card.navy { background: var(--c-navy); border-color: var(--c-navy); color: var(--c-on-navy); }
+.card.navy .muted { color: var(--c-on-navy-2); }
+.grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.label { font-size: var(--fs-12); font-weight: 600; color: var(--c-text-2); }
+.card.navy .label { color: var(--c-on-navy-2); }
+
+/* 로고 */
+.logo { display: inline-flex; align-items: center; flex: none; line-height: 1; }
+.logo-symbol { display: block; flex: none; }
+.logo-wordmark { display: inline-block; font-family: var(--font-logo); line-height: 1; white-space: nowrap; }
+.logo-word-comma { display: inline; overflow: visible; }
+@keyframes comma-in { from { opacity: 0; transform: translateY(-1.5px); } to { opacity: 1; transform: none; } }
+@keyframes comma-fade { from { opacity: 0; } to { opacity: 1; } }
+.intro-a { animation: comma-in 360ms var(--ease-out) 40ms both; transform-box: fill-box; }
+.intro-b { animation: comma-in 320ms var(--ease-out) 160ms both; }
+.hero-logo .intro-a { animation-name: comma-in-lg; }
+.hero-logo .intro-b { animation-name: comma-in-lg; }
+@keyframes comma-in-lg { from { opacity: 0; transform: translateY(-4%); } to { opacity: 1; transform: none; } }
+
+/* 맨 위 두 판 */
+.hero { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.plate { display: flex; flex-direction: column; justify-content: space-between; gap: 24px; min-height: 280px; padding: 24px; box-sizing: border-box; border-radius: var(--r-card); border: 1px solid var(--c-line); background: var(--c-surface); min-width: 0; }
+.plate.navy { background: var(--c-navy); border-color: var(--c-navy); }
+.plate-logo { flex: 1; display: grid; place-items: center; min-width: 0; }
+.plate-foot { display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: var(--fs-12); color: var(--c-text-2); flex-wrap: wrap; }
+.plate.navy .plate-foot { color: var(--c-on-navy-2); }
+
+/* 버튼 */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  height: 32px; padding: 0 12px; border-radius: var(--r-control);
+  font: 500 var(--fs-14)/1 var(--font-sans); white-space: nowrap; cursor: pointer;
+  background: var(--c-surface); color: var(--c-text); border: 1px solid var(--c-line);
+  transition: background-color var(--dur-press) linear, border-color var(--dur-press) linear, transform var(--dur-2) var(--ease-spring);
+}
+.btn:hover { background: var(--c-bg); border-color: var(--c-text-2); }
+.btn:active { background: var(--c-line); transform: scale(0.97); transition-duration: var(--dur-press); }
+.btn.on-navy { background: transparent; color: var(--c-on-navy); border-color: var(--c-on-navy-2); }
+.btn.on-navy:hover { background: transparent; border-color: var(--c-on-navy); }
+.btn.on-navy:focus-visible { outline-color: var(--c-on-navy); }
+.btn .icon { flex: none; }
+
+/* 구성 */
+.construct { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 12px; }
+.symbol-big { width: 100%; max-width: 280px; aspect-ratio: 1; height: auto; display: block; align-self: center; }
+.guide { transition: opacity var(--dur-2) var(--ease-out); }
+.guides-off .guide { opacity: 0; }
+.toggle { display: inline-flex; align-items: center; gap: 8px; font-size: var(--fs-14); cursor: pointer; user-select: none; }
+.toggle input { width: 16px; height: 16px; margin: 0; accent-color: var(--c-blue); }
+.facts { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 8px; font-size: var(--fs-14); }
+.facts li { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 12px; }
+.facts .k { color: var(--c-text-2); }
+.diagram-wrap { overflow-x: auto; }
+.diagram { display: block; width: 100%; min-width: 520px; height: auto; }
+.ratio-table { width: 100%; border-collapse: collapse; font-size: var(--fs-14); }
+.ratio-table th, .ratio-table td { text-align: left; padding: 8px 12px 8px 0; border-bottom: 1px solid var(--c-line); }
+.ratio-table th { font-size: var(--fs-12); color: var(--c-text-2); font-weight: 600; }
+.ratio-table tr:last-child td { border-bottom: 0; }
+
+/* 크기 */
+.board { display: flex; flex-direction: column; gap: 24px; }
+.board-line { display: grid; grid-template-columns: 88px minmax(0, 1fr); gap: 16px; align-items: center; }
+.sizes { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; min-width: 0; }
+
+/* 색 */
+.swatch-list { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+.swatch-list li { display: flex; align-items: center; gap: 12px; }
+.chip { width: 32px; height: 32px; box-sizing: border-box; border-radius: var(--r-control); border: 1px solid var(--c-line); flex: none; }
+.card.navy .chip { border-color: var(--c-on-navy-2); }
+.swatch-name { display: flex; flex-direction: column; }
+.swatch-name b { font-weight: 500; }
+
+/* 쓰는 곳 */
+.app-mock { border: 1px solid var(--c-line); border-radius: var(--r-card); overflow: hidden; background: var(--c-bg); }
+.app-bar { height: 56px; background: var(--c-navy); display: flex; align-items: center; padding: 0 16px; position: relative; }
+.app-body { display: grid; grid-template-columns: 160px minmax(0, 1fr); min-height: 120px; }
+.app-side { background: var(--c-surface); border-right: 1px solid var(--c-line); padding: 12px; display: flex; flex-direction: column; gap: 8px; }
+.app-line { height: 8px; background: var(--c-line); }
+.app-line.short { width: 60%; }
+.app-main { padding: 16px; display: flex; flex-direction: column; gap: 8px; }
+.clear-box { display: inline-flex; outline: 1px dashed var(--c-on-navy-2); }
+.tabs { display: flex; flex-direction: column; gap: 12px; }
+.tabstrip { display: flex; align-items: flex-end; height: 44px; padding: 0 12px; border-radius: var(--r-card); }
+.tabstrip.light { background: var(--c-line); }
+.tabstrip.dark { background: var(--c-ink); }
+.tab { display: flex; align-items: center; gap: 8px; height: 34px; padding: 0 16px; border-radius: 8px 8px 0 0; font-size: var(--fs-12); }
+.tabstrip.light .tab { background: var(--c-surface); color: var(--c-text); }
+.tabstrip.dark .tab { background: var(--c-text); color: var(--c-on-navy); }
+
+/* 하지 않을 것 */
+.donts { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 24px; }
+.donts li { display: flex; gap: 8px; align-items: flex-start; font-size: var(--fs-14); }
+.donts .icon { color: var(--c-text-2); margin-top: 3px; flex: none; }
+
+/* 파일 */
+.files { display: flex; flex-direction: column; gap: 12px; }
+.files-wide { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.files-sym { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.file { background: var(--c-surface); border: 1px solid var(--c-line); border-radius: var(--r-card); overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
+.file-preview { height: 120px; display: grid; place-items: center; padding: 16px; box-sizing: border-box; border-bottom: 1px solid var(--c-line); }
+.file-preview.navy { background: var(--c-navy); border-bottom-color: var(--c-navy); }
+.file-preview img { display: block; width: 100%; max-width: 200px; height: auto; }
+.file-preview.sym img { width: 64px; height: 64px; }
+.file-body { padding: 16px; display: flex; flex-direction: column; gap: 8px; }
+.file-name { font-family: var(--font-mono); font-size: var(--fs-12); font-weight: 600; overflow-wrap: anywhere; }
+.file-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.copy-fallback { width: 100%; box-sizing: border-box; min-height: 96px; font: 400 var(--fs-12)/1.5 var(--font-mono); border: 1px solid var(--c-line); border-radius: var(--r-control); padding: 8px; resize: vertical; color: var(--c-text); background: var(--c-bg); }
+.code { margin: 0; font: 400 var(--fs-12)/1.6 var(--font-mono); background: var(--c-surface); border: 1px solid var(--c-line); border-radius: var(--r-card); padding: 16px; overflow-x: auto; white-space: pre; color: var(--c-text); }
+.foot { font-size: var(--fs-12); color: var(--c-text-2); border-top: 1px solid var(--c-line); padding-top: 16px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .intro-a, .intro-b, .hero-logo .intro-a, .hero-logo .intro-b { animation-name: comma-fade; }
+  .btn { transition-property: background-color, border-color; }
+  .btn:active { transform: none; }
+  .guide { transition: none; }
+}
+@media (max-width: 760px) {
+  .hero, .grid-2, .construct, .donts { grid-template-columns: minmax(0, 1fr); }
+  .grid-3, .files-wide, .files-sym { grid-template-columns: minmax(0, 1fr); }
+  .plate { min-height: 200px; }
+  .app-body { grid-template-columns: 112px minmax(0, 1fr); }
+}
+@media (max-width: 480px) {
+  .wrap { padding-block: 32px 48px; gap: 40px; }
+  .title { font-size: var(--fs-20); }
+  .board-line { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .facts li { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .card { padding: 16px; }
+}
+</style>
+
+<div class="wrap">
+  <header class="head">
+    <p class="eyebrow">휴~우.. 가!</p>
+    <h1 class="title">Phew, Go! 로고</h1>
+    <p class="sub">쉼표는 마침표가 아니에요. 잠깐 쉬어도 문장은 이어지듯, 자리를 비워도 일은 이어져요. 쉼표 하나에 쉼과 이어짐을 함께 담았어요.</p>
+  </header>
+
+  <section class="hero" aria-label="대표 로고">
+    <figure class="plate">
+      <div class="plate-logo hero-logo" id="hero-light"></div>
+      <figcaption class="plate-foot"><span>밝은 바탕, 가로 조합</span><button type="button" class="btn" data-replay>
+        <svg class="icon" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8a5 5 0 1 0 1.6-3.7 M3 2.75V5.5h2.75"/></svg>첫 로딩 모션 다시 보기</button></figcaption>
+    </figure>
+    <figure class="plate navy">
+      <div class="plate-logo hero-logo" id="hero-dark"></div>
+      <figcaption class="plate-foot"><span>네이비 바탕, 가로 조합</span><span class="num">타일 #ffffff, 쉼표 #a9c9f5</span></figcaption>
+    </figure>
+  </section>
+
+  <section class="section" aria-labelledby="s-build">
+    <h2 id="s-build">구성</h2>
+    <p class="muted">심볼은 둥근 네이비 타일 위의 흰 쉼표 하나예요. 워드마크는 실제 글자 “Phew” + 쉼표 + “ Go!”이고, 쉼표만 심볼과 같은 도형으로 바꿨어요.</p>
+    <div class="construct">
+      <div class="card">
+        <svg class="symbol-big" id="symbol-guides" viewBox="0 0 32 32" role="img" aria-label="Phew, Go! 심볼과 구성 안내선">
+          <rect width="32" height="32" rx="8" fill="#112d53"/>
+          <g class="guide" stroke="#a9c9f5" fill="none" stroke-width="0.08">
+            <path d="M4 0V32M8 0V32M12 0V32M16 0V32M20 0V32M24 0V32M28 0V32M0 4H32M0 8H32M0 12H32M0 16H32M0 20H32M0 24H32M0 28H32" opacity="0.35"/>
+          </g>
+          <path fill="#ffffff" d="M16.4 5.6A7 7 0 0 1 23.4 12.6C23.4 20.3 19.2 24.97 12.43 27.07L10.8 24.03C13.83 22.63 15.47 21.23 16.05 19.59A7 7 0 0 1 16.4 5.6Z"/>
+          <g class="guide" fill="none" stroke="#a9c9f5" stroke-width="0.12">
+            <circle cx="16.4" cy="12.6" r="7" stroke-dasharray="0.6 0.4"/>
+            <rect x="9.4" y="5.6" width="14" height="21.47" stroke-dasharray="0.3 0.3"/>
+            <path d="M16.4 12.6H23.4"/>
+          </g>
+          <g class="guide" fill="#a9c9f5">
+            <circle cx="16.4" cy="12.6" r="0.35"/>
+          </g>
+        </svg>
+        <label class="toggle"><input type="checkbox" id="guides-toggle" checked> 안내선 보기</label>
+      </div>
+      <div class="card">
+        <ul class="facts">
+          <li><span class="k">타일</span><span class="num">32 × 32, 모서리 반경 8 (한 변의 1/4)</span></li>
+          <li><span class="k">쉼표 머리</span><span class="num">중심 (16.4, 12.6), 반지름 7인 원</span></li>
+          <li><span class="k">쉼표 꼬리</span><span>머리 오른쪽에서 왼쪽 아래로 휘어 내려가며 가늘어져요. 끝은 비스듬히 잘려요.</span></li>
+          <li><span class="k">쉼표 크기</span><span class="num">폭 14 (머리 지름과 같음), 높이 21.47</span></li>
+          <li><span class="k">타일 안 위치</span><span class="num">왼쪽 9.4, 위 5.6. 머리가 타일 가운데보다 살짝 위에 있어요.</span></li>
+          <li><span class="k">워드마크 글자</span><span>Pretendard, 굵기 700, 자간 -0.015em</span></li>
+          <li><span class="k">워드마크 쉼표</span><span class="num">0.17em × 0.261em, 기준선 아래 0.09em, 앞 0.03em, 뒤 0.05em</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="card">
+      <h3 class="t16">가로 조합 비율</h3>
+      <div class="diagram-wrap" id="diagram-wrap"></div>
+      <table class="ratio-table">
+        <thead><tr><th scope="col">항목</th><th scope="col">비율</th><th scope="col" class="num">타일 24px</th><th scope="col" class="num">타일 32px</th><th scope="col" class="num">타일 64px</th></tr></thead>
+        <tbody>
+          <tr><td>타일 한 변</td><td class="num">1</td><td class="num">24</td><td class="num">32</td><td class="num">64</td></tr>
+          <tr><td>타일과 글자 사이</td><td class="num">0.31</td><td class="num">7</td><td class="num">10</td><td class="num">20</td></tr>
+          <tr><td>워드마크 글자 크기</td><td class="num">0.56</td><td class="num">13</td><td class="num">18</td><td class="num">36</td></tr>
+          <tr><td>둘레 여백</td><td class="num">0.25</td><td class="num">6</td><td class="num">8</td><td class="num">16</td></tr>
+        </tbody>
+      </table>
+      <p class="t12 muted">세로는 가운데 정렬이에요. px 값은 반올림했어요.</p>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="s-size">
+    <h2 id="s-size">크기와 바탕</h2>
+    <p class="muted">16, 24, 64px에서 모두 알아볼 수 있어요. 앱 사이드바에는 24px로 한 번만 써요.</p>
+    <div class="card board" id="board-light"></div>
+    <div class="card navy board" id="board-dark"></div>
+  </section>
+
+  <section class="section" aria-labelledby="s-color">
+    <h2 id="s-color">색</h2>
+    <p class="muted">로고에서 파랑은 워드마크의 쉼표에만 써요. 그라디언트, 그림자, 테두리는 넣지 않아요.</p>
+    <div class="grid-3">
+      <div class="card">
+        <span class="label">밝은 바탕</span>
+        <ul class="swatch-list">
+          <li><span class="chip" style="background:#112d53"></span><span class="swatch-name"><b>타일, 글자</b><span class="t12 muted num">#112d53</span></span></li>
+          <li><span class="chip" style="background:#ffffff"></span><span class="swatch-name"><b>타일 위 쉼표</b><span class="t12 muted num">#ffffff</span></span></li>
+          <li><span class="chip" style="background:#1f5fbf"></span><span class="swatch-name"><b>워드마크 쉼표</b><span class="t12 muted num">#1f5fbf</span></span></li>
+        </ul>
+      </div>
+      <div class="card navy">
+        <span class="label">짙은 바탕</span>
+        <ul class="swatch-list">
+          <li><span class="chip" style="background:#ffffff"></span><span class="swatch-name"><b>타일, 글자</b><span class="t12 muted num">#ffffff</span></span></li>
+          <li><span class="chip" style="background:#112d53"></span><span class="swatch-name"><b>타일 위 쉼표</b><span class="t12 muted num">#112d53</span></span></li>
+          <li><span class="chip" style="background:#a9c9f5"></span><span class="swatch-name"><b>워드마크 쉼표</b><span class="t12 muted num">#a9c9f5</span></span></li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="label">다크 모드 파비콘</span>
+        <ul class="swatch-list">
+          <li><span class="chip" style="background:#a9c9f5"></span><span class="swatch-name"><b>타일</b><span class="t12 muted num">#a9c9f5</span></span></li>
+          <li><span class="chip" style="background:#0d141c"></span><span class="swatch-name"><b>쉼표</b><span class="t12 muted num">#0d141c</span></span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="s-use">
+    <h2 id="s-use">쓰는 곳</h2>
+    <div class="grid-2">
+      <div class="card">
+        <span class="label">앱 사이드바 왼쪽 위, 24px, 한 번만</span>
+        <div class="app-mock" aria-hidden="true">
+          <div class="app-bar"><span class="clear-box" id="app-logo"></span></div>
+          <div class="app-body">
+            <div class="app-side"><span class="app-line"></span><span class="app-line short"></span><span class="app-line"></span></div>
+            <div class="app-main"><span class="app-line short"></span><span class="app-line"></span></div>
+          </div>
+        </div>
+        <p class="t12 muted">점선은 타일 한 변의 0.25(6px)만큼 비워 둔 여백이에요. 화면에서 로고를 반복하지 않아요.</p>
+      </div>
+      <div class="card">
+        <span class="label">파비콘, 밝은 모드와 다크 모드</span>
+        <div class="tabs" aria-hidden="true">
+          <div class="tabstrip light"><span class="tab"><span id="fav-light"></span>Phew, Go!</span></div>
+          <div class="tabstrip dark"><span class="tab"><span id="fav-dark"></span>Phew, Go!</span></div>
+        </div>
+        <p class="t12 muted">파비콘은 심볼 SVG예요. 다크 모드에서는 타일 #a9c9f5, 쉼표 #0d141c로 바뀌어요.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="s-motion">
+    <h2 id="s-motion">모션</h2>
+    <div class="card">
+      <p>첫 로딩에서 한 번만, 500ms 안에 움직여요. 타일 위 쉼표가 먼저 내려앉고, 워드마크의 쉼표가 뒤따라 나타나요. 움직임을 줄이는 설정에서는 이동 없이 나타나기만 해요.</p>
+      <ul class="facts">
+        <li><span class="k">타일 위 쉼표</span><span class="num">40ms 뒤 시작, 360ms, 1.5px 내려앉기</span></li>
+        <li><span class="k">워드마크 쉼표</span><span class="num">160ms 뒤 시작, 320ms, 끝나는 시점 480ms</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="s-dont">
+    <h2 id="s-dont">하지 않을 것</h2>
+    <div class="card">
+      <ul class="donts">
+        <li><svg class="icon" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg>그라디언트, 그림자, 테두리를 넣지 않아요.</li>
+        <li><svg class="icon" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg>기울이거나 회전하지 않아요.</li>
+        <li><svg class="icon" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg>쉼표를 세미콜론, 따옴표, 말풍선처럼 바꾸지 않아요.</li>
+        <li><svg class="icon" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg>파랑을 워드마크 쉼표 밖에 쓰지 않아요.</li>
+        <li><svg class="icon" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg>쉼표 경로 좌표를 고치거나 새로 그리지 않아요.</li>
+        <li><svg class="icon" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg>다른 회사의 심볼, 색, 서체를 가져오지 않아요.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="s-files">
+    <h2 id="s-files">파일</h2>
+    <p class="muted">워드마크와 가로 조합 파일은 글자를 도형으로 바꿔서 글꼴이 없어도 같은 모양이에요. 코드를 복사해서 .svg 파일로 저장하면 돼요.</p>
+    <div class="files" id="files"></div>
+    <h3 class="t16">앱에서 쓰는 컴포넌트</h3>
+    <p class="muted">앱 안에서는 파일을 불러오지 않고, 인라인 SVG와 실제 글자로 그려요.</p>
+    <pre class="code" id="component-code"></pre>
+  </section>
+
+  <p class="foot">워드마크 글꼴은 Pretendard Bold예요 (SIL Open Font License 1.1). 이 페이지는 워드마크에 쓰는 글자 9개만 담은 부분 글꼴을 함께 넣었어요.</p>
+</div>
+
+<script>
+(function () {
+  'use strict';
+  const FILES = {"phew-go-favicon.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\" role=\"img\" aria-label=\"Phew, Go!\">\n  <title>Phew, Go!<\/title>\n  <style>rect{fill:#112d53}path{fill:#ffffff}@media (prefers-color-scheme:dark){rect{fill:#a9c9f5}path{fill:#0d141c}}<\/style>\n  <rect width=\"32\" height=\"32\" rx=\"8\"/>\n  <path d=\"M16.4 5.6A7 7 0 0 1 23.4 12.6C23.4 20.3 19.2 24.97 12.43 27.07L10.8 24.03C13.83 22.63 15.47 21.23 16.05 19.59A7 7 0 0 1 16.4 5.6Z\"/>\n<\/svg>", "phew-go-lockup-on-dark.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 123.373 32\" width=\"123.373\" height=\"32\" role=\"img\" aria-label=\"Phew, Go!\">\n  <title>Phew, Go!<\/title>\n  <rect width=\"32\" height=\"32\" rx=\"8\" fill=\"#ffffff\"/>\n  <path fill=\"#112d53\" d=\"M16.4 5.6A7 7 0 0 1 23.4 12.6C23.4 20.3 19.2 24.97 12.43 27.07L10.8 24.03C13.83 22.63 15.47 21.23 16.05 19.59A7 7 0 0 1 16.4 5.6Z\"/>\n  <path fill=\"#ffffff\" d=\"M42.988 22.366H45.613V18.236H47.888C50.81 18.236 52.49 16.503 52.49 13.966C52.49 11.463 50.845 9.696 47.958 9.696H42.988ZM45.613 16.118V11.848H47.468C49.025 11.848 49.778 12.706 49.778 13.966C49.778 15.243 49.025 16.118 47.468 16.118ZM56.421 16.871C56.421 15.611 57.191 14.893 58.276 14.893C59.361 14.893 59.991 15.593 59.991 16.766V22.366H62.581V16.311C62.581 14.071 61.269 12.741 59.291 12.741C57.856 12.741 56.894 13.423 56.456 14.526H56.351V9.696H53.831V22.366H56.421ZM68.612 22.558C70.957 22.558 72.532 21.403 72.9 19.653H70.432C70.17 20.231 69.54 20.616 68.665 20.616C67.335 20.616 66.477 19.723 66.477 18.288H72.97V17.553C72.97 14.316 71.01 12.741 68.507 12.741C65.725 12.741 63.922 14.718 63.922 17.658C63.922 20.668 65.707 22.558 68.612 22.558ZM66.477 16.661C66.521 15.567 67.37 14.683 68.56 14.683C69.715 14.683 70.52 15.506 70.52 16.661ZM76.131 22.366H78.879L80.524 16.328H80.646L82.291 22.366H85.021L87.629 12.863H85.004L83.534 19.251H83.446L81.871 12.863H79.299L77.741 19.286H77.654L76.166 12.863H73.541ZM105.483 13.773H108.143C107.793 11.271 105.588 9.521 102.736 9.521C99.393 9.521 96.821 11.936 96.821 16.048C96.821 20.056 99.236 22.541 102.788 22.541C105.991 22.541 108.266 20.511 108.266 17.186V15.611H102.981V17.588H105.728C105.694 19.189 104.617 20.213 102.806 20.213C100.793 20.213 99.498 18.691 99.498 16.013C99.498 13.353 100.828 11.848 102.788 11.848C104.171 11.848 105.133 12.583 105.483 13.773ZM114.14 22.558C117.01 22.558 118.812 20.581 118.812 17.641C118.812 14.701 117.01 12.741 114.14 12.741C111.27 12.741 109.485 14.701 109.485 17.641C109.485 20.581 111.27 22.558 114.14 22.558ZM114.157 20.546C112.81 20.546 112.11 19.303 112.11 17.641C112.11 15.961 112.81 14.718 114.157 14.718C115.487 14.718 116.17 15.961 116.17 17.641C116.17 19.303 115.487 20.546 114.157 20.546ZM123.251 9.696H120.556L120.783 18.568H123.023ZM121.921 22.523C122.691 22.523 123.373 21.858 123.373 21.053C123.373 20.248 122.691 19.601 121.921 19.601C121.098 19.601 120.433 20.248 120.451 21.053C120.433 21.858 121.098 22.523 121.921 22.523Z\"/>\n  <path fill=\"#a9c9f5\" transform=\"translate(86.149 18.085) scale(0.217600)\" d=\"M16.4 5.6A7 7 0 0 1 23.4 12.6C23.4 20.3 19.2 24.97 12.43 27.07L10.8 24.03C13.83 22.63 15.47 21.23 16.05 19.59A7 7 0 0 1 16.4 5.6Z\"/>\n<\/svg>", "phew-go-lockup.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 123.373 32\" width=\"123.373\" height=\"32\" role=\"img\" aria-label=\"Phew, Go!\">\n  <title>Phew, Go!<\/title>\n  <rect width=\"32\" height=\"32\" rx=\"8\" fill=\"#112d53\"/>\n  <path fill=\"#ffffff\" d=\"M16.4 5.6A7 7 0 0 1 23.4 12.6C23.4 20.3 19.2 24.97 12.43 27.07L10.8 24.03C13.83 22.63 15.47 21.23 16.05 19.59A7 7 0 0 1 16.4 5.6Z\"/>\n  <path fill=\"#112d53\" d=\"M42.988 22.366H45.613V18.236H47.888C50.81 18.236 52.49 16.503 52.49 13.966C52.49 11.463 50.845 9.696 47.958 9.696H42.988ZM45.613 16.118V11.848H47.468C49.025 11.848 49.778 12.706 49.778 13.966C49.778 15.243 49.025 16.118 47.468 16.118ZM56.421 16.871C56.421 15.611 57.191 14.893 58.276 14.893C59.361 14.893 59.991 15.593 59.991 16.766V22.366H62.581V16.311C62.581 14.071 61.269 12.741 59.291 12.741C57.856 12.741 56.894 13.423 56.456 14.526H56.351V9.696H53.831V22.366H56.421ZM68.612 22.558C70.957 22.558 72.532 21.403 72.9 19.653H70.432C70.17 20.231 69.54 20.616 68.665 20.616C67.335 20.616 66.477 19.723 66.477 18.288H72.97V17.553C72.97 14.316 71.01 12.741 68.507 12.741C65.725 12.741 63.922 14.718 63.922 17.658C63.922 20.668 65.707 22.558 68.612 22.558ZM66.477 16.661C66.521 15.567 67.37 14.683 68.56 14.683C69.715 14.683 70.52 15.506 70.52 16.661ZM76.131 22.366H78.879L80.524 16.328H80.646L82.291 22.366H85.021L87.629 12.863H85.004L83.534 19.251H83.446L81.871 12.863H79.299L77.741 19.286H77.654L76.166 12.863H73.541ZM105.483 13.773H108.143C107.793 11.271 105.588 9.521 102.736 9.521C99.393 9.521 96.821 11.936 96.821 16.048C96.821 20.056 99.236 22.541 102.788 22.541C105.991 22.541 108.266 20.511 108.266 17.186V15.611H102.981V17.588H105.728C105.694 19.189 104.617 20.213 102.806 20.213C100.793 20.213 99.498 18.691 99.498 16.013C99.498 13.353 100.828 11.848 102.788 11.848C104.171 11.848 105.133 12.583 105.483 13.773ZM114.14 22.558C117.01 22.558 118.812 20.581 118.812 17.641C118.812 14.701 117.01 12.741 114.14 12.741C111.27 12.741 109.485 14.701 109.485 17.641C109.485 20.581 111.27 22.558 114.14 22.558ZM114.157 20.546C112.81 20.546 112.11 19.303 112.11 17.641C112.11 15.961 112.81 14.718 114.157 14.718C115.487 14.718 116.17 15.961 116.17 17.641C116.17 19.303 115.487 20.546 114.157 20.546ZM123.251 9.696H120.556L120.783 18.568H123.023ZM121.921 22.523C122.691 22.523 123.373 21.858 123.373 21.053C123.373 20.248 122.691 19.601 121.921 19.601C121.098 19.601 120.433 20.248 120.451 21.053C120.433 21.858 121.098 22.523 121.921 22.523Z\"/>\n  <path fill=\"#1f5fbf\" transform=\"translate(86.149 18.085) scale(0.217600)\" d=\"M16.4 5.6A7 7 0 0 1 23.4 12.6C23.4 20.3 19.2 24.97 12.43 27.07L10.8 24.03C13.83 22.63 15.47 21.23 16.05 19.59A7 7 0 0 1 16.4 5.6Z\"/>\n<\/svg>", "phew-go-symbol-on-dark.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\" width=\"32\" height=\"32\" role=\"img\" aria-label=\"Phew, Go!\">\n  <title>Phew, Go!<\/title>\n  <rect width=\"32\" height=\"32\" rx=\"8\" fill=\"#ffffff\"/>\n  <path fill=\"#112d53\" d=\"M16.4 5.6A7 7 0 0 1 23.4 12.6C23.4 20.3 19.2 24.97 12.43 27.07L10.8 24.03C13.83 22.63 15.47 21.23 16.05 19.59A7 7 0 0 1 16.4 5.6Z\"/>\n<\/svg>", "phew-go-symbol.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\" width=\"32\" height=\"32\" role=\"img\" aria-label=\"Phew, Go!\">\n  <title>Phew, Go!<\/title>\n  <rect width=\"32\" height=\"32\" rx=\"8\" fill=\"#112d53\"/>\n  <path fill=\"#ffffff\" d=\"M16.4 5.6A7 7 0 0 1 23.4 12.6C23.4 20.3 19.2 24.97 12.43 27.07L10.8 24.03C13.83 22.63 15.47 21.23 16.05 19.59A7 7 0 0 1 16.4 5.6Z\"/>\n<\/svg>", "phew-go-wordmark-on-dark.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"5.957 -71.68 448.582 80.665\" width=\"448.582\" height=\"80.665\" role=\"img\" aria-label=\"Phew, Go!\">\n  <title>Phew, Go!<\/title>\n  <path fill=\"#ffffff\" d=\"M5.957 0H20.605V-23.047H33.301C49.609 -23.047 58.984 -32.715 58.984 -46.875C58.984 -60.84 49.805 -70.703 33.691 -70.703H5.957ZM20.605 -34.863V-58.691H30.957C39.648 -58.691 43.848 -53.906 43.848 -46.875C43.848 -39.746 39.648 -34.863 30.957 -34.863ZM80.922 -30.664C80.922 -37.695 85.219 -41.699 91.273 -41.699C97.328 -41.699 100.844 -37.793 100.844 -31.25V0H115.297V-33.789C115.297 -46.289 107.973 -53.711 96.938 -53.711C88.93 -53.711 83.559 -49.902 81.117 -43.75H80.531V-70.703H66.469V0H80.922ZM148.953 1.074C162.039 1.074 170.828 -5.371 172.879 -15.137H159.109C157.645 -11.914 154.129 -9.766 149.246 -9.766C141.824 -9.766 137.039 -14.746 137.039 -22.754H173.27V-26.855C173.27 -44.922 162.332 -53.711 148.367 -53.711C132.84 -53.711 122.781 -42.676 122.781 -26.27C122.781 -9.473 132.742 1.074 148.953 1.074ZM137.039 -31.836C137.283 -37.939 142.02 -42.871 148.66 -42.871C155.105 -42.871 159.598 -38.281 159.598 -31.836ZM190.91 0H206.242L215.422 -33.691H216.105L225.285 0H240.52L255.07 -53.027H240.422L232.219 -17.383H231.73L222.941 -53.027H208.586L199.895 -17.188H199.406L191.105 -53.027H176.457ZM354.707 -47.949H369.551C367.598 -61.914 355.293 -71.68 339.375 -71.68C320.723 -71.68 306.367 -58.203 306.367 -35.254C306.367 -12.891 319.844 0.977 339.668 0.977C357.539 0.977 370.234 -10.352 370.234 -28.906V-37.695H340.742V-26.66H356.074C355.879 -17.725 349.873 -12.012 339.766 -12.012C328.535 -12.012 321.309 -20.508 321.309 -35.449C321.309 -50.293 328.73 -58.691 339.668 -58.691C347.383 -58.691 352.754 -54.59 354.707 -47.949ZM403.012 1.074C419.027 1.074 429.086 -9.961 429.086 -26.367C429.086 -42.773 419.027 -53.711 403.012 -53.711C386.996 -53.711 377.035 -42.773 377.035 -26.367C377.035 -9.961 386.996 1.074 403.012 1.074ZM403.109 -10.156C395.59 -10.156 391.684 -17.09 391.684 -26.367C391.684 -35.742 395.59 -42.676 403.109 -42.676C410.531 -42.676 414.34 -35.742 414.34 -26.367C414.34 -17.09 410.531 -10.156 403.109 -10.156ZM453.855 -70.703H438.816L440.086 -21.191H452.586ZM446.434 0.879C450.73 0.879 454.539 -2.832 454.539 -7.324C454.539 -11.816 450.73 -15.43 446.434 -15.43C441.844 -15.43 438.133 -11.816 438.23 -7.324C438.133 -2.832 441.844 0.879 446.434 0.879Z\"/>\n  <path fill=\"#a9c9f5\" transform=\"translate(246.816 -23.885) scale(1.214286)\" d=\"M16.4 5.6A7 7 0 0 1 23.4 12.6C23.4 20.3 19.2 24.97 12.43 27.07L10.8 24.03C13.83 22.63 15.47 21.23 16.05 19.59A7 7 0 0 1 16.4 5.6Z\"/>\n<\/svg>", "phew-go-wordmark.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"5.957 -71.68 448.582 80.665\" width=\"448.582\" height=\"80.665\" role=\"img\" aria-label=\"Phew, Go!\">\n  <title>Phew, Go!<\/title>\n  <path fill=\"#112d53\" d=\"M5.957 0H20.605V-23.047H33.301C49.609 -23.047 58.984 -32.715 58.984 -46.875C58.984 -60.84 49.805 -70.703 33.691 -70.703H5.957ZM20.605 -34.863V-58.691H30.957C39.648 -58.691 43.848 -53.906 43.848 -46.875C43.848 -39.746 39.648 -34.863 30.957 -34.863ZM80.922 -30.664C80.922 -37.695 85.219 -41.699 91.273 -41.699C97.328 -41.699 100.844 -37.793 100.844 -31.25V0H115.297V-33.789C115.297 -46.289 107.973 -53.711 96.938 -53.711C88.93 -53.711 83.559 -49.902 81.117 -43.75H80.531V-70.703H66.469V0H80.922ZM148.953 1.074C162.039 1.074 170.828 -5.371 172.879 -15.137H159.109C157.645 -11.914 154.129 -9.766 149.246 -9.766C141.824 -9.766 137.039 -14.746 137.039 -22.754H173.27V-26.855C173.27 -44.922 162.332 -53.711 148.367 -53.711C132.84 -53.711 122.781 -42.676 122.781 -26.27C122.781 -9.473 132.742 1.074 148.953 1.074ZM137.039 -31.836C137.283 -37.939 142.02 -42.871 148.66 -42.871C155.105 -42.871 159.598 -38.281 159.598 -31.836ZM190.91 0H206.242L215.422 -33.691H216.105L225.285 0H240.52L255.07 -53.027H240.422L232.219 -17.383H231.73L222.941 -53.027H208.586L199.895 -17.188H199.406L191.105 -53.027H176.457ZM354.707 -47.949H369.551C367.598 -61.914 355.293 -71.68 339.375 -71.68C320.723 -71.68 306.367 -58.203 306.367 -35.254C306.367 -12.891 319.844 0.977 339.668 0.977C357.539 0.977 370.234 -10.352 370.234 -28.906V-37.695H340.742V-26.66H356.074C355.879 -17.725 349.873 -12.012 339.766 -12.012C328.535 -12.012 321.309 -20.508 321.309 -35.449C321.309 -50.293 328.73 -58.691 339.668 -58.691C347.383 -58.691 352.754 -54.59 354.707 -47.949ZM403.012 1.074C419.027 1.074 429.086 -9.961 429.086 -26.367C429.086 -42.773 419.027 -53.711 403.012 -53.711C386.996 -53.711 377.035 -42.773 377.035 -26.367C377.035 -9.961 386.996 1.074 403.012 1.074ZM403.109 -10.156C395.59 -10.156 391.684 -17.09 391.684 -26.367C391.684 -35.742 395.59 -42.676 403.109 -42.676C410.531 -42.676 414.34 -35.742 414.34 -26.367C414.34 -17.09 410.531 -10.156 403.109 -10.156ZM453.855 -70.703H438.816L440.086 -21.191H452.586ZM446.434 0.879C450.73 0.879 454.539 -2.832 454.539 -7.324C454.539 -11.816 450.73 -15.43 446.434 -15.43C441.844 -15.43 438.133 -11.816 438.23 -7.324C438.133 -2.832 441.844 0.879 446.434 0.879Z\"/>\n  <path fill=\"#1f5fbf\" transform=\"translate(246.816 -23.885) scale(1.214286)\" d=\"M16.4 5.6A7 7 0 0 1 23.4 12.6C23.4 20.3 19.2 24.97 12.43 27.07L10.8 24.03C13.83 22.63 15.47 21.23 16.05 19.59A7 7 0 0 1 16.4 5.6Z\"/>\n<\/svg>"};
+  const LOCKUP_W = 123.373;
+
+  const LOGO = {
+    label: 'Phew, Go!',
+    path: 'M16.4 5.6A7 7 0 0 1 23.4 12.6C23.4 20.3 19.2 24.97 12.43 27.07L10.8 24.03C13.83 22.63 15.47 21.23 16.05 19.59A7 7 0 0 1 16.4 5.6Z',
+    commaViewBox: '9.4 5.6 14 21.47',
+    ratio: { gap: 0.31, fontSize: 0.56, clearSpace: 0.25 },
+    comma: { width: '0.17em', height: '0.261em', verticalAlign: '-0.09em', marginLeft: '0.03em', marginRight: '0.05em' },
+    tones: {
+      light: { tile: 'var(--logo-tile)', tileComma: 'var(--logo-tile-comma)', text: 'var(--logo-text)', wordComma: 'var(--logo-word-comma)' },
+      dark: { tile: 'var(--logo-dark-tile)', tileComma: 'var(--logo-dark-tile-comma)', text: 'var(--logo-dark-text)', wordComma: 'var(--logo-dark-word-comma)' },
+    },
+  };
+
+  function symbol(size, tone, label, intro) {
+    const t = LOGO.tones[tone];
+    const a = label ? 'role="img" aria-label="' + LOGO.label + '"' : 'aria-hidden="true"';
+    return '<svg ' + a + ' class="logo-symbol" viewBox="0 0 32 32" width="' + size + '" height="' + size + '" focusable="false">'
+      + '<rect width="32" height="32" rx="8" style="fill:' + t.tile + '"/>'
+      + '<path d="' + LOGO.path + '" style="fill:' + t.tileComma + '"' + (intro ? ' class="intro-a"' : '') + '/></svg>';
+  }
+  function wordmark(fontSize, tone, label, intro) {
+    const t = LOGO.tones[tone];
+    const c = LOGO.comma;
+    const a = label ? 'role="img" aria-label="' + LOGO.label + '"' : 'aria-hidden="true"';
+    return '<span ' + a + ' class="logo-wordmark" style="font-size:' + fontSize + 'px;color:' + t.text + ';font-weight:700;letter-spacing:-0.015em">'
+      + '<span aria-hidden="true">Phew</span>'
+      + '<svg aria-hidden="true" focusable="false" viewBox="' + LOGO.commaViewBox + '" class="logo-word-comma' + (intro ? ' intro-b' : '') + '" style="width:' + c.width + ';height:' + c.height + ';vertical-align:' + c.verticalAlign + ';margin-left:' + c.marginLeft + ';margin-right:' + c.marginRight + '">'
+      + '<path d="' + LOGO.path + '" style="fill:' + t.wordComma + '"/></svg>'
+      + '<span aria-hidden="true"> Go!</span></span>';
+  }
+  /* <Logo variant tone size /> 와 같은 결과를 만들어요 */
+  function logo(opts) {
+    const variant = opts.variant || 'lockup';
+    const tone = opts.tone || 'light';
+    const size = opts.size || 24;
+    const fs = Math.round(size * LOGO.ratio.fontSize);
+    const gap = Math.round(size * LOGO.ratio.gap);
+    if (variant === 'symbol') return '<span class="logo">' + symbol(size, tone, true, opts.intro) + '</span>';
+    if (variant === 'wordmark') return '<span class="logo">' + wordmark(fs, tone, true, opts.intro) + '</span>';
+    return '<span class="logo" role="img" aria-label="' + LOGO.label + '" style="gap:' + gap + 'px">'
+      + symbol(size, tone, false, opts.intro) + wordmark(fs, tone, false, opts.intro) + '</span>';
+  }
+
+  const $ = (id) => document.getElementById(id);
+
+  /* 맨 위 두 판: 화면 폭에 맞춰 크기를 고르고, 첫 로딩에서 한 번 움직여요 */
+  function heroSize() { return window.innerWidth < 480 ? 48 : window.innerWidth < 760 ? 64 : 80; }
+  function renderHero(intro) {
+    const s = heroSize();
+    $('hero-light').innerHTML = logo({ variant: 'lockup', tone: 'light', size: s, intro: intro });
+    $('hero-dark').innerHTML = logo({ variant: 'lockup', tone: 'dark', size: s, intro: intro });
+  }
+  renderHero(true);
+  let lastHero = heroSize();
+  window.addEventListener('resize', function () { const s = heroSize(); if (s !== lastHero) { lastHero = s; renderHero(false); } });
+  document.querySelector('[data-replay]').addEventListener('click', function () { renderHero(true); });
+
+  /* 안내선 */
+  $('guides-toggle').addEventListener('change', function (e) { $('symbol-guides').classList.toggle('guides-off', !e.target.checked); });
+
+  /* 크기 판 */
+  const VARIANTS = [['lockup', '가로 조합'], ['symbol', '심볼'], ['wordmark', '워드마크']];
+  function board(tone) {
+    return VARIANTS.map(function (v) {
+      return '<div class="board-line"><span class="label">' + v[1] + '</span><div class="sizes">'
+        + [16, 24, 64].map(function (s) { return logo({ variant: v[0], tone: tone, size: s }); }).join('')
+        + '</div></div>';
+    }).join('') + '<span class="t12 muted num">' + (tone === 'light' ? '밝은 바탕' : '네이비 바탕') + ', 타일 한 변 16, 24, 64px</span>';
+  }
+  $('board-light').innerHTML = board('light');
+  $('board-dark').innerHTML = board('dark');
+
+  /* 쓰는 곳 */
+  $('app-logo').innerHTML = logo({ variant: 'lockup', tone: 'dark', size: 24 });
+  $('app-logo').style.padding = (24 * LOGO.ratio.clearSpace) + 'px';
+  $('fav-light').innerHTML = '<svg width="16" height="16" viewBox="0 0 32 32" style="display:block"><rect width="32" height="32" rx="8" fill="#112d53"/><path fill="#ffffff" d="' + LOGO.path + '"/></svg>';
+  $('fav-dark').innerHTML = '<svg width="16" height="16" viewBox="0 0 32 32" style="display:block"><rect width="32" height="32" rx="8" fill="#a9c9f5"/><path fill="#0d141c" d="' + LOGO.path + '"/></svg>';
+
+  /* 가로 조합 비율 도면: 도형으로 바꾼 가로 조합 파일을 그대로 씁니다 */
+  (function diagram() {
+    const doc = new DOMParser().parseFromString(FILES['phew-go-lockup.svg'], 'image/svg+xml');
+    const inner = Array.from(doc.documentElement.children).filter(function (n) { return n.tagName !== 'title'; }).map(function (n) { return n.outerHTML; }).join('');
+    const W = LOCKUP_W;
+    const pad = 8;           /* 0.25 × 32 */
+    const L = 'font-family="Noto Sans KR, system-ui, sans-serif" font-size="3.2" fill="#5a6678"';
+    const ln = 'stroke="#5a6678" stroke-width="0.15" fill="none"';
+    const vb = [-pad - 6, -pad - 10, W + pad * 2 + 12, 32 + pad * 2 + 20];
+    const F = 32 * 0.56;
+    const top = (32 - F) / 2;
+    const svg = '<svg class="diagram" viewBox="' + vb.join(' ') + '" role="img" aria-label="가로 조합 비율: 타일 1, 간격 0.31, 글자 크기 0.56, 둘레 여백 0.25">'
+      + '<rect x="' + (-pad) + '" y="' + (-pad) + '" width="' + (W + pad * 2) + '" height="' + (32 + pad * 2) + '" fill="#f4f6f9" stroke="#5a6678" stroke-width="0.15" stroke-dasharray="0.8 0.6"/>'
+      + inner
+      /* 타일 한 변 */
+      + '<path ' + ln + ' d="M0 -10V-12M32 -10V-12M0 -11H32"/><text ' + L + ' x="16" y="-12.6" text-anchor="middle">1</text>'
+      /* 간격 */
+      + '<path ' + ln + ' d="M32 42V44M' + (32 + 9.92) + ' 42V44M32 43H' + (32 + 9.92) + '"/><text ' + L + ' x="' + (32 + 4.96) + '" y="47.6" text-anchor="middle">0.31</text>'
+      /* 글자 크기 (줄 높이 1의 상자) */
+      + '<rect x="' + (32 + 9.92) + '" y="' + top + '" width="' + (W - 32 - 9.92) + '" height="' + F + '" fill="none" stroke="#1f5fbf" stroke-width="0.12" stroke-dasharray="0.6 0.4"/>'
+      + '<path ' + ln + ' d="M' + (W + 3) + ' ' + top + 'H' + (W + 5) + 'M' + (W + 3) + ' ' + (top + F) + 'H' + (W + 5) + 'M' + (W + 4) + ' ' + top + 'V' + (top + F) + '"/>'
+      + '<text ' + L + ' x="' + (W + 5.6) + '" y="17.1">0.56</text>'
+      /* 둘레 여백 */
+      + '<path ' + ln + ' d="M' + (-pad) + ' 16H0"/><text ' + L + ' x="' + (-pad / 2) + '" y="14.6" text-anchor="middle">0.25</text>'
+      + '</svg>';
+    $('diagram-wrap').innerHTML = svg;
+  })();
+
+  /* 파일 카드 */
+  const FILE_INFO = [
+    ['phew-go-lockup.svg', '가로 조합', false, false],
+    ['phew-go-lockup-on-dark.svg', '가로 조합, 짙은 바탕용', true, false],
+    ['phew-go-symbol.svg', '심볼', false, true],
+    ['phew-go-symbol-on-dark.svg', '심볼, 짙은 바탕용', true, true],
+    ['phew-go-wordmark.svg', '워드마크', false, false],
+    ['phew-go-wordmark-on-dark.svg', '워드마크, 짙은 바탕용', true, false],
+    ['phew-go-favicon.svg', '파비콘 (다크 모드 대응)', false, true],
+  ];
+  const bytes = (s) => new Blob([s]).size;
+  function fileCard(f, i) {
+    return '<article class="file">'
+      + '<div class="file-preview' + (f[2] ? ' navy' : '') + (f[3] ? ' sym' : '') + '"><img alt="" src="data:image/svg+xml,' + encodeURIComponent(FILES[f[0]]) + '"></div>'
+      + '<div class="file-body"><span class="file-name">' + f[0] + '</span>'
+      + '<div class="file-row"><span class="t12 muted num">' + f[1] + ', ' + bytes(FILES[f[0]]).toLocaleString('ko-KR') + '바이트</span>'
+      + '<button type="button" class="btn" data-copy="' + i + '" aria-live="polite">SVG 복사</button></div>'
+      + '<div class="fallback" id="fallback-' + i + '"></div></div></article>';
+  }
+  $('files').innerHTML = '<div class="files-wide">' + FILE_INFO.map(function (f, i) { return f[3] ? '' : fileCard(f, i); }).join('') + '</div>'
+    + '<div class="files-sym">' + FILE_INFO.map(function (f, i) { return f[3] ? fileCard(f, i) : ''; }).join('') + '</div>';
+
+  function copyText(text, btn, fallbackId) {
+    const done = function () { btn.textContent = '복사했어요'; setTimeout(function () { btn.textContent = btn.dataset.label; }, 1600); };
+    const fail = function () {
+      const box = $(fallbackId);
+      box.innerHTML = '<label class="t12 muted" for="' + fallbackId + '-t">복사가 막혀 있어요. 아래 코드를 선택해서 복사해 주세요.</label><textarea class="copy-fallback" id="' + fallbackId + '-t" readonly></textarea>';
+      const ta = box.querySelector('textarea');
+      ta.value = text;
+      ta.focus();
+      ta.select();
+    };
+    btn.dataset.label = btn.dataset.label || btn.textContent;
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fail);
+      else fail();
+    } catch (e) { fail(); }
+  }
+  $('files').addEventListener('click', function (e) {
+    const btn = e.target.closest('[data-copy]');
+    if (!btn) return;
+    const f = FILE_INFO[+btn.dataset.copy];
+    copyText(FILES[f[0]], btn, 'fallback-' + btn.dataset.copy);
+  });
+
+  $('component-code').textContent = [
+    "import { Logo } from './Logo';",
+    '',
+    '<Logo variant="lockup" tone="light" size={24} />   // 밝은 바탕, 가로 조합',
+    '<Logo variant="lockup" tone="dark" size={24} />    // 네이비 바탕',
+    '<Logo variant="symbol" size={32} />                // 심볼만',
+    '<Logo variant="wordmark" size={64} />              // 워드마크만 (글자 크기 = size × 0.56)',
+  ].join('\n');
+
+  /* 파비콘 */
+  const fav = $('favicon');
+  if (fav) fav.href = 'data:image/svg+xml,' + encodeURIComponent(FILES['phew-go-favicon.svg']);
+})();
+</script>
+
+</html>

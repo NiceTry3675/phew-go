@@ -1,0 +1,21 @@
+{
+  "asOf": "2026-11-27",
+  "scope": "태그 누락으로 조사한 개발 자원 3개",
+  "resources": [
+    {
+      "id": "dev-a",
+      "ownerTeam": "애플리케이션 개발",
+      "status": "확인 완료"
+    },
+    {
+      "id": "dev-b",
+      "ownerTeam": "AI 데이터",
+      "status": "확인 완료"
+    },
+    {
+      "id": "dev-c",
+      "ownerTeam": null,
+      "status": "확인 중"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+From: =?utf-8?b?7J2064+E7Jyk?= <doyun@skala.example>
+To: =?utf-8?b?7J207LGE7J2A?= <client_jieun@bareun-logistics.example>, =?utf-8?b?67Cw7IiY66+8?= <soomin@skala.example>
+Cc: =?utf-8?b?7KCV7ZWY64qY?= <haneul@skala.example>
+Subject: Re: =?utf-8?b?ZXZlbnRJZOqwgCDqsJnsnYAg7JqU7LKt7J20IOuRkCDrsogg7KCB7J6s65Cp64uI64uk?=
+Date: Tue, 17 Nov 2026 09:30:00 +0900
+Message-ID: <w042@mail.skala.example>
+X-Synthetic-Data: true
+In-Reply-To: <w041@mail.skala.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+동시 요청 시험 환경을 준비하겠습니다. 단일 인스턴스뿐 아니라 두 인스턴스에서 동시에 받는 경우도 확인하겠습니다.
+
+관련 현재 문서: DOC-PU02, DOC-PU01
+
+[가상 업무 기록]

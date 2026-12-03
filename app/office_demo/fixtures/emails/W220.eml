@@ -1,0 +1,17 @@
+From: =?utf-8?b?7LCo7ISx66+8?= <seongmin@skala.example>
+To: =?utf-8?b?7JWI7Jyg7KeE?= <yujin@skala.example>, =?utf-8?b?7Jik7ZWY64KY?= <hana@skala.example>
+Cc: =?utf-8?b?7J207KSA7Zi4?= <junho@skala.example>
+Subject: =?utf-8?b?66Gc6re4IOyDmO2UjOqzvCDshJzruYTsiqTrs4Qg7KCE7LK0IOygkOqygCDqsrDqs7wg6rWs67aE?=
+Date: Wed, 25 Nov 2026 11:07:00 +0900
+Message-ID: <w220@mail.skala.example>
+X-Synthetic-Data: true
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+access_log_redacted.log는 공유 가능한 필드만 남긴 예시입니다. path, status, duration_ms, trace_id를 담았습니다. 샘플에서 토큰이 안 보인다고 모든 서비스의 로그 제거가 끝난 것은 아닙니다.
+Atlas와 Pulse의 정상, 오류, 인증 실패 경로를 나눠 점검하겠습니다.
+
+관련 현재 문서: DOC-HB04
+
+[가상 업무 기록]

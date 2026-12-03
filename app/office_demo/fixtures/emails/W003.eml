@@ -1,0 +1,16 @@
+From: =?utf-8?b?7ZWc7KeA7Zi4?= <jiho@skala.example>
+To: =?utf-8?b?67CV66+87KSA?= <minjun@skala.example>, =?utf-8?b?7KCV7ZWY64qY?= <haneul@skala.example>
+Subject: Re: =?utf-8?b?7KO866y4IOuqqeuhnSB0b3RhbENvdW50IO2VhOuTnCDtmZXsnbgg67aA7YOB65Oc66a964uI64uk?=
+Date: Mon, 16 Nov 2026 10:29:00 +0900
+Message-ID: <w003@mail.skala.example>
+X-Synthetic-Data: true
+In-Reply-To: <w002@mail.skala.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+확인했습니다. 전체 건수는 응답값을 쓰고 프론트에서 목록 길이로 계산하지 않겠습니다. 빈 배열 케이스까지 연결해 두었습니다.
+
+관련 현재 문서: DOC-AT03
+
+[가상 업무 기록]

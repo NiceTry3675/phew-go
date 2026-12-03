@@ -1,0 +1,16 @@
+From: =?utf-8?b?67CV66+87KSA?= <minjun@skala.example>
+To: =?utf-8?b?7ZWc7KeA7Zi4?= <jiho@skala.example>, =?utf-8?b?7KCV7ZWY64qY?= <haneul@skala.example>
+Subject: Re: =?utf-8?b?7KO866y4IOuqqeuhnSB0b3RhbENvdW50IO2VhOuTnCDtmZXsnbgg67aA7YOB65Oc66a964uI64uk?=
+Date: Mon, 16 Nov 2026 10:18:00 +0900
+Message-ID: <w002@mail.skala.example>
+X-Synthetic-Data: true
+In-Reply-To: <w001@mail.skala.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+별도 호출 없이 목록 응답에 totalCount를 넣겠습니다. page와 pageSize도 같이 반환합니다. 마지막 페이지 이후 조회는 빈 배열로 처리하고 계약 문서를 수정했습니다.
+
+관련 현재 문서: DOC-AT03
+
+[가상 업무 기록]

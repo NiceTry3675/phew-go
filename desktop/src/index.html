@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'" />
+    <title>Phew, Go! 에이전트</title>
+    <link rel="stylesheet" href="app.css" />
+  </head>
+  <body>
+    <header>
+      <button id="back" class="icon-button" hidden aria-label="뒤로">
+        <svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3 5 8l5 5" /></svg>
+      </button>
+      <!-- 로고 심볼 (어두운 바탕용). 좌표는 docs/design/logo/phew-go-symbol-on-dark.svg 그대로다 -->
+      <svg id="logo" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true">
+        <rect width="32" height="32" rx="8" fill="#ffffff" />
+        <path fill="#112d53" d="M16.4 5.6A7 7 0 0 1 23.4 12.6C23.4 20.3 19.2 24.97 12.43 27.07L10.8 24.03C13.83 22.63 15.47 21.23 16.05 19.59A7 7 0 0 1 16.4 5.6Z" />
+      </svg>
+      <div class="brand">
+        <strong id="title">Phew, Go!</strong>
+        <span id="state">실행 준비 완료</span>
+      </div>
+      <button id="settings" class="icon-button" aria-label="설정">
+        <svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M2 4.5h7M12.5 4.5H14M2 11.5h1.5M7 11.5h7" /><circle cx="10.75" cy="4.5" r="1.75" /><circle cx="5.25" cy="11.5" r="1.75" /></svg>
+      </button>
+      <button id="hide" class="icon-button" aria-label="패널 숨기기">
+        <svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 8h10" /></svg>
+      </button>
+    </header>
+    <main><div id="view"></div></main>
+    <!-- 시연을 기록하거나 스킬을 실행하는 동안의 작은 모양. 화면을 가리지 않게 패널 대신 이것만 남긴다 -->
+    <div id="pill" hidden>
+      <span id="pill-dot"></span>
+      <span id="pill-text"></span>
+      <button id="pill-action" class="button"></button>
+    </div>
+    <footer id="status">백엔드 연결 중…</footer>
+    <script src="renderer.js"></script>
+  </body>
+</html>

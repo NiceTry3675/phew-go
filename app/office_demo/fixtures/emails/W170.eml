@@ -1,0 +1,18 @@
+From: =?utf-8?b?67CV66+87KSA?= <minjun@skala.example>
+To: =?utf-8?b?7ZWc7KeA7Zi4?= <jiho@skala.example>, =?utf-8?b?7ISc7KeA7JuQ?= <jiwon@skala.example>
+Cc: =?utf-8?b?7KCV7ZWY64qY?= <haneul@skala.example>
+Subject: Re: =?utf-8?b?7KO866y4IOuqqeuhnSDrp4jsp4Drp4kg7Y6Y7J207KeA7JmAIDDqsbQg7ZGc7IucIO2ZleyduA==?=
+Date: Tue, 24 Nov 2026 12:49:00 +0900
+Message-ID: <w170@mail.skala.example>
+X-Synthetic-Data: true
+In-Reply-To: <w169@mail.skala.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+API는 items와 totalCount를 별도로 반환합니다. 범위를 벗어난 마지막 페이지는 빈 배열을 정상 응답으로 돌려줍니다. totalCount를 현재 페이지의 items.length로 대체하면 안 됩니다.
+잘못된 상태 코드 입력은 400과 INVALID_STATUS이며 정상 0건과 구분됩니다.
+
+관련 현재 문서: DOC-AT02, DOC-AT03, DOC-AT04
+
+[가상 업무 기록]

@@ -1,0 +1,17 @@
+From: =?utf-8?b?7KGw7J2A7ISc?= <eunseo@skala.example>
+To: =?utf-8?b?7Iug7J6s7JuQ?= <jaewon@skala.example>, =?utf-8?b?7Jyk7LGE7JuQ?= <chaewon@skala.example>
+Cc: =?utf-8?b?7LWc7Zic7KeE?= <hyejin@skala.example>
+Subject: Re: =?utf-8?b?67mE7Zmc7ISxIOyYiOyCsCDsvZTrk5zsnZgg7J207KCEIOuCtOyXrSDtkZzsi5w=?=
+Date: Mon, 23 Nov 2026 12:44:00 +0900
+Message-ID: <w071@mail.skala.example>
+X-Synthetic-Data: true
+In-Reply-To: <w070@mail.skala.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+새 요청에서는 선택 불가로 하고 기존 요청 조회에는 이름을 유지해야 합니다. 조회용 코드 사전과 선택 가능한 목록을 분리하겠습니다.
+
+관련 현재 문서: DOC-BR02, DOC-BR04
+
+[가상 업무 기록]

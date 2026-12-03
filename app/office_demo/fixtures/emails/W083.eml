@@ -1,0 +1,16 @@
+From: =?utf-8?b?7J2064+E7Jyk?= <doyun@skala.example>
+To: =?utf-8?b?7J207KSA7Zi4?= <junho@skala.example>, =?utf-8?b?67CV66+87KSA?= <minjun@skala.example>
+Subject: Re: =?utf-8?b?6riI7JqU7J28IOqwnOuwnCDtmZjqsr0g67Cw7Y+sIOustuydjA==?=
+Date: Wed, 25 Nov 2026 09:27:00 +0900
+Message-ID: <w083@mail.skala.example>
+X-Synthetic-Data: true
+In-Reply-To: <w082@mail.skala.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+배포 전 상태 점검과 되돌리기 방법을 정리했습니다. 서비스별 이미지 버전과 확인 담당을 배포 로그에 남기겠습니다.
+
+관련 현재 문서: DOC-HB02
+
+[가상 업무 기록]

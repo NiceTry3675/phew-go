@@ -1,0 +1,18 @@
+From: =?utf-8?b?7KGw7J2A7ISc?= <eunseo@skala.example>
+To: =?utf-8?b?7Iug7J6s7JuQ?= <jaewon@skala.example>, =?utf-8?b?7Jyk7LGE7JuQ?= <chaewon@skala.example>
+Cc: =?utf-8?b?7LWc7Zic7KeE?= <hyejin@skala.example>
+Subject: Re: =?utf-8?b?6riI7JWhIOyJvO2RnCDsnoXroKXqs7wg67mIIOyeheugpeydmCDsoIDsnqUg7LCo7J20?=
+Date: Fri, 27 Nov 2026 13:35:00 +0900
+Message-ID: <w209@mail.skala.example>
+X-Synthetic-Data: true
+In-Reply-To: <w208@mail.skala.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+ERP 전송 전 정규화는 하되 사용자가 입력하지 않은 값을 자동으로 0원으로 만들지 않겠습니다. 화면 문자열과 저장할 숫자를 구분해 관리하겠습니다.
+공급가액과 부가세 포함 총액의 필드 의미도 매핑표대로 유지합니다. 변환 후 값만 비교하면 잘못된 필드를 보내도 발견하기 어렵습니다.
+
+관련 현재 문서: DOC-BR01, DOC-BR04
+
+[가상 업무 기록]

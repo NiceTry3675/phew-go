@@ -1,0 +1,16 @@
+From: =?utf-8?b?67CV66+87KSA?= <minjun@skala.example>
+To: =?utf-8?b?64W47ISc7ZiE?= <seohyun@skala.example>, =?utf-8?b?7KCV7ZWY64qY?= <haneul@skala.example>
+Subject: Re: AT-Q02 =?utf-8?b?7ZWE7YSwIOuzteybkCDsmKTrpZgg7J6s7ZiEIOyekOujjA==?=
+Date: Fri, 27 Nov 2026 16:15:00 +0900
+Message-ID: <w020@mail.skala.example>
+X-Synthetic-Data: true
+In-Reply-To: <w019@mail.skala.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+URL 파싱 전에 초기값이 적용되는 순서 문제였습니다. 오늘 15:50 수정 빌드를 올렸습니다. 재조회가 두 번 나가던 부분도 함께 정리했습니다.
+
+관련 현재 문서: DOC-AT06, DOC-AT04
+
+[가상 업무 기록]

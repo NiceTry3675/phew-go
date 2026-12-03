@@ -1,0 +1,19 @@
+{
+  "about": "가르치기 시연의 짧은 대본. 업무포털의 작업 현황과 근태 프로그램에서 확인만 한다 (등록은 하지 않는다). desktop/scripts/demo-teach.js 가 읽는다.",
+  "goal": "고객이 어떤 업무의 진행 상태를 물으면 업무포털의 작업 현황에서 그 업무를 찾아 확인하고, 담당자가 그 무렵 자리에 있는지 근태 프로그램에서 확인해 알려 준다.",
+  "varies": "요청마다 묻는 업무와 그 업무의 담당자가 다르다.",
+  "request": "고객포털 개편의 배포 전 변경 목록 정리가 12월 3일에 끝나는지, 담당하시는 분이 그 주에 자리에 계신지 알려 주세요.",
+  "name": "task-status-quick-check",
+  "note": "확인만 하고 아무것도 등록하거나 바꾸지 않는다. 업무를 찾지 못하면 추측하지 말고 그렇게 보고한다.",
+  "try": "배송 상태 문구 통일 작업이 끝났는지, 담당하시는 분이 이번 주에 자리에 계신지 알려 주세요.",
+  "steps": [
+    { "activate": "Google Chrome", "url": "http://127.0.0.1:8781/office-demo/portal.html" },
+    { "app": "Google Chrome", "click": "작업 현황", "role": "AXButton" },
+    { "app": "Google Chrome", "type": "검색어", "value": "변경 목록" },
+    { "app": "Google Chrome", "click": "조회", "role": "AXButton" },
+    { "activate": "demo-apps/attendance/build/스칼라 근태.app" },
+    { "app": "스칼라 근태", "click": "초기화", "role": "AXButton" },
+    { "app": "스칼라 근태", "type": "성명", "value": "박민준" },
+    { "app": "스칼라 근태", "click": "조회", "role": "AXButton" }
+  ]
+}

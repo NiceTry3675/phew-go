@@ -1,0 +1,17 @@
+From: =?utf-8?b?67Cw7IiY66+8?= <soomin@skala.example>
+To: =?utf-8?b?7J207LGE7J2A?= <client_jieun@bareun-logistics.example>, =?utf-8?b?64W47ISc7ZiE?= <seohyun@skala.example>
+Cc: =?utf-8?b?7KCV7ZWY64qY?= <haneul@skala.example>
+Subject: Re: =?utf-8?b?7Jik656Y65CcIOuwsOyGoSDsnbTrsqTtirgg7LKY66asIOyInOyEnA==?=
+Date: Mon, 23 Nov 2026 12:40:00 +0900
+Message-ID: <w050@mail.skala.example>
+X-Synthetic-Data: true
+In-Reply-To: <w049@mail.skala.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+occurredAt을 비교해 오래된 이벤트는 이력에만 남기겠습니다. 이벤트 수신 시각과 실제 발생 시각을 둘 다 기록합니다.
+
+관련 현재 문서: DOC-PU01, DOC-PU04
+
+[가상 업무 기록]

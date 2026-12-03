@@ -1,0 +1,15 @@
+From: =?utf-8?b?7ZWc67O0656M?= <boram@skala.example>
+To: =?utf-8?b?7KCV7ZWY64qY?= <haneul@skala.example>
+Subject: =?utf-8?b?7KO86rCEIOuztOqzoCBQREYg7ZGcIOyYpOuluOyqveydtCDsnpjrpr3ri4jri6Q=?=
+Date: Thu, 26 Nov 2026 15:17:00 +0900
+Message-ID: <w121@mail.skala.example>
+X-Synthetic-Data: true
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+주간 보고를 PDF로 뽑으면 맨 오른쪽 결정 요청 열이 잘립니다. 표 너비를 줄이거나 가로 방향으로 바꿔야 할 것 같습니다.
+
+관련 현재 문서: DOC-PM01, DOC-STR01
+
+[가상 업무 기록]

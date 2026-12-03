@@ -1,0 +1,17 @@
+From: =?utf-8?b?7J2064+E7Jyk?= <doyun@skala.example>
+To: =?utf-8?b?67CV66+87KSA?= <minjun@skala.example>, =?utf-8?b?7Jik7ZWY64KY?= <hana@skala.example>
+Cc: =?utf-8?b?7J207KSA7Zi4?= <junho@skala.example>
+Subject: Re: =?utf-8?b?6rCc67CcIO2ZmOqyvSDqsr3rs7TqsIAg67CY67O165Cp64uI64uk?=
+Date: Wed, 18 Nov 2026 15:20:00 +0900
+Message-ID: <w080@mail.skala.example>
+X-Synthetic-Data: true
+In-Reply-To: <w079@mail.skala.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+요청 수가 0인 구간에서 잘못된 기본값을 쓰고 있었습니다. 20건 미만은 저트래픽 참고로 분리하고 환경명을 제목에 넣겠습니다.
+
+관련 현재 문서: DOC-HB01
+
+[가상 업무 기록]

@@ -1,0 +1,15 @@
+From: =?utf-8?b?7ISc7Jyk7KeA?= <yunji@skala.example>
+To: =?utf-8?b?7KCV7ZWY64qY?= <haneul@skala.example>, =?utf-8?b?6rOg66+87JWE?= <client_mina@haesol-retail.example>
+Subject: CSV =?utf-8?b?64K066Ck67Cb6riwIOyalOyyreydgCDri6TsnYwg7LCo7IiY66GcIOygleumrO2VmOqyoOyKteuLiOuLpA==?=
+Date: Mon, 23 Nov 2026 15:42:00 +0900
+Message-ID: <w016@mail.skala.example>
+X-Synthetic-Data: true
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+지난 리뷰에서 CSV 내려받기 요청이 있었습니다. 조회 오류 수정과 같이 묶여 있는데 신규 기능으로 분리하는 게 맞겠습니다. 내보낼 열과 권한 범위도 아직 정해지지 않았습니다.
+
+관련 현재 문서: DOC-BIZ01, DOC-AT01
+
+[가상 업무 기록]

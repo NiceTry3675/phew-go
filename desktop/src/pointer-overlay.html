@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'" />
+    <!-- 이 제목으로 HCU 가 화면을 찍을 때 이 창을 뺀다 (PointerFeed.overlayWindowTitle). 바꾸면 커서가 모델이 보는 화면에 찍힌다. -->
+    <title>HCU Pointer Overlay</title>
+    <style>
+      :root {
+        --c-blue: #1f5fbf;
+        --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+        --move: 220ms;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: transparent;
+        font-family: "Pretendard Variable", "Pretendard", "Noto Sans KR", system-ui, sans-serif;
+      }
+      /* 커서의 뾰족한 끝이 좌표에 오도록 (0,0) 에 끝을 둔다. */
+      #pointer {
+        position: absolute;
+        left: 0;
+        top: 0;
+        opacity: 0;
+        transition: transform var(--move) var(--ease-out), opacity 180ms linear;
+        will-change: transform;
+      }
+      #pointer.on {
+        opacity: 1;
+      }
+      #pointer svg {
+        display: block;
+        filter: drop-shadow(0 2px 6px rgb(17 45 83 / 0.45));
+        transform-origin: 0 0;
+        transition: transform 110ms var(--ease-out);
+      }
+      #pointer.press svg {
+        transform: scale(0.86);
+      }
+      #chip {
+        position: absolute;
+        left: 20px;
+        top: 24px;
+        padding: 2px 8px;
+        border-radius: 999px;
+        background: var(--c-blue);
+        color: #fff;
+        font-size: 11px;
+        font-weight: 600;
+        line-height: 18px;
+        white-space: nowrap;
+        opacity: 0;
+        transition: opacity 160ms linear;
+      }
+      #chip.on {
+        opacity: 1;
+      }
+      .ripple {
+        position: absolute;
+        left: -16px;
+        top: -16px;
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        border: 2px solid var(--c-blue);
+        background: rgb(31 95 191 / 0.18);
+        animation: ripple 460ms var(--ease-out) forwards;
+      }
+      @keyframes ripple {
+        from {
+          transform: scale(0.3);
+          opacity: 0.95;
+        }
+        to {
+          transform: scale(1.35);
+          opacity: 0;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        #pointer {
+          transition: opacity 180ms linear;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="pointer">
+      <svg width="26" height="30" viewBox="0 0 26 30" aria-hidden="true">
+        <path d="M1.5 1.5 L1.5 23.5 L7.6 18.2 L11.6 27.6 L15.8 25.8 L11.8 16.6 L19.8 16.2 Z" fill="#1f5fbf" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" />
+      </svg>
+      <div id="chip"></div>
+    </div>
+    <script>
+      const pointer = document.getElementById("pointer");
+      const chip = document.getElementById("chip");
+      const MOVE_MS = 220;
+      let chipTimer = null;
+      let pressTimer = null;
+      let shown = false;
+
+      // 메인 프로세스가 부른다. x, y 는 이 창 안의 좌표다.
+      window.pointerEvent = ({ x, y, label, press }) => {
+        const first = !shown;
+        if (first) pointer.style.transition = "opacity 180ms linear"; // 처음에는 날아오지 않고 그 자리에서 나타난다
+        pointer.style.transform = `translate(${x}px, ${y}px)`;
+        if (first) {
+          void pointer.offsetWidth;
+          pointer.style.transition = "";
+          shown = true;
+        }
+        pointer.classList.add("on");
+
+        chip.textContent = label ?? "";
+        chip.classList.toggle("on", Boolean(label));
+        clearTimeout(chipTimer);
+        chipTimer = setTimeout(() => chip.classList.remove("on"), 1400);
+
+        clearTimeout(pressTimer);
+        if (press) {
+          // 도착할 즈음에 누르는 모양과 물결을 보인다.
+          pressTimer = setTimeout(() => {
+            pointer.classList.add("press");
+            const holder = document.createElement("div");
+            holder.style.cssText = `position:absolute;left:${x}px;top:${y}px`;
+            const ripple = document.createElement("div");
+            ripple.className = "ripple";
+            holder.appendChild(ripple);
+            document.body.insertBefore(holder, pointer);
+            setTimeout(() => holder.remove(), 500);
+            setTimeout(() => pointer.classList.remove("press"), 150);
+          }, first ? 0 : MOVE_MS - 40);
+        }
+      };
+      window.pointerHide = () => {
+        pointer.classList.remove("on");
+        chip.classList.remove("on");
+        shown = false;
+      };
+    </script>
+  </body>
+</html>

@@ -1,0 +1,17 @@
+From: =?utf-8?b?7J207LGE7J2A?= <client_jieun@bareun-logistics.example>
+To: =?utf-8?b?7KCV7ZWY64qY?= <haneul@skala.example>, =?utf-8?b?67Cw7IiY66+8?= <soomin@skala.example>
+Subject: Re: Pulse =?utf-8?b?7J2067Kk7Yq4IOyImOyLoOqzvCDstZzsooUg67CY7JiBIOuLqOqzhCDqtazrtoQ=?=
+Date: Mon, 16 Nov 2026 13:03:00 +0900
+Message-ID: <w153@mail.skala.example>
+X-Synthetic-Data: true
+In-Reply-To: <w152@mail.skala.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+파트너 쪽에서는 202 이후 처리 결과를 따로 확인해야 한다는 설명이 필요합니다. 입력 오류를 같은 값으로 반복 보내지 않도록 오류 코드별 동작을 정리해 전달하겠습니다.
+일정 확정 전에 테스트 데이터와 환경 준비 여부를 함께 확인해 주세요. 실제 배송 정보 대신 합성 샘플로 검토하겠습니다.
+
+관련 현재 문서: DOC-PU01, DOC-PU03, DOC-PU04
+
+[가상 업무 기록]

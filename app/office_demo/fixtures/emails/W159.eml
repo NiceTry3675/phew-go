@@ -1,0 +1,17 @@
+From: =?utf-8?b?7KGw7J2A7ISc?= <eunseo@skala.example>
+To: =?utf-8?b?7Jyk7LGE7JuQ?= <chaewon@skala.example>, =?utf-8?b?7LWc7Zic7KeE?= <hyejin@skala.example>
+Subject: Re: Bridge =?utf-8?b?6rWs66ekIOyalOyyrSDslpHsi53qs7wg6rKA7YagIOuLtOuLuSDtmZXsnbg=?=
+Date: Thu, 19 Nov 2026 14:42:00 +0900
+Message-ID: <w159@mail.skala.example>
+X-Synthetic-Data: true
+In-Reply-To: <w158@mail.skala.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+화면 이름과 ERP 필드명이 다른 부분을 매핑표에 남기겠습니다. 신규 요청에서 선택 가능한 예산 코드 목록과 기존 요청에 표시할 코드 정보는 조회 목적이 다릅니다.
+증빙 누락 사유는 첨부 파일명으로 대신하지 않고 별도 값으로 저장하겠습니다.
+
+관련 현재 문서: DOC-BR01, DOC-BR02, DOC-BR04
+
+[가상 업무 기록]

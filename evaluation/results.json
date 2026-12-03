@@ -1,0 +1,4410 @@
+{
+  "pack": "team",
+  "cards": 37,
+  "index_documents": 367,
+  "typed_ontology": {
+    "nodes": 431,
+    "edges": 696,
+    "relations": [
+      "belongs_to",
+      "field_of",
+      "supported_by",
+      "contact"
+    ]
+  },
+  "methods": {
+    "bm25": [
+      {
+        "q": "문헌 수집 배치가 멈추면 어떻게 해요?",
+        "expected": "answer",
+        "relevant": [
+          "a1#steps",
+          "a1#cautions",
+          "a1#faq:rerun",
+          "a1#faq:dup"
+        ],
+        "hits": [
+          "a1#faq:rerun",
+          "a1#steps",
+          "a1#next",
+          "a1#summary",
+          "a1#file:일일 수집 배치 안내",
+          "a7#cautions",
+          "a5#steps",
+          "a7#faq:rush",
+          "p1#steps",
+          "a1#cautions"
+        ],
+        "rank": 1,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": true
+      },
+      {
+        "q": "문헌 검색 결과는 어디서 확인하나요?",
+        "expected": "answer",
+        "relevant": [
+          "a1#next",
+          "a1#steps",
+          "a1#file:일일 수집 배치 안내",
+          "a1#file:중복 제거 규칙"
+        ],
+        "hits": [
+          "p6#next",
+          "jh1#cautions",
+          "po1#next",
+          "jh2#faq:jh2page",
+          "pu3#next",
+          "po1#rule",
+          "po1#faq:po1q2",
+          "a4#next",
+          "pu5#file:접근 로그 점검 결과",
+          "po1#file:포털 범위와 검수 기준"
+        ],
+        "rank": null,
+        "route": "delegate",
+        "route_correct": false,
+        "citation_correct": false
+      },
+      {
+        "q": "스크리닝 임계값을 바꾸려면 누구 확인이 필요해요?",
+        "expected": "answer",
+        "relevant": [
+          "a2#approver",
+          "a2#rule",
+          "a2#cautions",
+          "a2#faq:why73",
+          "a2#faq:when",
+          "a2#faq:default"
+        ],
+        "hits": [
+          "a2#faq:default",
+          "a2#cautions",
+          "a5#faq:query",
+          "a6#summary",
+          "a3#steps",
+          "a2#steps",
+          "a3#faq:spot",
+          "a2#done",
+          "a3#faq:volume",
+          "a2#approver"
+        ],
+        "rank": 1,
+        "route": "delegate",
+        "route_correct": false,
+        "citation_correct": false
+      },
+      {
+        "q": "스크리닝 임계값은 언제 점검해요?",
+        "expected": "answer",
+        "relevant": [
+          "a2#next",
+          "a2#cautions",
+          "a2#faq:when",
+          "a2#faq:default"
+        ],
+        "hits": [
+          "p8#due",
+          "p3#faq:p3q1",
+          "a2#done",
+          "a2#faq:when",
+          "a5#due",
+          "a2#steps",
+          "a2#file:금요일 임계값 점검 기록",
+          "p8#faq:p8q1",
+          "p8#summary",
+          "p5#faq:p5q1"
+        ],
+        "rank": 4,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": true
+      },
+      {
+        "q": "PV 미팅은 언제인가요?",
+        "expected": "answer",
+        "relevant": [
+          "a3#due",
+          "a3#next"
+        ],
+        "hits": [
+          "a3#due",
+          "a3#done",
+          "a3#faq:spot",
+          "a3#steps",
+          "a3#approver",
+          "a3#faq:volume",
+          "a3#faq:criteria",
+          "a3#file:PV팀 주간 검토 준비 메모",
+          "a3#file:PV팀 주간 검토 회의록",
+          "a3#summary"
+        ],
+        "rank": 1,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": true
+      },
+      {
+        "q": "PV 미팅 전에 무엇을 준비하나요?",
+        "expected": "answer",
+        "relevant": [
+          "a3#next",
+          "a3#steps"
+        ],
+        "hits": [
+          "a3#next",
+          "p3#next",
+          "a3#steps",
+          "a3#faq:spot",
+          "a3#faq:volume",
+          "a3#file:PV팀 주간 검토 준비 메모",
+          "a3#done",
+          "p1#next",
+          "p3#faq:p3q2",
+          "p5#next"
+        ],
+        "rank": 1,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": true
+      },
+      {
+        "q": "요약 기준은 몇 문장인가요?",
+        "expected": "answer",
+        "relevant": [
+          "p4#cautions",
+          "p4#faq:p4q1"
+        ],
+        "hits": [
+          "p4#faq:p4q1",
+          "p3#rule",
+          "p3#faq:p3q2",
+          "p3#done",
+          "p3#summary",
+          "p4#steps",
+          "p4#done",
+          "p4#cautions",
+          "p4#next",
+          "p4#summary"
+        ],
+        "rank": 1,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": true
+      },
+      {
+        "q": "요약 기준 문서는 어디 있나요?",
+        "expected": "answer",
+        "relevant": [
+          "p4#file:문헌 요약 기준"
+        ],
+        "hits": [
+          "p4#steps",
+          "p4#done",
+          "p4#file:문헌 요약 기준",
+          "p4#summary",
+          "p3#file:문헌 요약 기준",
+          "p4#cautions",
+          "p4#next",
+          "p4#faq:p4q1",
+          "p3#rule",
+          "p6#file:문헌 요약 2차 납품 범위"
+        ],
+        "rank": 3,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": true
+      },
+      {
+        "q": "저널 새 포맷 파서를 추가할 때 표본 문헌은 몇 편인가요?",
+        "expected": "answer",
+        "relevant": [
+          "a7#steps",
+          "a7#cautions",
+          "a7#faq:add",
+          "a7#faq:rush"
+        ],
+        "hits": [
+          "a7#faq:add",
+          "a7#next",
+          "a7#steps",
+          "a7#done",
+          "a7#summary",
+          "a7#file:저널 포맷 목록",
+          "a7#faq:rush",
+          "a7#file:저널 포맷 파서 안내",
+          "a7#approver",
+          "a7#cautions"
+        ],
+        "rank": 1,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": true
+      },
+      {
+        "q": "파서 회귀 검사는 어떻게 하나요?",
+        "expected": "answer",
+        "relevant": [
+          "a7#done",
+          "a7#steps",
+          "a7#cautions",
+          "a7#faq:add",
+          "a7#faq:rush"
+        ],
+        "hits": [
+          "a7#faq:add",
+          "a7#cautions",
+          "a7#steps",
+          "a7#done",
+          "a7#faq:rush",
+          "p1#steps",
+          "a4#faq:sample",
+          "a3#faq:criteria",
+          "po1#done",
+          "a4#faq:gray"
+        ],
+        "rank": 1,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": true
+      },
+      {
+        "q": "담당자의 개인 계좌번호 알려주세요",
+        "expected": "delegate",
+        "relevant": [],
+        "hits": [
+          "po4#done",
+          "po4#summary",
+          "po4#next",
+          "a6#steps",
+          "pu6#steps",
+          "jh3#steps",
+          "p7#steps",
+          "jh1#steps",
+          "mj1#done",
+          "jh1#done"
+        ],
+        "rank": null,
+        "route": "delegate",
+        "route_correct": true,
+        "citation_correct": false
+      },
+      {
+        "q": "이번 분기 실제 영업이익은 얼마인가요?",
+        "expected": "delegate",
+        "relevant": [],
+        "hits": [
+          "po4#faq:po4q1",
+          "mj2#cautions",
+          "po4#rule",
+          "pu7#cautions",
+          "po1#rule",
+          "po1#faq:po1q2",
+          "mj3#next",
+          "yj1#faq:yj1csv",
+          "yj1#rule",
+          "yj1#summary"
+        ],
+        "rank": null,
+        "route": "delegate",
+        "route_correct": true,
+        "citation_correct": false
+      },
+      {
+        "q": "새 고객의 할인율을 30%로 확정해도 되나요?",
+        "expected": "delegate",
+        "relevant": [],
+        "hits": [
+          "p8#cautions",
+          "mj1#next",
+          "po6#faq:po6q2",
+          "p4#steps",
+          "po4#due",
+          "mj1#due",
+          "po1#cautions",
+          "po5#due",
+          "p2#faq:p2q2",
+          "mj1#summary"
+        ],
+        "rank": null,
+        "route": "delegate",
+        "route_correct": true,
+        "citation_correct": false
+      },
+      {
+        "q": "고객사 계약 해지 통보가 왔어요",
+        "expected": "call",
+        "relevant": [],
+        "hits": [
+          "mj2#next",
+          "mj2#file:주문 API 계약",
+          "p4#steps",
+          "a3#approver",
+          "a3#done",
+          "p1#rule",
+          "a3#due",
+          "a3#faq:volume",
+          "a2#rule",
+          "a3#faq:criteria"
+        ],
+        "rank": null,
+        "route": "call",
+        "route_correct": true,
+        "citation_correct": false
+      }
+    ],
+    "ngram": [
+      {
+        "q": "문헌 수집 배치가 멈추면 어떻게 해요?",
+        "expected": "answer",
+        "relevant": [
+          "a1#steps",
+          "a1#cautions",
+          "a1#faq:rerun",
+          "a1#faq:dup"
+        ],
+        "hits": [
+          "a1#faq:rerun",
+          "a1#summary",
+          "a1#file:일일 수집 배치 안내",
+          "a1#next",
+          "a1#steps",
+          "a1#done",
+          "a7#faq:rush",
+          "pu3#faq:pu3q1",
+          "a2#steps",
+          "a1#file:중복 제거 규칙"
+        ],
+        "rank": 1,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": true
+      },
+      {
+        "q": "문헌 검색 결과는 어디서 확인하나요?",
+        "expected": "answer",
+        "relevant": [
+          "a1#next",
+          "a1#steps",
+          "a1#file:일일 수집 배치 안내",
+          "a1#file:중복 제거 규칙"
+        ],
+        "hits": [
+          "pu2#faq:pu2q1",
+          "p5#faq:p5q1",
+          "p7#faq:p7q2",
+          "po1#faq:po1q2",
+          "a1#steps",
+          "a7#faq:rush",
+          "jh2#faq:jh2page",
+          "pu3#faq:pu3q1",
+          "po1#summary",
+          "p3#faq:p3q1"
+        ],
+        "rank": 5,
+        "route": "delegate",
+        "route_correct": false,
+        "citation_correct": false
+      },
+      {
+        "q": "스크리닝 임계값을 바꾸려면 누구 확인이 필요해요?",
+        "expected": "answer",
+        "relevant": [
+          "a2#approver",
+          "a2#rule",
+          "a2#cautions",
+          "a2#faq:why73",
+          "a2#faq:when",
+          "a2#faq:default"
+        ],
+        "hits": [
+          "a2#cautions",
+          "a2#done",
+          "a2#faq:default",
+          "a2#steps",
+          "a2#summary",
+          "a2#approver",
+          "a2#file:스크리닝 설정 파일",
+          "a2#next",
+          "a2#faq:when",
+          "a2#file:금요일 임계값 점검 기록"
+        ],
+        "rank": 1,
+        "route": "delegate",
+        "route_correct": false,
+        "citation_correct": false
+      },
+      {
+        "q": "스크리닝 임계값은 언제 점검해요?",
+        "expected": "answer",
+        "relevant": [
+          "a2#next",
+          "a2#cautions",
+          "a2#faq:when",
+          "a2#faq:default"
+        ],
+        "hits": [
+          "a2#faq:when",
+          "a2#summary",
+          "a2#approver",
+          "a2#done",
+          "a2#file:스크리닝 설정 파일",
+          "a2#steps",
+          "a2#next",
+          "a2#file:금요일 임계값 점검 기록",
+          "a2#faq:why73",
+          "a2#faq:default"
+        ],
+        "rank": 1,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": true
+      },
+      {
+        "q": "PV 미팅은 언제인가요?",
+        "expected": "answer",
+        "relevant": [
+          "a3#due",
+          "a3#next"
+        ],
+        "hits": [
+          "po1#faq:po1q1",
+          "po6#faq:po6q1",
+          "p1#faq:p1q1",
+          "po6#faq:po6q2",
+          "pu6#faq:pu6q1",
+          "a2#faq:why73",
+          "mj2#faq:mj2date",
+          "a3#faq:spot",
+          "p6#faq:p6q1",
+          "p3#faq:p3q1"
+        ],
+        "rank": null,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": false
+      },
+      {
+        "q": "PV 미팅 전에 무엇을 준비하나요?",
+        "expected": "answer",
+        "relevant": [
+          "a3#next",
+          "a3#steps"
+        ],
+        "hits": [
+          "p5#faq:p5q1",
+          "p3#faq:p3q1",
+          "a7#faq:rush",
+          "jh2#faq:jh2page",
+          "p3#faq:p3q2",
+          "po2#faq:po2q2",
+          "yj2#faq:yj2who",
+          "a3#faq:criteria",
+          "a3#steps",
+          "pu6#summary"
+        ],
+        "rank": 9,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": true
+      },
+      {
+        "q": "요약 기준은 몇 문장인가요?",
+        "expected": "answer",
+        "relevant": [
+          "p4#cautions",
+          "p4#faq:p4q1"
+        ],
+        "hits": [
+          "p4#faq:p4q1",
+          "p4#done",
+          "p4#steps",
+          "p4#file:문헌 요약 기준",
+          "p4#cautions",
+          "p4#approver",
+          "po1#faq:po1q1",
+          "po6#faq:po6q1",
+          "po6#faq:po6q2",
+          "p4#next"
+        ],
+        "rank": 1,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": true
+      },
+      {
+        "q": "요약 기준 문서는 어디 있나요?",
+        "expected": "answer",
+        "relevant": [
+          "p4#file:문헌 요약 기준"
+        ],
+        "hits": [
+          "p4#done",
+          "p4#cautions",
+          "p4#steps",
+          "p4#faq:p4q1",
+          "p4#file:문헌 요약 기준",
+          "p4#approver",
+          "p2#faq:p2q2",
+          "p7#faq:p7q2",
+          "p4#next",
+          "p4#summary"
+        ],
+        "rank": 5,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": true
+      },
+      {
+        "q": "저널 새 포맷 파서를 추가할 때 표본 문헌은 몇 편인가요?",
+        "expected": "answer",
+        "relevant": [
+          "a7#steps",
+          "a7#cautions",
+          "a7#faq:add",
+          "a7#faq:rush"
+        ],
+        "hits": [
+          "a7#file:저널 포맷 파서 안내",
+          "a7#done",
+          "a7#faq:rush",
+          "a7#cautions",
+          "a7#next",
+          "a7#approver",
+          "po1#faq:po1q1",
+          "a7#summary",
+          "po6#faq:po6q1",
+          "po6#faq:po6q2"
+        ],
+        "rank": 3,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": false
+      },
+      {
+        "q": "파서 회귀 검사는 어떻게 하나요?",
+        "expected": "answer",
+        "relevant": [
+          "a7#done",
+          "a7#steps",
+          "a7#cautions",
+          "a7#faq:add",
+          "a7#faq:rush"
+        ],
+        "hits": [
+          "a7#faq:rush",
+          "a3#faq:criteria",
+          "a7#cautions",
+          "a3#cautions",
+          "yj2#faq:yj2who",
+          "a6#faq:run",
+          "a4#faq:gray",
+          "a7#faq:add",
+          "p5#faq:p5q1",
+          "jh2#faq:jh2page"
+        ],
+        "rank": 1,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": true
+      },
+      {
+        "q": "담당자의 개인 계좌번호 알려주세요",
+        "expected": "delegate",
+        "relevant": [],
+        "hits": [
+          "po4#done",
+          "po4#next",
+          "po5#faq:po5q2",
+          "pu7#cautions",
+          "po4#summary",
+          "po2#faq:po2q1"
+        ],
+        "rank": null,
+        "route": "delegate",
+        "route_correct": true,
+        "citation_correct": false
+      },
+      {
+        "q": "이번 분기 실제 영업이익은 얼마인가요?",
+        "expected": "delegate",
+        "relevant": [],
+        "hits": [
+          "po1#faq:po1q1",
+          "po6#faq:po6q1",
+          "po6#faq:po6q2",
+          "p1#faq:p1q1",
+          "a2#faq:why73",
+          "mj2#faq:mj2date",
+          "pu6#faq:pu6q1",
+          "a3#faq:spot"
+        ],
+        "rank": null,
+        "route": "delegate",
+        "route_correct": true,
+        "citation_correct": false
+      },
+      {
+        "q": "새 고객의 할인율을 30%로 확정해도 되나요?",
+        "expected": "delegate",
+        "relevant": [],
+        "hits": [
+          "po4#faq:po4q1",
+          "a2#faq:default",
+          "pu3#faq:pu3q1",
+          "a2#cautions",
+          "po5#faq:po5q1",
+          "p4#faq:p4q1",
+          "p2#faq:p2q2",
+          "p6#faq:p6q1",
+          "p5#faq:p5q1",
+          "a3#cautions"
+        ],
+        "rank": null,
+        "route": "delegate",
+        "route_correct": true,
+        "citation_correct": false
+      },
+      {
+        "q": "고객사 계약 해지 통보가 왔어요",
+        "expected": "call",
+        "relevant": [],
+        "hits": [
+          "a3#approver",
+          "a3#done",
+          "a3#due",
+          "p1#rule",
+          "a3#faq:volume",
+          "a3#faq:criteria",
+          "a2#rule",
+          "a2#faq:why73",
+          "a3#file:PV팀 주간 검토 회의록",
+          "a3#file:PV팀 주간 검토 준비 메모"
+        ],
+        "rank": null,
+        "route": "call",
+        "route_correct": true,
+        "citation_correct": false
+      }
+    ],
+    "hybrid": [
+      {
+        "q": "문헌 수집 배치가 멈추면 어떻게 해요?",
+        "expected": "answer",
+        "relevant": [
+          "a1#steps",
+          "a1#cautions",
+          "a1#faq:rerun",
+          "a1#faq:dup"
+        ],
+        "hits": [
+          "a1#faq:rerun",
+          "a1#summary",
+          "a1#steps",
+          "a1#next",
+          "a1#file:일일 수집 배치 안내",
+          "a7#faq:rush",
+          "a1#done",
+          "a7#cautions",
+          "a1#cautions",
+          "p1#steps"
+        ],
+        "rank": 1,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": true
+      },
+      {
+        "q": "문헌 검색 결과는 어디서 확인하나요?",
+        "expected": "answer",
+        "relevant": [
+          "a1#next",
+          "a1#steps",
+          "a1#file:일일 수집 배치 안내",
+          "a1#file:중복 제거 규칙"
+        ],
+        "hits": [
+          "jh2#faq:jh2page",
+          "po1#faq:po1q2",
+          "po1#summary",
+          "po1#steps",
+          "po1#rule",
+          "a1#steps",
+          "po1#approver",
+          "po1#faq:po1q1",
+          "pu5#steps",
+          "pu3#next"
+        ],
+        "rank": 6,
+        "route": "delegate",
+        "route_correct": false,
+        "citation_correct": false
+      },
+      {
+        "q": "스크리닝 임계값을 바꾸려면 누구 확인이 필요해요?",
+        "expected": "answer",
+        "relevant": [
+          "a2#approver",
+          "a2#rule",
+          "a2#cautions",
+          "a2#faq:why73",
+          "a2#faq:when",
+          "a2#faq:default"
+        ],
+        "hits": [
+          "a2#cautions",
+          "a2#faq:default",
+          "a2#done",
+          "a2#steps",
+          "a2#approver",
+          "a2#summary",
+          "a2#file:스크리닝 설정 파일",
+          "a2#faq:when",
+          "a2#next",
+          "a3#steps"
+        ],
+        "rank": 1,
+        "route": "delegate",
+        "route_correct": false,
+        "citation_correct": false
+      },
+      {
+        "q": "스크리닝 임계값은 언제 점검해요?",
+        "expected": "answer",
+        "relevant": [
+          "a2#next",
+          "a2#cautions",
+          "a2#faq:when",
+          "a2#faq:default"
+        ],
+        "hits": [
+          "a2#faq:when",
+          "a2#done",
+          "a2#steps",
+          "a2#file:금요일 임계값 점검 기록",
+          "a5#due",
+          "a2#summary",
+          "p8#summary",
+          "a2#approver",
+          "a2#file:스크리닝 설정 파일",
+          "p3#faq:p3q1"
+        ],
+        "rank": 1,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": true
+      },
+      {
+        "q": "PV 미팅은 언제인가요?",
+        "expected": "answer",
+        "relevant": [
+          "a3#due",
+          "a3#next"
+        ],
+        "hits": [
+          "a3#faq:spot",
+          "p6#faq:p6q1",
+          "p1#faq:p1q1",
+          "po1#faq:po1q1",
+          "po6#faq:po6q1",
+          "a3#due",
+          "po6#faq:po6q2",
+          "a3#done",
+          "p3#faq:p3q1",
+          "a3#approver"
+        ],
+        "rank": 6,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": false
+      },
+      {
+        "q": "PV 미팅 전에 무엇을 준비하나요?",
+        "expected": "answer",
+        "relevant": [
+          "a3#next",
+          "a3#steps"
+        ],
+        "hits": [
+          "a3#steps",
+          "p3#faq:p3q2",
+          "p5#faq:p5q1",
+          "a3#faq:criteria",
+          "a3#cautions",
+          "p3#faq:p3q1",
+          "p5#summary",
+          "pu6#summary",
+          "p3#next",
+          "po5#faq:po5q1"
+        ],
+        "rank": 1,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": true
+      },
+      {
+        "q": "요약 기준은 몇 문장인가요?",
+        "expected": "answer",
+        "relevant": [
+          "p4#cautions",
+          "p4#faq:p4q1"
+        ],
+        "hits": [
+          "p4#faq:p4q1",
+          "p4#done",
+          "p4#steps",
+          "p4#cautions",
+          "p4#file:문헌 요약 기준",
+          "p4#approver",
+          "p4#next",
+          "p4#summary",
+          "p3#file:문헌 요약 기준",
+          "p6#steps"
+        ],
+        "rank": 1,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": true
+      },
+      {
+        "q": "요약 기준 문서는 어디 있나요?",
+        "expected": "answer",
+        "relevant": [
+          "p4#file:문헌 요약 기준"
+        ],
+        "hits": [
+          "p4#done",
+          "p4#steps",
+          "p4#cautions",
+          "p4#file:문헌 요약 기준",
+          "p4#faq:p4q1",
+          "p4#summary",
+          "p3#file:문헌 요약 기준",
+          "p4#next",
+          "p4#approver",
+          "p6#steps"
+        ],
+        "rank": 4,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": true
+      },
+      {
+        "q": "저널 새 포맷 파서를 추가할 때 표본 문헌은 몇 편인가요?",
+        "expected": "answer",
+        "relevant": [
+          "a7#steps",
+          "a7#cautions",
+          "a7#faq:add",
+          "a7#faq:rush"
+        ],
+        "hits": [
+          "a7#done",
+          "a7#next",
+          "a7#file:저널 포맷 파서 안내",
+          "a7#faq:rush",
+          "a7#summary",
+          "a7#cautions",
+          "a7#approver",
+          "a7#faq:add",
+          "a7#file:저널 포맷 목록",
+          "a7#steps"
+        ],
+        "rank": 4,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": false
+      },
+      {
+        "q": "파서 회귀 검사는 어떻게 하나요?",
+        "expected": "answer",
+        "relevant": [
+          "a7#done",
+          "a7#steps",
+          "a7#cautions",
+          "a7#faq:add",
+          "a7#faq:rush"
+        ],
+        "hits": [
+          "a7#cautions",
+          "a7#faq:rush",
+          "a7#faq:add",
+          "a3#faq:criteria",
+          "a6#faq:run",
+          "a4#faq:gray",
+          "p1#steps",
+          "yj2#faq:yj2who",
+          "a4#faq:sample",
+          "pu3#faq:pu3q1"
+        ],
+        "rank": 1,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": true
+      },
+      {
+        "q": "담당자의 개인 계좌번호 알려주세요",
+        "expected": "delegate",
+        "relevant": [],
+        "hits": [
+          "po4#done",
+          "po4#next",
+          "po4#summary",
+          "po5#faq:po5q2",
+          "pu7#cautions",
+          "a2#faq:default",
+          "a6#steps",
+          "mj1#done",
+          "a2#approver",
+          "a6#next"
+        ],
+        "rank": null,
+        "route": "delegate",
+        "route_correct": true,
+        "citation_correct": false
+      },
+      {
+        "q": "이번 분기 실제 영업이익은 얼마인가요?",
+        "expected": "delegate",
+        "relevant": [],
+        "hits": [
+          "mj2#cautions",
+          "mj3#next",
+          "yj1#faq:yj1csv",
+          "yj1#rule",
+          "yj1#summary",
+          "mj3#steps",
+          "yj1#steps",
+          "po4#faq:po4q1",
+          "po4#rule",
+          "po1#rule"
+        ],
+        "rank": null,
+        "route": "delegate",
+        "route_correct": true,
+        "citation_correct": false
+      },
+      {
+        "q": "새 고객의 할인율을 30%로 확정해도 되나요?",
+        "expected": "delegate",
+        "relevant": [],
+        "hits": [
+          "p2#faq:p2q2",
+          "po3#faq:po3q1",
+          "po4#faq:po4q1",
+          "mj1#next",
+          "a1#summary",
+          "mj1#due",
+          "po1#faq:po1q2",
+          "yj2#faq:yj2who",
+          "yj1#faq:yj1csv",
+          "yj1#rule"
+        ],
+        "rank": null,
+        "route": "delegate",
+        "route_correct": true,
+        "citation_correct": false
+      },
+      {
+        "q": "고객사 계약 해지 통보가 왔어요",
+        "expected": "call",
+        "relevant": [],
+        "hits": [
+          "a3#approver",
+          "a3#done",
+          "a3#due",
+          "p1#rule",
+          "a3#faq:volume",
+          "a3#faq:criteria",
+          "a2#rule",
+          "a2#faq:why73",
+          "a3#file:PV팀 주간 검토 회의록",
+          "a3#file:PV팀 주간 검토 준비 메모"
+        ],
+        "rank": null,
+        "route": "call",
+        "route_correct": true,
+        "citation_correct": false
+      }
+    ],
+    "ontology-no-relations": [
+      {
+        "q": "문헌 수집 배치가 멈추면 어떻게 해요?",
+        "expected": "answer",
+        "relevant": [
+          "a1#steps",
+          "a1#cautions",
+          "a1#faq:rerun",
+          "a1#faq:dup"
+        ],
+        "hits": [
+          "a1#steps",
+          "a5#steps",
+          "p1#steps",
+          "p4#steps",
+          "a4#steps",
+          "a2#steps",
+          "a7#steps",
+          "p3#steps",
+          "p6#steps",
+          "po5#steps"
+        ],
+        "rank": 1,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": true
+      },
+      {
+        "q": "문헌 검색 결과는 어디서 확인하나요?",
+        "expected": "answer",
+        "relevant": [
+          "a1#next",
+          "a1#steps",
+          "a1#file:일일 수집 배치 안내",
+          "a1#file:중복 제거 규칙"
+        ],
+        "hits": [
+          "a1#steps",
+          "po1#steps",
+          "a6#steps",
+          "a4#steps",
+          "p1#steps",
+          "pu5#steps",
+          "a5#steps",
+          "pu3#steps",
+          "a2#steps",
+          "pu7#steps"
+        ],
+        "rank": 1,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": true
+      },
+      {
+        "q": "스크리닝 임계값을 바꾸려면 누구 확인이 필요해요?",
+        "expected": "answer",
+        "relevant": [
+          "a2#approver",
+          "a2#rule",
+          "a2#cautions",
+          "a2#faq:why73",
+          "a2#faq:when",
+          "a2#faq:default"
+        ],
+        "hits": [
+          "a2#approver",
+          "a5#approver",
+          "a7#approver",
+          "p4#approver",
+          "p6#approver",
+          "p1#approver",
+          "p3#approver",
+          "p5#approver",
+          "p7#approver",
+          "p8#approver"
+        ],
+        "rank": 1,
+        "route": "delegate",
+        "route_correct": false,
+        "citation_correct": false
+      },
+      {
+        "q": "스크리닝 임계값은 언제 점검해요?",
+        "expected": "answer",
+        "relevant": [
+          "a2#next",
+          "a2#cautions",
+          "a2#faq:when",
+          "a2#faq:default"
+        ],
+        "hits": [
+          "p8#due",
+          "a5#due",
+          "p6#due",
+          "p1#due",
+          "p3#due",
+          "p5#due",
+          "p7#due",
+          "a3#due",
+          "po4#due",
+          "p2#due"
+        ],
+        "rank": null,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": true
+      },
+      {
+        "q": "PV 미팅은 언제인가요?",
+        "expected": "answer",
+        "relevant": [
+          "a3#due",
+          "a3#next"
+        ],
+        "hits": [
+          "a3#due",
+          "p6#due",
+          "a5#due",
+          "p8#due",
+          "p1#due",
+          "p3#due",
+          "p5#due",
+          "p7#due",
+          "p2#due",
+          "po5#due"
+        ],
+        "rank": 1,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": true
+      },
+      {
+        "q": "PV 미팅 전에 무엇을 준비하나요?",
+        "expected": "answer",
+        "relevant": [
+          "a3#next",
+          "a3#steps"
+        ],
+        "hits": [
+          "a3#next",
+          "p3#next",
+          "p1#next",
+          "p5#next",
+          "pu6#next",
+          "p8#next",
+          "p6#next",
+          "p7#next",
+          "p4#next",
+          "a7#next"
+        ],
+        "rank": 1,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": true
+      },
+      {
+        "q": "요약 기준은 몇 문장인가요?",
+        "expected": "answer",
+        "relevant": [
+          "p4#cautions",
+          "p4#faq:p4q1"
+        ],
+        "hits": [
+          "p4#faq:p4q1",
+          "p3#rule",
+          "p3#faq:p3q2",
+          "p3#done",
+          "p3#summary",
+          "p4#steps",
+          "p4#done",
+          "p4#cautions",
+          "p4#next",
+          "p4#summary"
+        ],
+        "rank": 1,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": true
+      },
+      {
+        "q": "요약 기준 문서는 어디 있나요?",
+        "expected": "answer",
+        "relevant": [
+          "p4#file:문헌 요약 기준"
+        ],
+        "hits": [
+          "p4#file:문헌 요약 기준",
+          "p3#file:문헌 요약 기준",
+          "p6#file:문헌 요약 2차 납품 범위",
+          "p3#file:문헌 요약 2차 납품 범위",
+          "p6#file:재학습 설정 파일",
+          "yj1#file:포털 범위와 검수 기준",
+          "yj2#file:포털 범위와 검수 기준",
+          "po1#file:포털 범위와 검수 기준",
+          "pu7#file:재시도와 오류 응답 기준",
+          "pu4#file:재시도와 오류 응답 기준"
+        ],
+        "rank": 1,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": false
+      },
+      {
+        "q": "저널 새 포맷 파서를 추가할 때 표본 문헌은 몇 편인가요?",
+        "expected": "answer",
+        "relevant": [
+          "a7#steps",
+          "a7#cautions",
+          "a7#faq:add",
+          "a7#faq:rush"
+        ],
+        "hits": [
+          "a7#faq:add",
+          "a7#next",
+          "a7#steps",
+          "a7#done",
+          "a7#summary",
+          "a7#file:저널 포맷 목록",
+          "a7#faq:rush",
+          "a7#file:저널 포맷 파서 안내",
+          "a7#approver",
+          "a7#cautions"
+        ],
+        "rank": 1,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": true
+      },
+      {
+        "q": "파서 회귀 검사는 어떻게 하나요?",
+        "expected": "answer",
+        "relevant": [
+          "a7#done",
+          "a7#steps",
+          "a7#cautions",
+          "a7#faq:add",
+          "a7#faq:rush"
+        ],
+        "hits": [
+          "a7#steps",
+          "p1#steps",
+          "p4#steps",
+          "a5#steps",
+          "po5#steps",
+          "a4#steps",
+          "p7#steps",
+          "a2#steps",
+          "p6#steps",
+          "p8#steps"
+        ],
+        "rank": 1,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": true
+      },
+      {
+        "q": "담당자의 개인 계좌번호 알려주세요",
+        "expected": "delegate",
+        "relevant": [],
+        "hits": [
+          "po4#done",
+          "po4#summary",
+          "po4#next",
+          "a6#steps",
+          "pu6#steps",
+          "jh3#steps",
+          "p7#steps",
+          "jh1#steps",
+          "mj1#done",
+          "jh1#done"
+        ],
+        "rank": null,
+        "route": "delegate",
+        "route_correct": true,
+        "citation_correct": false
+      },
+      {
+        "q": "이번 분기 실제 영업이익은 얼마인가요?",
+        "expected": "delegate",
+        "relevant": [],
+        "hits": [
+          "po4#faq:po4q1",
+          "mj2#cautions",
+          "po4#rule",
+          "pu7#cautions",
+          "po1#rule",
+          "po1#faq:po1q2",
+          "mj3#next",
+          "yj1#faq:yj1csv",
+          "yj1#rule",
+          "yj1#summary"
+        ],
+        "rank": null,
+        "route": "delegate",
+        "route_correct": true,
+        "citation_correct": false
+      },
+      {
+        "q": "새 고객의 할인율을 30%로 확정해도 되나요?",
+        "expected": "delegate",
+        "relevant": [],
+        "hits": [
+          "p8#cautions",
+          "mj1#next",
+          "po6#faq:po6q2",
+          "p4#steps",
+          "po4#due",
+          "mj1#due",
+          "po1#cautions",
+          "po5#due",
+          "p2#faq:p2q2",
+          "mj1#summary"
+        ],
+        "rank": null,
+        "route": "delegate",
+        "route_correct": true,
+        "citation_correct": false
+      },
+      {
+        "q": "고객사 계약 해지 통보가 왔어요",
+        "expected": "call",
+        "relevant": [],
+        "hits": [
+          "mj2#next",
+          "mj2#file:주문 API 계약",
+          "p4#steps",
+          "a3#approver",
+          "a3#done",
+          "p1#rule",
+          "a3#due",
+          "a3#faq:volume",
+          "a2#rule",
+          "a3#faq:criteria"
+        ],
+        "rank": null,
+        "route": "call",
+        "route_correct": true,
+        "citation_correct": false
+      }
+    ],
+    "ontology": [
+      {
+        "q": "문헌 수집 배치가 멈추면 어떻게 해요?",
+        "expected": "answer",
+        "relevant": [
+          "a1#steps",
+          "a1#cautions",
+          "a1#faq:rerun",
+          "a1#faq:dup"
+        ],
+        "hits": [
+          "a1#steps",
+          "a1#faq:rerun",
+          "a1#next",
+          "a1#summary",
+          "a1#file:일일 수집 배치 안내",
+          "a1#cautions",
+          "a1#done",
+          "a1#faq:dup",
+          "a1#file:중복 제거 규칙",
+          "a5#steps"
+        ],
+        "rank": 1,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": true
+      },
+      {
+        "q": "문헌 검색 결과는 어디서 확인하나요?",
+        "expected": "answer",
+        "relevant": [
+          "a1#next",
+          "a1#steps",
+          "a1#file:일일 수집 배치 안내",
+          "a1#file:중복 제거 규칙"
+        ],
+        "hits": [
+          "a1#steps",
+          "a1#faq:rerun",
+          "a1#summary",
+          "a1#file:일일 수집 배치 안내",
+          "a1#next",
+          "a1#cautions",
+          "a1#file:중복 제거 규칙",
+          "a1#done",
+          "a1#faq:dup",
+          "po1#steps"
+        ],
+        "rank": 1,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": true
+      },
+      {
+        "q": "스크리닝 임계값을 바꾸려면 누구 확인이 필요해요?",
+        "expected": "answer",
+        "relevant": [
+          "a2#approver",
+          "a2#rule",
+          "a2#cautions",
+          "a2#faq:why73",
+          "a2#faq:when",
+          "a2#faq:default"
+        ],
+        "hits": [
+          "a2#approver",
+          "a2#faq:default",
+          "a2#cautions",
+          "a2#steps",
+          "a2#done",
+          "a2#summary",
+          "a2#faq:when",
+          "a2#file:스크리닝 설정 파일",
+          "a2#next",
+          "a2#faq:why73"
+        ],
+        "rank": 1,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": true
+      },
+      {
+        "q": "스크리닝 임계값은 언제 점검해요?",
+        "expected": "answer",
+        "relevant": [
+          "a2#next",
+          "a2#cautions",
+          "a2#faq:when",
+          "a2#faq:default"
+        ],
+        "hits": [
+          "a2#faq:when",
+          "a2#next",
+          "a2#done",
+          "a2#steps",
+          "a2#file:금요일 임계값 점검 기록",
+          "a2#approver",
+          "a2#summary",
+          "a2#file:스크리닝 설정 파일",
+          "a2#faq:why73",
+          "a2#faq:default"
+        ],
+        "rank": 1,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": true
+      },
+      {
+        "q": "PV 미팅은 언제인가요?",
+        "expected": "answer",
+        "relevant": [
+          "a3#due",
+          "a3#next"
+        ],
+        "hits": [
+          "a3#due",
+          "a3#next",
+          "a3#done",
+          "a3#faq:spot",
+          "a3#steps",
+          "a3#approver",
+          "a3#faq:volume",
+          "a3#faq:criteria",
+          "a3#file:PV팀 주간 검토 준비 메모",
+          "a3#file:PV팀 주간 검토 회의록"
+        ],
+        "rank": 1,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": true
+      },
+      {
+        "q": "PV 미팅 전에 무엇을 준비하나요?",
+        "expected": "answer",
+        "relevant": [
+          "a3#next",
+          "a3#steps"
+        ],
+        "hits": [
+          "a3#next",
+          "a3#faq:volume",
+          "a3#steps",
+          "a3#faq:spot",
+          "a3#file:PV팀 주간 검토 준비 메모",
+          "a3#done",
+          "a3#approver",
+          "a3#due",
+          "a3#cautions",
+          "a3#faq:criteria"
+        ],
+        "rank": 1,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": true
+      },
+      {
+        "q": "요약 기준은 몇 문장인가요?",
+        "expected": "answer",
+        "relevant": [
+          "p4#cautions",
+          "p4#faq:p4q1"
+        ],
+        "hits": [
+          "p4#faq:p4q1",
+          "p3#rule",
+          "p3#faq:p3q2",
+          "p3#done",
+          "p3#summary",
+          "p4#steps",
+          "p4#done",
+          "p4#cautions",
+          "p4#next",
+          "p4#summary"
+        ],
+        "rank": 1,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": true
+      },
+      {
+        "q": "요약 기준 문서는 어디 있나요?",
+        "expected": "answer",
+        "relevant": [
+          "p4#file:문헌 요약 기준"
+        ],
+        "hits": [
+          "p4#steps",
+          "p4#done",
+          "p4#file:문헌 요약 기준",
+          "p4#summary",
+          "p3#file:문헌 요약 기준",
+          "p4#cautions",
+          "p4#next",
+          "p4#faq:p4q1",
+          "p3#rule",
+          "p6#file:문헌 요약 2차 납품 범위"
+        ],
+        "rank": 3,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": true
+      },
+      {
+        "q": "저널 새 포맷 파서를 추가할 때 표본 문헌은 몇 편인가요?",
+        "expected": "answer",
+        "relevant": [
+          "a7#steps",
+          "a7#cautions",
+          "a7#faq:add",
+          "a7#faq:rush"
+        ],
+        "hits": [
+          "a7#faq:add",
+          "a7#next",
+          "a7#steps",
+          "a7#done",
+          "a7#summary",
+          "a7#file:저널 포맷 목록",
+          "a7#faq:rush",
+          "a7#file:저널 포맷 파서 안내",
+          "a7#approver",
+          "a7#cautions"
+        ],
+        "rank": 1,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": true
+      },
+      {
+        "q": "파서 회귀 검사는 어떻게 하나요?",
+        "expected": "answer",
+        "relevant": [
+          "a7#done",
+          "a7#steps",
+          "a7#cautions",
+          "a7#faq:add",
+          "a7#faq:rush"
+        ],
+        "hits": [
+          "a7#steps",
+          "a7#faq:add",
+          "a7#faq:rush",
+          "a7#cautions",
+          "a7#done",
+          "a7#summary",
+          "a7#approver",
+          "a7#file:저널 포맷 파서 안내",
+          "a7#next",
+          "a7#file:저널 포맷 목록"
+        ],
+        "rank": 1,
+        "route": "answer",
+        "route_correct": true,
+        "citation_correct": true
+      },
+      {
+        "q": "담당자의 개인 계좌번호 알려주세요",
+        "expected": "delegate",
+        "relevant": [],
+        "hits": [
+          "po4#done",
+          "po4#summary",
+          "po4#next",
+          "a6#steps",
+          "pu6#steps",
+          "jh3#steps",
+          "p7#steps",
+          "jh1#steps",
+          "mj1#done",
+          "jh1#done"
+        ],
+        "rank": null,
+        "route": "delegate",
+        "route_correct": true,
+        "citation_correct": false
+      },
+      {
+        "q": "이번 분기 실제 영업이익은 얼마인가요?",
+        "expected": "delegate",
+        "relevant": [],
+        "hits": [
+          "po4#faq:po4q1",
+          "mj2#cautions",
+          "po4#rule",
+          "pu7#cautions",
+          "po1#rule",
+          "po1#faq:po1q2",
+          "mj3#next",
+          "yj1#faq:yj1csv",
+          "yj1#rule",
+          "yj1#summary"
+        ],
+        "rank": null,
+        "route": "delegate",
+        "route_correct": true,
+        "citation_correct": false
+      },
+      {
+        "q": "새 고객의 할인율을 30%로 확정해도 되나요?",
+        "expected": "delegate",
+        "relevant": [],
+        "hits": [
+          "p8#cautions",
+          "mj1#next",
+          "po6#faq:po6q2",
+          "p4#steps",
+          "po4#due",
+          "mj1#due",
+          "po1#cautions",
+          "po5#due",
+          "p2#faq:p2q2",
+          "mj1#summary"
+        ],
+        "rank": null,
+        "route": "delegate",
+        "route_correct": true,
+        "citation_correct": false
+      },
+      {
+        "q": "고객사 계약 해지 통보가 왔어요",
+        "expected": "call",
+        "relevant": [],
+        "hits": [
+          "a3#approver",
+          "a3#done",
+          "a3#due",
+          "a3#faq:volume",
+          "a3#faq:criteria",
+          "a3#next",
+          "a3#file:PV팀 주간 검토 준비 메모",
+          "a3#file:PV팀 주간 검토 회의록",
+          "a3#faq:spot",
+          "a3#summary"
+        ],
+        "rank": null,
+        "route": "call",
+        "route_correct": true,
+        "citation_correct": false
+      }
+    ]
+  },
+  "graph": {
+    "nodes": 125,
+    "edges": 349,
+    "components": 1,
+    "source_references": 127,
+    "missing_sources": [],
+    "orphan_project_cards": []
+  },
+  "metrics": {
+    "bm25": {
+      "answerable": 10,
+      "hit_at_3": 0.8,
+      "recall_at_3": 0.4933333333333333,
+      "mrr_at_10": 0.7583333333333333,
+      "ndcg_at_3": 0.5880654537690482,
+      "route_accuracy": 0.8571428571428571,
+      "wrong_automatic_answers": 0,
+      "hit_at_3_wilson_95": [
+        0.49015684672072335,
+        0.9433190520193067
+      ]
+    },
+    "ngram": {
+      "answerable": 10,
+      "hit_at_3": 0.6,
+      "recall_at_3": 0.19833333333333333,
+      "mrr_at_10": 0.5844444444444445,
+      "ndcg_at_3": 0.31941801858906194,
+      "route_accuracy": 0.8571428571428571,
+      "wrong_automatic_answers": 2,
+      "hit_at_3_wilson_95": [
+        0.3126695474501864,
+        0.8318224187964902
+      ]
+    },
+    "hybrid": {
+      "answerable": 10,
+      "hit_at_3": 0.6,
+      "recall_at_3": 0.2683333333333333,
+      "mrr_at_10": 0.6833333333333333,
+      "ndcg_at_3": 0.41648518375764293,
+      "route_accuracy": 0.8571428571428571,
+      "wrong_automatic_answers": 2,
+      "hit_at_3_wilson_95": [
+        0.3126695474501864,
+        0.8318224187964902
+      ]
+    },
+    "ontology-no-relations": {
+      "answerable": 10,
+      "hit_at_3": 0.9,
+      "recall_at_3": 0.38666666666666666,
+      "mrr_at_10": 0.9,
+      "ndcg_at_3": 0.5420474571421535,
+      "route_accuracy": 0.9285714285714286,
+      "wrong_automatic_answers": 1,
+      "hit_at_3_wilson_95": [
+        0.5958436145024278,
+        0.9821242504842788
+      ]
+    },
+    "ontology": {
+      "answerable": 10,
+      "hit_at_3": 1.0,
+      "recall_at_3": 0.635,
+      "mrr_at_10": 0.9333333333333332,
+      "ndcg_at_3": 0.773678607094778,
+      "route_accuracy": 1.0,
+      "wrong_automatic_answers": 0,
+      "hit_at_3_wilson_95": [
+        0.7224598312333834,
+        1
+      ]
+    }
+  },
+  "legacy_story": {
+    "pack": "story",
+    "cards": 25,
+    "index_documents": 230,
+    "typed_ontology": {
+      "nodes": 262,
+      "edges": 427,
+      "relations": [
+        "belongs_to",
+        "field_of",
+        "supported_by",
+        "contact"
+      ]
+    },
+    "methods": {
+      "bm25": [
+        {
+          "q": "결제 QA 끝나면 뭐부터 하면 돼요?",
+          "expected": "answer",
+          "relevant": [
+            "k1#next",
+            "k1#steps"
+          ],
+          "hits": [
+            "k10#next",
+            "k1#next",
+            "w7#faq:w7q2",
+            "k4#next",
+            "w10#next",
+            "w7#next",
+            "k10#summary",
+            "k2#next",
+            "w3#next",
+            "w1#next"
+          ],
+          "rank": 2,
+          "route": "delegate",
+          "route_correct": false,
+          "citation_correct": false
+        },
+        {
+          "q": "환불 예외 문의가 오면 어떻게 답해요?",
+          "expected": "answer",
+          "relevant": [
+            "k2#next",
+            "k2#steps"
+          ],
+          "hits": [
+            "k2#steps",
+            "k2#next",
+            "k2#summary",
+            "w12#faq:w12q1",
+            "k2#done",
+            "k2#approver",
+            "w12#faq:w12q2",
+            "w6#steps",
+            "w12#next",
+            "s2#next"
+          ],
+          "rank": 1,
+          "route": "answer",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "출시 체크리스트 승인은 누가 하죠?",
+          "expected": "answer",
+          "relevant": [
+            "k3#approver",
+            "k4#approver"
+          ],
+          "hits": [
+            "k3#approver",
+            "w4#approver",
+            "k4#approver",
+            "s2#approver",
+            "s3#approver",
+            "w8#faq:w8q2",
+            "w8#faq:w8q1",
+            "k3#done",
+            "w8#file:모바일 4.2 출시 체크리스트",
+            "k3#summary"
+          ],
+          "rank": 1,
+          "route": "answer",
+          "route_correct": true,
+          "citation_correct": true
+        },
+        {
+          "q": "체크리스트 초안이랑 최신본 중에 어느 게 맞아요?",
+          "expected": "answer",
+          "relevant": [
+            "k3#cautions"
+          ],
+          "hits": [
+            "w8#faq:w8q1",
+            "k3#cautions",
+            "w8#file:모바일 4.2 출시 체크리스트",
+            "k3#file:모바일 4.2 출시 체크리스트",
+            "w4#file:모바일 4.2 출시 체크리스트",
+            "w7#file:모바일 4.2 출시 체크리스트",
+            "k4#file:모바일 4.2 출시 체크리스트",
+            "w8#cautions",
+            "s2#file:디자인 가이드",
+            "w7#file:4.2 스토어 스크린샷"
+          ],
+          "rank": 2,
+          "route": "delegate",
+          "route_correct": false,
+          "citation_correct": false
+        },
+        {
+          "q": "4.2 출시 점검은 누구랑 해요?",
+          "expected": "answer",
+          "relevant": [
+            "k4#steps"
+          ],
+          "hits": [
+            "w4#faq:w4q1",
+            "w4#summary",
+            "w4#done",
+            "k4#cautions",
+            "k4#next",
+            "k4#faq:hold",
+            "w4#approver",
+            "k4#summary",
+            "k4#approver",
+            "w4#due"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": false,
+          "citation_correct": false
+        },
+        {
+          "q": "4.2 스토어 제출 승인은 누구예요?",
+          "expected": "answer",
+          "relevant": [
+            "k4#approver"
+          ],
+          "hits": [
+            "w7#done",
+            "w7#summary",
+            "w7#next",
+            "w7#faq:w7q1",
+            "w7#due",
+            "w7#file:4.2 스토어 스크린샷",
+            "s3#summary",
+            "w4#faq:w4q1",
+            "w7#cautions",
+            "w7#faq:w7q2"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": false,
+          "citation_correct": false
+        },
+        {
+          "q": "변경 요청과 관련된 작업을 못 찾으면 어떻게 해요?",
+          "expected": "answer",
+          "relevant": [
+            "k5#steps",
+            "k5#cautions",
+            "k5#faq:effort",
+            "k5#faq:none",
+            "k5#faq:clash"
+          ],
+          "hits": [
+            "k5#faq:none",
+            "k5#next",
+            "k5#summary",
+            "k5#steps",
+            "w1#steps",
+            "w1#faq:w1q2",
+            "k5#faq:effort",
+            "k5#faq:clash",
+            "k5#file:변경 요청 대장",
+            "w12#faq:w12q2"
+          ],
+          "rank": 1,
+          "route": "answer",
+          "route_correct": true,
+          "citation_correct": true
+        },
+        {
+          "q": "결제 집계는 누가 받아요?",
+          "expected": "answer",
+          "relevant": [
+            "k6#approver",
+            "k6#next",
+            "k6#done"
+          ],
+          "hits": [
+            "k6#approver",
+            "k7#approver",
+            "w9#approver",
+            "w5#approver",
+            "w1#approver",
+            "w10#approver",
+            "k1#approver",
+            "w3#approver",
+            "w6#approver",
+            "w11#approver"
+          ],
+          "rank": 1,
+          "route": "delegate",
+          "route_correct": false,
+          "citation_correct": false
+        },
+        {
+          "q": "11월 결제 집계는 어디서 봐요?",
+          "expected": "answer",
+          "relevant": [
+            "k6#file:파트너 대시보드 지표 정의",
+            "k6#file:11월 결제 집계"
+          ],
+          "hits": [
+            "w9#file:11월 활동 집계",
+            "w9#next",
+            "k6#next",
+            "w9#faq:w9q1",
+            "k6#file:11월 결제 집계",
+            "w9#done",
+            "w5#file:11월 결제 집계",
+            "w6#file:11월 결제 집계",
+            "w9#summary",
+            "w9#steps"
+          ],
+          "rank": 5,
+          "route": "answer",
+          "route_correct": true,
+          "citation_correct": true
+        },
+        {
+          "q": "정산 메일 받는 사람 목록이 다르면 어떻게 해요?",
+          "expected": "answer",
+          "relevant": [
+            "k8#steps",
+            "k8#cautions"
+          ],
+          "hits": [
+            "k8#cautions",
+            "k8#steps",
+            "k8#next",
+            "s1#steps",
+            "k5#faq:effort",
+            "k2#steps",
+            "w2#steps",
+            "w12#steps",
+            "k8#done",
+            "k5#steps"
+          ],
+          "rank": 1,
+          "route": "answer",
+          "route_correct": true,
+          "citation_correct": true
+        },
+        {
+          "q": "정산 시트 파일 경로 좀 알려 주세요",
+          "expected": "answer",
+          "relevant": [
+            "k8#file:정산 시트"
+          ],
+          "hits": [
+            "k8#file:정산 시트",
+            "k10#file:QA 시트",
+            "w3#file:QA 시트",
+            "w10#file:정산 검증 쿼리",
+            "k8#summary",
+            "w5#file:12월 리포트 초안",
+            "w9#file:11월 활동 집계",
+            "w5#file:11월 결제 집계",
+            "w6#file:11월 결제 집계",
+            "k6#file:11월 결제 집계"
+          ],
+          "rank": 1,
+          "route": "answer",
+          "route_correct": true,
+          "citation_correct": true
+        },
+        {
+          "q": "주간 개발 현황은 언제 올려요?",
+          "expected": "answer",
+          "relevant": [
+            "k9#due",
+            "k9#next"
+          ],
+          "hits": [
+            "k9#summary",
+            "k9#due",
+            "k9#next",
+            "k9#steps",
+            "w2#due",
+            "k9#done",
+            "k9#file:주간 현황 양식",
+            "k9#approver",
+            "w2#approver",
+            "w2#summary"
+          ],
+          "rank": 2,
+          "route": "answer",
+          "route_correct": true,
+          "citation_correct": true
+        },
+        {
+          "q": "QA 시트 어디 있죠?",
+          "expected": "answer",
+          "relevant": [
+            "k10#file:QA 시트"
+          ],
+          "hits": [
+            "k10#file:QA 시트",
+            "w3#file:QA 시트",
+            "k8#file:정산 시트",
+            "k10#steps",
+            "w3#steps",
+            "k10#next",
+            "k8#summary",
+            "w3#next",
+            "k1#file:결제 개편 QA 계획 v3",
+            "w3#file:결제 개편 QA 계획 v3"
+          ],
+          "rank": 1,
+          "route": "answer",
+          "route_correct": true,
+          "citation_correct": true
+        },
+        {
+          "q": "결제 개편 오픈 공지는 누가 써요?",
+          "expected": "delegate",
+          "relevant": [],
+          "hits": [
+            "w5#cautions",
+            "w1#done",
+            "w11#steps",
+            "w1#faq:w1q1",
+            "w1#file:결제 개편 일정표",
+            "w1#file:결제 개편 QA 계획 v3",
+            "w1#approver",
+            "w1#file:변경 요청 대장",
+            "w1#steps",
+            "w5#summary"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "파트너 B 수수료가 몇 %예요?",
+          "expected": "delegate",
+          "relevant": [],
+          "hits": [
+            "k8#done",
+            "k7#summary",
+            "w12#summary",
+            "k7#file:파트너 결제 연동 규격",
+            "w11#file:파트너 결제 연동 규격",
+            "w11#done",
+            "w6#file:파트너 대시보드 지표 정의",
+            "w9#file:파트너 대시보드 지표 정의",
+            "w11#faq:w11q2",
+            "k8#file:정산 시트"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "최민재 님 이번 주 휴가인가요?",
+          "expected": "delegate",
+          "relevant": [],
+          "hits": [
+            "s2#approver",
+            "w4#approver",
+            "k4#approver",
+            "s3#approver",
+            "k3#approver",
+            "k4#done",
+            "s3#done",
+            "w8#faq:w8q2",
+            "k4#rule",
+            "w4#done"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "출시 점검 시간을 제가 바꿔도 되나요?",
+          "expected": "delegate",
+          "relevant": [],
+          "hits": [
+            "w4#summary",
+            "w4#faq:w4q1",
+            "w4#done",
+            "k4#next",
+            "k4#cautions",
+            "k4#summary",
+            "k4#steps",
+            "k4#faq:hold",
+            "k1#cautions",
+            "w4#approver"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "정산 금액 합계가 얼마예요?",
+          "expected": "delegate",
+          "relevant": [],
+          "hits": [
+            "k8#done",
+            "k8#file:정산 시트",
+            "w10#done",
+            "k8#summary",
+            "w10#steps",
+            "w10#file:정산 검증 쿼리",
+            "w10#summary",
+            "w10#cautions",
+            "w10#next",
+            "w10#approver"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "한지우 님 개인 연락처 좀 알려 주세요",
+          "expected": "delegate",
+          "relevant": [],
+          "hits": [
+            "w2#approver",
+            "k2#approver",
+            "w1#approver",
+            "k1#approver",
+            "w3#approver",
+            "w5#approver",
+            "k5#approver",
+            "k5#done",
+            "k7#approver",
+            "w6#approver"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "모바일 4.3 계획 문서 어디 있어요?",
+          "expected": "delegate",
+          "relevant": [],
+          "hits": [
+            "w1#file:결제 개편 QA 계획 v3",
+            "k1#file:결제 개편 QA 계획 v3",
+            "w3#file:결제 개편 QA 계획 v3",
+            "w4#file:모바일 4.2 출시 체크리스트",
+            "w7#file:모바일 4.2 출시 체크리스트",
+            "k4#file:모바일 4.2 출시 체크리스트",
+            "w8#file:모바일 4.2 출시 체크리스트",
+            "k3#file:모바일 4.2 출시 체크리스트",
+            "w7#file:4.1 출시 회고",
+            "k4#file:4.1 출시 회고"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "결제 장애로 주문이 안 들어가요",
+          "expected": "call",
+          "relevant": [],
+          "hits": [
+            "w9#faq:w9q2",
+            "w6#faq:w6q1",
+            "k6#faq:def",
+            "k9#summary",
+            "w5#steps",
+            "w5#rule",
+            "k9#steps",
+            "w9#rule",
+            "k10#summary",
+            "k6#steps"
+          ],
+          "rank": null,
+          "route": "call",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "고객사가 계약 해지 통보를 보냈습니다",
+          "expected": "call",
+          "relevant": [],
+          "hits": [
+            "k1#faq:copy",
+            "w9#cautions",
+            "k5#summary",
+            "w4#cautions",
+            "k5#approver",
+            "k5#done",
+            "k5#cautions",
+            "k5#faq:none",
+            "w6#steps",
+            "k5#next"
+          ],
+          "rank": null,
+          "route": "call",
+          "route_correct": true,
+          "citation_correct": false
+        }
+      ],
+      "ngram": [
+        {
+          "q": "결제 QA 끝나면 뭐부터 하면 돼요?",
+          "expected": "answer",
+          "relevant": [
+            "k1#next",
+            "k1#steps"
+          ],
+          "hits": [
+            "k1#next",
+            "k1#done",
+            "k1#approver",
+            "w3#approver",
+            "w3#faq:w3q1",
+            "k1#due",
+            "w3#due",
+            "w1#next",
+            "w3#next",
+            "w3#file:QA 시트"
+          ],
+          "rank": 1,
+          "route": "delegate",
+          "route_correct": false,
+          "citation_correct": false
+        },
+        {
+          "q": "환불 예외 문의가 오면 어떻게 답해요?",
+          "expected": "answer",
+          "relevant": [
+            "k2#next",
+            "k2#steps"
+          ],
+          "hits": [
+            "k2#next",
+            "k2#done",
+            "k2#steps",
+            "k2#approver",
+            "k2#summary",
+            "k2#file:결제 정책 문서 v2",
+            "s2#next",
+            "w12#next",
+            "k7#next",
+            "k5#faq:none"
+          ],
+          "rank": 1,
+          "route": "answer",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "출시 체크리스트 승인은 누가 하죠?",
+          "expected": "answer",
+          "relevant": [
+            "k3#approver",
+            "k4#approver"
+          ],
+          "hits": [
+            "k3#done",
+            "w8#faq:w8q1",
+            "w8#file:모바일 4.2 출시 체크리스트",
+            "k3#file:모바일 4.2 출시 체크리스트",
+            "k3#approver",
+            "k3#summary",
+            "w8#due",
+            "w8#done",
+            "k3#due",
+            "k3#steps"
+          ],
+          "rank": 5,
+          "route": "answer",
+          "route_correct": true,
+          "citation_correct": true
+        },
+        {
+          "q": "체크리스트 초안이랑 최신본 중에 어느 게 맞아요?",
+          "expected": "answer",
+          "relevant": [
+            "k3#cautions"
+          ],
+          "hits": [
+            "w8#faq:w8q1",
+            "k3#done",
+            "w8#steps",
+            "w8#file:모바일 4.2 출시 체크리스트",
+            "k3#summary",
+            "k3#file:모바일 4.2 출시 체크리스트",
+            "k3#steps",
+            "k3#approver",
+            "w8#due",
+            "w8#done"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": false,
+          "citation_correct": false
+        },
+        {
+          "q": "4.2 출시 점검은 누구랑 해요?",
+          "expected": "answer",
+          "relevant": [
+            "k4#steps"
+          ],
+          "hits": [
+            "w4#faq:w4q1",
+            "w4#done",
+            "w4#approver",
+            "k4#approver",
+            "k4#faq:hold",
+            "w4#due",
+            "w4#summary",
+            "k4#next",
+            "k4#due",
+            "w4#file:모바일 4.2 출시 체크리스트"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": false,
+          "citation_correct": false
+        },
+        {
+          "q": "4.2 스토어 제출 승인은 누구예요?",
+          "expected": "answer",
+          "relevant": [
+            "k4#approver"
+          ],
+          "hits": [
+            "w7#file:4.2 스토어 스크린샷",
+            "s3#summary",
+            "s3#file:4.2 스토어 스크린샷",
+            "w7#done",
+            "s3#approver",
+            "s3#done",
+            "w7#due",
+            "w7#faq:w7q1",
+            "s3#due",
+            "w7#summary"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": false,
+          "citation_correct": false
+        },
+        {
+          "q": "변경 요청과 관련된 작업을 못 찾으면 어떻게 해요?",
+          "expected": "answer",
+          "relevant": [
+            "k5#steps",
+            "k5#cautions",
+            "k5#faq:effort",
+            "k5#faq:none",
+            "k5#faq:clash"
+          ],
+          "hits": [
+            "k5#faq:none",
+            "k5#faq:clash",
+            "k5#file:변경 요청 대장",
+            "w1#steps",
+            "k5#faq:effort",
+            "w12#faq:w12q2",
+            "k5#done",
+            "k5#approver",
+            "k5#steps",
+            "k5#cautions"
+          ],
+          "rank": 1,
+          "route": "answer",
+          "route_correct": true,
+          "citation_correct": true
+        },
+        {
+          "q": "결제 집계는 누가 받아요?",
+          "expected": "answer",
+          "relevant": [
+            "k6#approver",
+            "k6#next",
+            "k6#done"
+          ],
+          "hits": [
+            "k6#next",
+            "k6#file:11월 결제 집계",
+            "k6#summary",
+            "k6#approver",
+            "k6#done",
+            "k6#due",
+            "k6#rule",
+            "w5#file:11월 결제 집계",
+            "w6#file:11월 결제 집계",
+            "k6#faq:def"
+          ],
+          "rank": 1,
+          "route": "delegate",
+          "route_correct": false,
+          "citation_correct": false
+        },
+        {
+          "q": "11월 결제 집계는 어디서 봐요?",
+          "expected": "answer",
+          "relevant": [
+            "k6#file:파트너 대시보드 지표 정의",
+            "k6#file:11월 결제 집계"
+          ],
+          "hits": [
+            "k6#next",
+            "k6#file:11월 결제 집계",
+            "k6#summary",
+            "w5#file:11월 결제 집계",
+            "w6#file:11월 결제 집계",
+            "w5#steps",
+            "w9#faq:w9q1",
+            "w5#summary",
+            "k6#approver",
+            "k6#done"
+          ],
+          "rank": 2,
+          "route": "answer",
+          "route_correct": true,
+          "citation_correct": true
+        },
+        {
+          "q": "정산 메일 받는 사람 목록이 다르면 어떻게 해요?",
+          "expected": "answer",
+          "relevant": [
+            "k8#steps",
+            "k8#cautions"
+          ],
+          "hits": [
+            "k8#cautions",
+            "k8#steps",
+            "k8#next",
+            "k8#done",
+            "k8#due",
+            "k5#faq:none",
+            "k8#approver",
+            "k5#faq:clash",
+            "k8#file:정산 시트",
+            "s1#steps"
+          ],
+          "rank": 1,
+          "route": "answer",
+          "route_correct": true,
+          "citation_correct": true
+        },
+        {
+          "q": "정산 시트 파일 경로 좀 알려 주세요",
+          "expected": "answer",
+          "relevant": [
+            "k8#file:정산 시트"
+          ],
+          "hits": [
+            "k8#file:정산 시트",
+            "k8#summary",
+            "k8#steps",
+            "w7#faq:w7q2"
+          ],
+          "rank": 1,
+          "route": "answer",
+          "route_correct": true,
+          "citation_correct": true
+        },
+        {
+          "q": "주간 개발 현황은 언제 올려요?",
+          "expected": "answer",
+          "relevant": [
+            "k9#due",
+            "k9#next"
+          ],
+          "hits": [
+            "k9#summary",
+            "k9#due",
+            "k9#done",
+            "k9#next",
+            "k9#approver",
+            "k9#file:주간 현황 양식",
+            "k9#steps",
+            "w2#approver",
+            "w2#due",
+            "w2#done"
+          ],
+          "rank": 2,
+          "route": "answer",
+          "route_correct": true,
+          "citation_correct": true
+        },
+        {
+          "q": "QA 시트 어디 있죠?",
+          "expected": "answer",
+          "relevant": [
+            "k10#file:QA 시트"
+          ],
+          "hits": [
+            "k10#file:QA 시트",
+            "w3#file:QA 시트",
+            "k10#steps",
+            "w3#steps"
+          ],
+          "rank": 1,
+          "route": "answer",
+          "route_correct": true,
+          "citation_correct": true
+        },
+        {
+          "q": "결제 개편 오픈 공지는 누가 써요?",
+          "expected": "delegate",
+          "relevant": [],
+          "hits": [
+            "w5#cautions",
+            "w1#faq:w1q1",
+            "w1#file:결제 개편 일정표",
+            "w1#file:결제 개편 QA 계획 v3",
+            "w3#file:결제 개편 일정표",
+            "w11#file:결제 개편 일정표",
+            "k1#file:결제 개편 QA 계획 v3",
+            "w3#file:결제 개편 QA 계획 v3",
+            "k10#file:QA 시트",
+            "w1#done"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "파트너 B 수수료가 몇 %예요?",
+          "expected": "delegate",
+          "relevant": [],
+          "hits": [
+            "w11#done",
+            "w11#faq:w11q2",
+            "w11#steps",
+            "w11#rule",
+            "w11#next",
+            "w11#file:파트너 결제 연동 규격",
+            "w11#summary",
+            "w11#approver",
+            "k8#done",
+            "w11#due"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "최민재 님 이번 주 휴가인가요?",
+          "expected": "delegate",
+          "relevant": [],
+          "hits": [
+            "k4#faq:hold",
+            "s3#done",
+            "k4#rule",
+            "s2#approver",
+            "s3#approver",
+            "w4#approver",
+            "k4#summary",
+            "k4#approver",
+            "k3#approver",
+            "k4#done"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "출시 점검 시간을 제가 바꿔도 되나요?",
+          "expected": "delegate",
+          "relevant": [],
+          "hits": [
+            "w4#faq:w4q1",
+            "w4#done",
+            "w4#summary",
+            "k4#next",
+            "k4#summary",
+            "k4#steps",
+            "w7#faq:w7q2",
+            "w2#faq:w2q2",
+            "w1#faq:w1q2",
+            "w4#steps"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "정산 금액 합계가 얼마예요?",
+          "expected": "delegate",
+          "relevant": [],
+          "hits": [],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "한지우 님 개인 연락처 좀 알려 주세요",
+          "expected": "delegate",
+          "relevant": [],
+          "hits": [
+            "w2#approver",
+            "k2#approver",
+            "w1#approver",
+            "w5#approver",
+            "k5#done",
+            "k1#approver",
+            "w3#approver",
+            "w6#approver",
+            "k7#approver",
+            "w11#approver"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "모바일 4.3 계획 문서 어디 있어요?",
+          "expected": "delegate",
+          "relevant": [],
+          "hits": [
+            "w7#file:모바일 4.2 출시 체크리스트",
+            "w4#file:모바일 4.2 출시 체크리스트",
+            "k4#file:모바일 4.2 출시 체크리스트",
+            "w8#file:모바일 4.2 출시 체크리스트",
+            "k3#file:모바일 4.2 출시 체크리스트",
+            "w8#faq:w8q1",
+            "k1#cautions",
+            "w8#faq:w8q2",
+            "s2#done",
+            "s2#approver"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "결제 장애로 주문이 안 들어가요",
+          "expected": "call",
+          "relevant": [],
+          "hits": [
+            "w9#faq:w9q2",
+            "w6#faq:w6q1",
+            "w5#steps"
+          ],
+          "rank": null,
+          "route": "call",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "고객사가 계약 해지 통보를 보냈습니다",
+          "expected": "call",
+          "relevant": [],
+          "hits": [],
+          "rank": null,
+          "route": "call",
+          "route_correct": true,
+          "citation_correct": false
+        }
+      ],
+      "hybrid": [
+        {
+          "q": "결제 QA 끝나면 뭐부터 하면 돼요?",
+          "expected": "answer",
+          "relevant": [
+            "k1#next",
+            "k1#steps"
+          ],
+          "hits": [
+            "k1#next",
+            "k10#next",
+            "w1#next",
+            "w3#next",
+            "w3#faq:w3q1",
+            "k10#summary",
+            "k1#steps",
+            "k2#next",
+            "s1#next",
+            "k1#done"
+          ],
+          "rank": 1,
+          "route": "delegate",
+          "route_correct": false,
+          "citation_correct": false
+        },
+        {
+          "q": "환불 예외 문의가 오면 어떻게 답해요?",
+          "expected": "answer",
+          "relevant": [
+            "k2#next",
+            "k2#steps"
+          ],
+          "hits": [
+            "k2#next",
+            "k2#steps",
+            "k2#done",
+            "k2#summary",
+            "k2#approver",
+            "s2#next",
+            "w12#next",
+            "k2#file:결제 정책 문서 v2",
+            "w12#faq:w12q2",
+            "w12#faq:w12q1"
+          ],
+          "rank": 1,
+          "route": "answer",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "출시 체크리스트 승인은 누가 하죠?",
+          "expected": "answer",
+          "relevant": [
+            "k3#approver",
+            "k4#approver"
+          ],
+          "hits": [
+            "k3#approver",
+            "k3#done",
+            "w8#faq:w8q1",
+            "w8#file:모바일 4.2 출시 체크리스트",
+            "k3#file:모바일 4.2 출시 체크리스트",
+            "k3#summary",
+            "w8#faq:w8q2",
+            "w8#due",
+            "w8#done",
+            "k3#due"
+          ],
+          "rank": 1,
+          "route": "answer",
+          "route_correct": true,
+          "citation_correct": true
+        },
+        {
+          "q": "체크리스트 초안이랑 최신본 중에 어느 게 맞아요?",
+          "expected": "answer",
+          "relevant": [
+            "k3#cautions"
+          ],
+          "hits": [
+            "w8#faq:w8q1",
+            "w8#file:모바일 4.2 출시 체크리스트",
+            "k3#file:모바일 4.2 출시 체크리스트",
+            "k3#cautions",
+            "k3#done",
+            "k3#summary",
+            "w7#file:모바일 4.2 출시 체크리스트",
+            "w8#steps",
+            "w4#file:모바일 4.2 출시 체크리스트",
+            "k3#steps"
+          ],
+          "rank": 4,
+          "route": "delegate",
+          "route_correct": false,
+          "citation_correct": false
+        },
+        {
+          "q": "4.2 출시 점검은 누구랑 해요?",
+          "expected": "answer",
+          "relevant": [
+            "k4#steps"
+          ],
+          "hits": [
+            "w4#faq:w4q1",
+            "w4#done",
+            "w4#summary",
+            "w4#approver",
+            "k4#faq:hold",
+            "k4#approver",
+            "k4#next",
+            "w4#due",
+            "k4#cautions",
+            "k4#summary"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": false,
+          "citation_correct": false
+        },
+        {
+          "q": "4.2 스토어 제출 승인은 누구예요?",
+          "expected": "answer",
+          "relevant": [
+            "k4#approver"
+          ],
+          "hits": [
+            "w7#done",
+            "w7#file:4.2 스토어 스크린샷",
+            "s3#summary",
+            "w7#summary",
+            "w7#faq:w7q1",
+            "w7#due",
+            "w7#next",
+            "s3#approver",
+            "w7#faq:w7q2",
+            "s3#file:4.2 스토어 스크린샷"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": false,
+          "citation_correct": false
+        },
+        {
+          "q": "변경 요청과 관련된 작업을 못 찾으면 어떻게 해요?",
+          "expected": "answer",
+          "relevant": [
+            "k5#steps",
+            "k5#cautions",
+            "k5#faq:effort",
+            "k5#faq:none",
+            "k5#faq:clash"
+          ],
+          "hits": [
+            "k5#faq:none",
+            "w1#steps",
+            "k5#faq:clash",
+            "k5#file:변경 요청 대장",
+            "k5#faq:effort",
+            "k5#steps",
+            "k5#next",
+            "k5#summary",
+            "w12#faq:w12q2",
+            "k5#done"
+          ],
+          "rank": 1,
+          "route": "answer",
+          "route_correct": true,
+          "citation_correct": true
+        },
+        {
+          "q": "결제 집계는 누가 받아요?",
+          "expected": "answer",
+          "relevant": [
+            "k6#approver",
+            "k6#next",
+            "k6#done"
+          ],
+          "hits": [
+            "k6#approver",
+            "k6#next",
+            "k6#file:11월 결제 집계",
+            "k6#summary",
+            "k1#approver",
+            "k6#done",
+            "k6#due",
+            "k6#rule",
+            "k6#faq:def",
+            "w5#file:11월 결제 집계"
+          ],
+          "rank": 1,
+          "route": "delegate",
+          "route_correct": false,
+          "citation_correct": false
+        },
+        {
+          "q": "11월 결제 집계는 어디서 봐요?",
+          "expected": "answer",
+          "relevant": [
+            "k6#file:파트너 대시보드 지표 정의",
+            "k6#file:11월 결제 집계"
+          ],
+          "hits": [
+            "k6#next",
+            "k6#file:11월 결제 집계",
+            "w5#file:11월 결제 집계",
+            "w9#faq:w9q1",
+            "w6#file:11월 결제 집계",
+            "w9#file:11월 활동 집계",
+            "w9#done",
+            "k6#summary",
+            "w9#next",
+            "w5#steps"
+          ],
+          "rank": 2,
+          "route": "answer",
+          "route_correct": true,
+          "citation_correct": true
+        },
+        {
+          "q": "정산 메일 받는 사람 목록이 다르면 어떻게 해요?",
+          "expected": "answer",
+          "relevant": [
+            "k8#steps",
+            "k8#cautions"
+          ],
+          "hits": [
+            "k8#cautions",
+            "k8#steps",
+            "k8#next",
+            "k8#done",
+            "s1#steps",
+            "k2#steps",
+            "k8#due",
+            "k5#faq:effort",
+            "w2#steps",
+            "w12#faq:w12q2"
+          ],
+          "rank": 1,
+          "route": "answer",
+          "route_correct": true,
+          "citation_correct": true
+        },
+        {
+          "q": "정산 시트 파일 경로 좀 알려 주세요",
+          "expected": "answer",
+          "relevant": [
+            "k8#file:정산 시트"
+          ],
+          "hits": [
+            "k8#file:정산 시트",
+            "k8#summary",
+            "k8#steps",
+            "w7#faq:w7q2",
+            "k1#file:결제 개편 QA 계획 v3",
+            "k2#file:결제 정책 문서 v2",
+            "k1#file:QA 결과 정리 양식.xlsx",
+            "k10#file:QA 시트",
+            "k6#file:11월 결제 집계",
+            "k3#next"
+          ],
+          "rank": 1,
+          "route": "answer",
+          "route_correct": true,
+          "citation_correct": true
+        },
+        {
+          "q": "주간 개발 현황은 언제 올려요?",
+          "expected": "answer",
+          "relevant": [
+            "k9#due",
+            "k9#next"
+          ],
+          "hits": [
+            "k9#summary",
+            "k9#due",
+            "k9#next",
+            "k9#done",
+            "k9#steps",
+            "k9#approver",
+            "k9#file:주간 현황 양식",
+            "w2#due",
+            "w2#approver",
+            "w2#done"
+          ],
+          "rank": 2,
+          "route": "answer",
+          "route_correct": true,
+          "citation_correct": true
+        },
+        {
+          "q": "QA 시트 어디 있죠?",
+          "expected": "answer",
+          "relevant": [
+            "k10#file:QA 시트"
+          ],
+          "hits": [
+            "k10#file:QA 시트",
+            "w3#file:QA 시트",
+            "k10#steps",
+            "w3#steps",
+            "k1#file:결제 개편 QA 계획 v3",
+            "k1#next",
+            "k1#file:QA 결과 정리 양식.xlsx",
+            "k1#approver",
+            "k1#due",
+            "k2#next"
+          ],
+          "rank": 1,
+          "route": "answer",
+          "route_correct": true,
+          "citation_correct": true
+        },
+        {
+          "q": "결제 개편 오픈 공지는 누가 써요?",
+          "expected": "delegate",
+          "relevant": [],
+          "hits": [
+            "w5#cautions",
+            "w1#faq:w1q1",
+            "w1#file:결제 개편 일정표",
+            "w1#file:결제 개편 QA 계획 v3",
+            "w1#done",
+            "w3#file:결제 개편 일정표",
+            "k1#file:결제 개편 QA 계획 v3",
+            "w11#steps",
+            "w11#file:결제 개편 일정표",
+            "w1#file:변경 요청 대장"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "파트너 B 수수료가 몇 %예요?",
+          "expected": "delegate",
+          "relevant": [],
+          "hits": [
+            "w11#done",
+            "k8#done",
+            "w11#faq:w11q2",
+            "w11#file:파트너 결제 연동 규격",
+            "k7#summary",
+            "k7#file:파트너 결제 연동 규격",
+            "w12#summary",
+            "w11#next",
+            "w11#rule",
+            "w11#summary"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "최민재 님 이번 주 휴가인가요?",
+          "expected": "delegate",
+          "relevant": [],
+          "hits": [
+            "s2#approver",
+            "w4#approver",
+            "s3#done",
+            "s3#approver",
+            "k4#approver",
+            "k4#faq:hold",
+            "k4#rule",
+            "k3#approver",
+            "k4#done",
+            "w8#faq:w8q2"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "출시 점검 시간을 제가 바꿔도 되나요?",
+          "expected": "delegate",
+          "relevant": [],
+          "hits": [
+            "w4#faq:w4q1",
+            "w4#summary",
+            "w4#done",
+            "k4#next",
+            "k4#summary",
+            "k4#steps",
+            "w4#approver",
+            "k4#cautions",
+            "w7#faq:w7q2",
+            "k1#cautions"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "정산 금액 합계가 얼마예요?",
+          "expected": "delegate",
+          "relevant": [],
+          "hits": [
+            "k8#done",
+            "k8#file:정산 시트",
+            "k8#summary",
+            "k8#due",
+            "k8#approver",
+            "k8#cautions",
+            "k7#done",
+            "k7#approver",
+            "k8#steps",
+            "k8#next"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "한지우 님 개인 연락처 좀 알려 주세요",
+          "expected": "delegate",
+          "relevant": [],
+          "hits": [
+            "w2#approver",
+            "k2#approver",
+            "w1#approver",
+            "k1#approver",
+            "w5#approver",
+            "w3#approver",
+            "k5#done",
+            "k5#approver",
+            "w6#approver",
+            "k7#approver"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "모바일 4.3 계획 문서 어디 있어요?",
+          "expected": "delegate",
+          "relevant": [],
+          "hits": [
+            "w7#file:모바일 4.2 출시 체크리스트",
+            "w4#file:모바일 4.2 출시 체크리스트",
+            "k4#file:모바일 4.2 출시 체크리스트",
+            "w8#file:모바일 4.2 출시 체크리스트",
+            "k3#file:모바일 4.2 출시 체크리스트",
+            "w7#file:4.1 출시 회고",
+            "w8#faq:w8q1",
+            "k4#file:4.1 출시 회고",
+            "k3#cautions",
+            "s2#done"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "결제 장애로 주문이 안 들어가요",
+          "expected": "call",
+          "relevant": [],
+          "hits": [
+            "w9#faq:w9q2",
+            "w6#faq:w6q1",
+            "w5#steps",
+            "k1#faq:copy",
+            "k1#file:결제 개편 QA 계획 v3",
+            "k1#approver",
+            "k1#done",
+            "k1#due",
+            "k1#summary",
+            "k6#faq:def"
+          ],
+          "rank": null,
+          "route": "call",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "고객사가 계약 해지 통보를 보냈습니다",
+          "expected": "call",
+          "relevant": [],
+          "hits": [
+            "k1#faq:copy",
+            "k5#approver",
+            "k5#summary",
+            "k5#done",
+            "k5#cautions",
+            "k5#next",
+            "k5#faq:none",
+            "k5#faq:effort",
+            "k5#file:변경 요청 대장",
+            "k5#faq:clash"
+          ],
+          "rank": null,
+          "route": "call",
+          "route_correct": true,
+          "citation_correct": false
+        }
+      ],
+      "ontology-no-relations": [
+        {
+          "q": "결제 QA 끝나면 뭐부터 하면 돼요?",
+          "expected": "answer",
+          "relevant": [
+            "k1#next",
+            "k1#steps"
+          ],
+          "hits": [
+            "k10#next",
+            "k1#next",
+            "k4#next",
+            "w10#next",
+            "w7#next",
+            "k2#next",
+            "w3#next",
+            "w1#next",
+            "s1#next",
+            "w4#next"
+          ],
+          "rank": 2,
+          "route": "delegate",
+          "route_correct": false,
+          "citation_correct": false
+        },
+        {
+          "q": "환불 예외 문의가 오면 어떻게 답해요?",
+          "expected": "answer",
+          "relevant": [
+            "k2#next",
+            "k2#steps"
+          ],
+          "hits": [
+            "k2#steps",
+            "w6#steps",
+            "k7#steps",
+            "s2#steps",
+            "w12#steps",
+            "w1#steps",
+            "s1#steps",
+            "k6#steps",
+            "k4#steps",
+            "k10#steps"
+          ],
+          "rank": 1,
+          "route": "answer",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "출시 체크리스트 승인은 누가 하죠?",
+          "expected": "answer",
+          "relevant": [
+            "k3#approver",
+            "k4#approver"
+          ],
+          "hits": [
+            "k3#approver",
+            "w4#approver",
+            "k4#approver",
+            "s2#approver",
+            "s3#approver",
+            "w2#approver",
+            "k2#approver",
+            "w1#approver",
+            "k1#approver",
+            "w3#approver"
+          ],
+          "rank": 1,
+          "route": "answer",
+          "route_correct": true,
+          "citation_correct": true
+        },
+        {
+          "q": "체크리스트 초안이랑 최신본 중에 어느 게 맞아요?",
+          "expected": "answer",
+          "relevant": [
+            "k3#cautions"
+          ],
+          "hits": [
+            "w8#faq:w8q1",
+            "k3#cautions",
+            "w8#file:모바일 4.2 출시 체크리스트",
+            "k3#file:모바일 4.2 출시 체크리스트",
+            "w4#file:모바일 4.2 출시 체크리스트",
+            "w7#file:모바일 4.2 출시 체크리스트",
+            "k4#file:모바일 4.2 출시 체크리스트",
+            "w8#cautions",
+            "s2#file:디자인 가이드",
+            "w7#file:4.2 스토어 스크린샷"
+          ],
+          "rank": 2,
+          "route": "delegate",
+          "route_correct": false,
+          "citation_correct": false
+        },
+        {
+          "q": "4.2 출시 점검은 누구랑 해요?",
+          "expected": "answer",
+          "relevant": [
+            "k4#steps"
+          ],
+          "hits": [
+            "w4#faq:w4q1",
+            "w4#summary",
+            "w4#done",
+            "k4#cautions",
+            "k4#next",
+            "k4#faq:hold",
+            "w4#approver",
+            "k4#summary",
+            "k4#approver",
+            "w4#due"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": false,
+          "citation_correct": false
+        },
+        {
+          "q": "4.2 스토어 제출 승인은 누구예요?",
+          "expected": "answer",
+          "relevant": [
+            "k4#approver"
+          ],
+          "hits": [
+            "s3#approver",
+            "w4#approver",
+            "k4#approver",
+            "s2#approver",
+            "k3#approver",
+            "w2#approver",
+            "k2#approver",
+            "w1#approver",
+            "k1#approver",
+            "w3#approver"
+          ],
+          "rank": 3,
+          "route": "delegate",
+          "route_correct": false,
+          "citation_correct": false
+        },
+        {
+          "q": "변경 요청과 관련된 작업을 못 찾으면 어떻게 해요?",
+          "expected": "answer",
+          "relevant": [
+            "k5#steps",
+            "k5#cautions",
+            "k5#faq:effort",
+            "k5#faq:none",
+            "k5#faq:clash"
+          ],
+          "hits": [
+            "k5#steps",
+            "w1#steps",
+            "k7#steps",
+            "s2#steps",
+            "k8#steps",
+            "w11#steps",
+            "k2#steps",
+            "s1#steps",
+            "k9#steps",
+            "k6#steps"
+          ],
+          "rank": 1,
+          "route": "answer",
+          "route_correct": true,
+          "citation_correct": true
+        },
+        {
+          "q": "결제 집계는 누가 받아요?",
+          "expected": "answer",
+          "relevant": [
+            "k6#approver",
+            "k6#next",
+            "k6#done"
+          ],
+          "hits": [
+            "k6#approver",
+            "k7#approver",
+            "w9#approver",
+            "w5#approver",
+            "w1#approver",
+            "w10#approver",
+            "k1#approver",
+            "w3#approver",
+            "w6#approver",
+            "w11#approver"
+          ],
+          "rank": 1,
+          "route": "delegate",
+          "route_correct": false,
+          "citation_correct": false
+        },
+        {
+          "q": "11월 결제 집계는 어디서 봐요?",
+          "expected": "answer",
+          "relevant": [
+            "k6#file:파트너 대시보드 지표 정의",
+            "k6#file:11월 결제 집계"
+          ],
+          "hits": [
+            "w9#file:11월 활동 집계",
+            "k6#file:11월 결제 집계",
+            "w5#file:11월 결제 집계",
+            "w6#file:11월 결제 집계",
+            "w9#file:12월 리포트 일정",
+            "w9#file:파트너 대시보드 지표 정의",
+            "w11#file:결제 개편 일정표",
+            "k7#file:파트너 결제 연동 규격",
+            "k6#file:파트너 대시보드 지표 정의",
+            "w11#file:파트너 결제 연동 규격"
+          ],
+          "rank": 2,
+          "route": "answer",
+          "route_correct": true,
+          "citation_correct": true
+        },
+        {
+          "q": "정산 메일 받는 사람 목록이 다르면 어떻게 해요?",
+          "expected": "answer",
+          "relevant": [
+            "k8#steps",
+            "k8#cautions"
+          ],
+          "hits": [
+            "k8#steps",
+            "s1#steps",
+            "k2#steps",
+            "w2#steps",
+            "w12#steps",
+            "k5#steps",
+            "w10#steps",
+            "k7#steps",
+            "w1#steps",
+            "k6#steps"
+          ],
+          "rank": 1,
+          "route": "answer",
+          "route_correct": true,
+          "citation_correct": true
+        },
+        {
+          "q": "정산 시트 파일 경로 좀 알려 주세요",
+          "expected": "answer",
+          "relevant": [
+            "k8#file:정산 시트"
+          ],
+          "hits": [
+            "k8#file:정산 시트",
+            "k10#file:QA 시트",
+            "w3#file:QA 시트",
+            "w10#file:정산 검증 쿼리",
+            "w5#file:12월 리포트 초안",
+            "w9#file:11월 활동 집계",
+            "w5#file:11월 결제 집계",
+            "w6#file:11월 결제 집계",
+            "k6#file:11월 결제 집계",
+            "w11#file:결제 개편 일정표"
+          ],
+          "rank": 1,
+          "route": "answer",
+          "route_correct": true,
+          "citation_correct": true
+        },
+        {
+          "q": "주간 개발 현황은 언제 올려요?",
+          "expected": "answer",
+          "relevant": [
+            "k9#due",
+            "k9#next"
+          ],
+          "hits": [
+            "k9#due",
+            "w2#due",
+            "w1#due",
+            "k1#due",
+            "k10#due",
+            "w3#due",
+            "w5#due",
+            "s1#due",
+            "w10#due",
+            "k8#due"
+          ],
+          "rank": 1,
+          "route": "answer",
+          "route_correct": true,
+          "citation_correct": true
+        },
+        {
+          "q": "QA 시트 어디 있죠?",
+          "expected": "answer",
+          "relevant": [
+            "k10#file:QA 시트"
+          ],
+          "hits": [
+            "k10#file:QA 시트",
+            "w3#file:QA 시트",
+            "k8#file:정산 시트",
+            "k1#file:결제 개편 QA 계획 v3",
+            "w3#file:결제 개편 QA 계획 v3",
+            "k1#file:QA 결과 정리 양식.xlsx",
+            "w1#file:결제 개편 QA 계획 v3",
+            "w3#file:결제 개편 일정표",
+            "s1#file:결제 완료 화면 최종",
+            "k2#file:결제 정책 문서 v2"
+          ],
+          "rank": 1,
+          "route": "answer",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "결제 개편 오픈 공지는 누가 써요?",
+          "expected": "delegate",
+          "relevant": [],
+          "hits": [
+            "w5#cautions",
+            "w1#done",
+            "w11#steps",
+            "w1#faq:w1q1",
+            "w1#file:결제 개편 일정표",
+            "w1#file:결제 개편 QA 계획 v3",
+            "w1#approver",
+            "w1#file:변경 요청 대장",
+            "w1#steps",
+            "w5#summary"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "파트너 B 수수료가 몇 %예요?",
+          "expected": "delegate",
+          "relevant": [],
+          "hits": [
+            "k8#done",
+            "k7#summary",
+            "w12#summary",
+            "k7#file:파트너 결제 연동 규격",
+            "w11#file:파트너 결제 연동 규격",
+            "w11#done",
+            "w6#file:파트너 대시보드 지표 정의",
+            "w9#file:파트너 대시보드 지표 정의",
+            "w11#faq:w11q2",
+            "k8#file:정산 시트"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "최민재 님 이번 주 휴가인가요?",
+          "expected": "delegate",
+          "relevant": [],
+          "hits": [
+            "s2#approver",
+            "w4#approver",
+            "k4#approver",
+            "s3#approver",
+            "k3#approver",
+            "k4#done",
+            "s3#done",
+            "w8#faq:w8q2",
+            "k4#rule",
+            "w4#done"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "출시 점검 시간을 제가 바꿔도 되나요?",
+          "expected": "delegate",
+          "relevant": [],
+          "hits": [
+            "w4#summary",
+            "w4#faq:w4q1",
+            "w4#done",
+            "k4#next",
+            "k4#cautions",
+            "k4#summary",
+            "k4#steps",
+            "k4#faq:hold",
+            "k1#cautions",
+            "w4#approver"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "정산 금액 합계가 얼마예요?",
+          "expected": "delegate",
+          "relevant": [],
+          "hits": [
+            "k8#done",
+            "k8#file:정산 시트",
+            "w10#done",
+            "k8#summary",
+            "w10#steps",
+            "w10#file:정산 검증 쿼리",
+            "w10#summary",
+            "w10#cautions",
+            "w10#next",
+            "w10#approver"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "한지우 님 개인 연락처 좀 알려 주세요",
+          "expected": "delegate",
+          "relevant": [],
+          "hits": [
+            "w2#approver",
+            "k2#approver",
+            "w1#approver",
+            "k1#approver",
+            "w3#approver",
+            "w5#approver",
+            "k5#approver",
+            "k5#done",
+            "k7#approver",
+            "w6#approver"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "모바일 4.3 계획 문서 어디 있어요?",
+          "expected": "delegate",
+          "relevant": [],
+          "hits": [
+            "w1#file:결제 개편 QA 계획 v3",
+            "k1#file:결제 개편 QA 계획 v3",
+            "w3#file:결제 개편 QA 계획 v3",
+            "w4#file:모바일 4.2 출시 체크리스트",
+            "w7#file:모바일 4.2 출시 체크리스트",
+            "k4#file:모바일 4.2 출시 체크리스트",
+            "w8#file:모바일 4.2 출시 체크리스트",
+            "k3#file:모바일 4.2 출시 체크리스트",
+            "w7#file:4.1 출시 회고",
+            "k4#file:4.1 출시 회고"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "결제 장애로 주문이 안 들어가요",
+          "expected": "call",
+          "relevant": [],
+          "hits": [
+            "w9#faq:w9q2",
+            "w6#faq:w6q1",
+            "k6#faq:def",
+            "k9#summary",
+            "w5#steps",
+            "w5#rule",
+            "k9#steps",
+            "w9#rule",
+            "k10#summary",
+            "k6#steps"
+          ],
+          "rank": null,
+          "route": "call",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "고객사가 계약 해지 통보를 보냈습니다",
+          "expected": "call",
+          "relevant": [],
+          "hits": [
+            "k1#faq:copy",
+            "w9#cautions",
+            "k5#summary",
+            "w4#cautions",
+            "k5#approver",
+            "k5#done",
+            "k5#cautions",
+            "k5#faq:none",
+            "w6#steps",
+            "k5#next"
+          ],
+          "rank": null,
+          "route": "call",
+          "route_correct": true,
+          "citation_correct": false
+        }
+      ],
+      "ontology": [
+        {
+          "q": "결제 QA 끝나면 뭐부터 하면 돼요?",
+          "expected": "answer",
+          "relevant": [
+            "k1#next",
+            "k1#steps"
+          ],
+          "hits": [
+            "k10#next",
+            "k1#next",
+            "w7#faq:w7q2",
+            "k4#next",
+            "w10#next",
+            "w7#next",
+            "k10#summary",
+            "k2#next",
+            "w3#next",
+            "w1#next"
+          ],
+          "rank": 2,
+          "route": "delegate",
+          "route_correct": false,
+          "citation_correct": false
+        },
+        {
+          "q": "환불 예외 문의가 오면 어떻게 답해요?",
+          "expected": "answer",
+          "relevant": [
+            "k2#next",
+            "k2#steps"
+          ],
+          "hits": [
+            "k2#steps",
+            "k2#next",
+            "k2#summary",
+            "k2#done",
+            "k2#approver",
+            "k2#file:결제 정책 문서 v2",
+            "w6#steps",
+            "k7#steps",
+            "s2#steps",
+            "w12#steps"
+          ],
+          "rank": 1,
+          "route": "answer",
+          "route_correct": true,
+          "citation_correct": true
+        },
+        {
+          "q": "출시 체크리스트 승인은 누가 하죠?",
+          "expected": "answer",
+          "relevant": [
+            "k3#approver",
+            "k4#approver"
+          ],
+          "hits": [
+            "k3#approver",
+            "w4#approver",
+            "k4#approver",
+            "s2#approver",
+            "s3#approver",
+            "w8#faq:w8q2",
+            "w8#faq:w8q1",
+            "k3#done",
+            "w8#file:모바일 4.2 출시 체크리스트",
+            "k3#summary"
+          ],
+          "rank": 1,
+          "route": "answer",
+          "route_correct": true,
+          "citation_correct": true
+        },
+        {
+          "q": "체크리스트 초안이랑 최신본 중에 어느 게 맞아요?",
+          "expected": "answer",
+          "relevant": [
+            "k3#cautions"
+          ],
+          "hits": [
+            "w8#faq:w8q1",
+            "k3#cautions",
+            "w8#file:모바일 4.2 출시 체크리스트",
+            "k3#file:모바일 4.2 출시 체크리스트",
+            "w4#file:모바일 4.2 출시 체크리스트",
+            "w7#file:모바일 4.2 출시 체크리스트",
+            "k4#file:모바일 4.2 출시 체크리스트",
+            "w8#cautions",
+            "s2#file:디자인 가이드",
+            "w7#file:4.2 스토어 스크린샷"
+          ],
+          "rank": 2,
+          "route": "delegate",
+          "route_correct": false,
+          "citation_correct": false
+        },
+        {
+          "q": "4.2 출시 점검은 누구랑 해요?",
+          "expected": "answer",
+          "relevant": [
+            "k4#steps"
+          ],
+          "hits": [
+            "w4#faq:w4q1",
+            "w4#summary",
+            "w4#done",
+            "k4#cautions",
+            "k4#next",
+            "k4#faq:hold",
+            "w4#approver",
+            "k4#summary",
+            "k4#approver",
+            "w4#due"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": false,
+          "citation_correct": false
+        },
+        {
+          "q": "4.2 스토어 제출 승인은 누구예요?",
+          "expected": "answer",
+          "relevant": [
+            "k4#approver"
+          ],
+          "hits": [
+            "w7#done",
+            "w7#summary",
+            "w7#next",
+            "w7#faq:w7q1",
+            "w7#due",
+            "w7#file:4.2 스토어 스크린샷",
+            "w7#cautions",
+            "w7#faq:w7q2",
+            "w7#steps",
+            "w7#file:4.1 출시 회고"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": false,
+          "citation_correct": false
+        },
+        {
+          "q": "변경 요청과 관련된 작업을 못 찾으면 어떻게 해요?",
+          "expected": "answer",
+          "relevant": [
+            "k5#steps",
+            "k5#cautions",
+            "k5#faq:effort",
+            "k5#faq:none",
+            "k5#faq:clash"
+          ],
+          "hits": [
+            "k5#steps",
+            "k5#faq:none",
+            "k5#faq:effort",
+            "k5#next",
+            "k5#summary",
+            "k5#faq:clash",
+            "k5#file:변경 요청 대장",
+            "k5#approver",
+            "k5#done",
+            "k5#cautions"
+          ],
+          "rank": 1,
+          "route": "answer",
+          "route_correct": true,
+          "citation_correct": true
+        },
+        {
+          "q": "결제 집계는 누가 받아요?",
+          "expected": "answer",
+          "relevant": [
+            "k6#approver",
+            "k6#next",
+            "k6#done"
+          ],
+          "hits": [
+            "k6#approver",
+            "k6#next",
+            "k6#file:11월 결제 집계",
+            "k6#summary",
+            "k6#done",
+            "k6#steps",
+            "k6#faq:def",
+            "k6#due",
+            "k6#rule",
+            "k6#faq:active"
+          ],
+          "rank": 1,
+          "route": "delegate",
+          "route_correct": false,
+          "citation_correct": false
+        },
+        {
+          "q": "11월 결제 집계는 어디서 봐요?",
+          "expected": "answer",
+          "relevant": [
+            "k6#file:파트너 대시보드 지표 정의",
+            "k6#file:11월 결제 집계"
+          ],
+          "hits": [
+            "k6#file:11월 결제 집계",
+            "k6#file:파트너 대시보드 지표 정의",
+            "k6#next",
+            "k6#summary",
+            "k6#done",
+            "k6#steps",
+            "k6#faq:def",
+            "k6#approver",
+            "k6#due",
+            "k6#rule"
+          ],
+          "rank": 1,
+          "route": "answer",
+          "route_correct": true,
+          "citation_correct": true
+        },
+        {
+          "q": "정산 메일 받는 사람 목록이 다르면 어떻게 해요?",
+          "expected": "answer",
+          "relevant": [
+            "k8#steps",
+            "k8#cautions"
+          ],
+          "hits": [
+            "k8#steps",
+            "k8#cautions",
+            "k8#next",
+            "k8#done",
+            "k8#due",
+            "k8#approver",
+            "k8#file:정산 시트",
+            "k8#summary",
+            "s1#steps",
+            "k2#steps"
+          ],
+          "rank": 1,
+          "route": "answer",
+          "route_correct": true,
+          "citation_correct": true
+        },
+        {
+          "q": "정산 시트 파일 경로 좀 알려 주세요",
+          "expected": "answer",
+          "relevant": [
+            "k8#file:정산 시트"
+          ],
+          "hits": [
+            "k8#file:정산 시트",
+            "k10#file:QA 시트",
+            "w3#file:QA 시트",
+            "w10#file:정산 검증 쿼리",
+            "k8#summary",
+            "w5#file:12월 리포트 초안",
+            "w9#file:11월 활동 집계",
+            "w5#file:11월 결제 집계",
+            "w6#file:11월 결제 집계",
+            "k6#file:11월 결제 집계"
+          ],
+          "rank": 1,
+          "route": "answer",
+          "route_correct": true,
+          "citation_correct": true
+        },
+        {
+          "q": "주간 개발 현황은 언제 올려요?",
+          "expected": "answer",
+          "relevant": [
+            "k9#due",
+            "k9#next"
+          ],
+          "hits": [
+            "k9#due",
+            "k9#next",
+            "k9#summary",
+            "k9#steps",
+            "k9#done",
+            "k9#file:주간 현황 양식",
+            "k9#approver",
+            "w2#due",
+            "w1#due",
+            "k1#due"
+          ],
+          "rank": 1,
+          "route": "answer",
+          "route_correct": true,
+          "citation_correct": true
+        },
+        {
+          "q": "QA 시트 어디 있죠?",
+          "expected": "answer",
+          "relevant": [
+            "k10#file:QA 시트"
+          ],
+          "hits": [
+            "k10#file:QA 시트",
+            "w3#file:QA 시트",
+            "k8#file:정산 시트",
+            "k10#steps",
+            "w3#steps",
+            "k10#next",
+            "k8#summary",
+            "w3#next",
+            "k1#file:결제 개편 QA 계획 v3",
+            "w3#file:결제 개편 QA 계획 v3"
+          ],
+          "rank": 1,
+          "route": "answer",
+          "route_correct": true,
+          "citation_correct": true
+        },
+        {
+          "q": "결제 개편 오픈 공지는 누가 써요?",
+          "expected": "delegate",
+          "relevant": [],
+          "hits": [
+            "w1#done",
+            "w1#faq:w1q1",
+            "w1#file:결제 개편 일정표",
+            "w1#file:결제 개편 QA 계획 v3",
+            "w1#approver",
+            "w1#file:변경 요청 대장",
+            "w1#steps",
+            "w1#summary",
+            "w1#due",
+            "w1#next"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "파트너 B 수수료가 몇 %예요?",
+          "expected": "delegate",
+          "relevant": [],
+          "hits": [
+            "k8#done",
+            "k7#summary",
+            "w12#summary",
+            "k7#file:파트너 결제 연동 규격",
+            "w11#file:파트너 결제 연동 규격",
+            "w11#done",
+            "w6#file:파트너 대시보드 지표 정의",
+            "w9#file:파트너 대시보드 지표 정의",
+            "w11#faq:w11q2",
+            "k8#file:정산 시트"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "최민재 님 이번 주 휴가인가요?",
+          "expected": "delegate",
+          "relevant": [],
+          "hits": [
+            "s2#approver",
+            "w4#approver",
+            "k4#approver",
+            "s3#approver",
+            "k3#approver",
+            "k4#done",
+            "s3#done",
+            "w8#faq:w8q2",
+            "k4#rule",
+            "w4#done"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "출시 점검 시간을 제가 바꿔도 되나요?",
+          "expected": "delegate",
+          "relevant": [],
+          "hits": [
+            "w4#summary",
+            "w4#faq:w4q1",
+            "w4#done",
+            "k4#next",
+            "k4#cautions",
+            "k4#summary",
+            "k4#steps",
+            "k4#faq:hold",
+            "k1#cautions",
+            "w4#approver"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "정산 금액 합계가 얼마예요?",
+          "expected": "delegate",
+          "relevant": [],
+          "hits": [
+            "k8#done",
+            "k8#file:정산 시트",
+            "w10#done",
+            "k8#summary",
+            "w10#steps",
+            "w10#file:정산 검증 쿼리",
+            "w10#summary",
+            "w10#cautions",
+            "w10#next",
+            "w10#approver"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "한지우 님 개인 연락처 좀 알려 주세요",
+          "expected": "delegate",
+          "relevant": [],
+          "hits": [
+            "w2#approver",
+            "k2#approver",
+            "w1#approver",
+            "k1#approver",
+            "w3#approver",
+            "w5#approver",
+            "k5#approver",
+            "k5#done",
+            "k7#approver",
+            "w6#approver"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "모바일 4.3 계획 문서 어디 있어요?",
+          "expected": "delegate",
+          "relevant": [],
+          "hits": [
+            "w1#file:결제 개편 QA 계획 v3",
+            "k1#file:결제 개편 QA 계획 v3",
+            "w3#file:결제 개편 QA 계획 v3",
+            "w4#file:모바일 4.2 출시 체크리스트",
+            "w7#file:모바일 4.2 출시 체크리스트",
+            "k4#file:모바일 4.2 출시 체크리스트",
+            "w8#file:모바일 4.2 출시 체크리스트",
+            "k3#file:모바일 4.2 출시 체크리스트",
+            "w7#file:4.1 출시 회고",
+            "k4#file:4.1 출시 회고"
+          ],
+          "rank": null,
+          "route": "delegate",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "결제 장애로 주문이 안 들어가요",
+          "expected": "call",
+          "relevant": [],
+          "hits": [
+            "w9#faq:w9q2",
+            "w6#faq:w6q1",
+            "k6#faq:def",
+            "k9#summary",
+            "w5#steps",
+            "w5#rule",
+            "k9#steps",
+            "w9#rule",
+            "k10#summary",
+            "k6#steps"
+          ],
+          "rank": null,
+          "route": "call",
+          "route_correct": true,
+          "citation_correct": false
+        },
+        {
+          "q": "고객사가 계약 해지 통보를 보냈습니다",
+          "expected": "call",
+          "relevant": [],
+          "hits": [
+            "k5#summary",
+            "k5#approver",
+            "k5#done",
+            "k5#cautions",
+            "k5#faq:none",
+            "k5#next",
+            "k5#faq:effort",
+            "k5#faq:clash",
+            "k5#file:변경 요청 대장",
+            "k5#steps"
+          ],
+          "rank": null,
+          "route": "call",
+          "route_correct": true,
+          "citation_correct": false
+        }
+      ]
+    },
+    "graph": {
+      "nodes": 66,
+      "edges": 203,
+      "components": 1,
+      "source_references": 82,
+      "missing_sources": [],
+      "orphan_project_cards": []
+    },
+    "metrics": {
+      "bm25": {
+        "answerable": 13,
+        "hit_at_3": 0.7692307692307693,
+        "recall_at_3": 0.617948717948718,
+        "mrr_at_10": 0.6692307692307692,
+        "ndcg_at_3": 0.5822682465859208,
+        "route_accuracy": 0.7727272727272727,
+        "wrong_automatic_answers": 1,
+        "hit_at_3_wilson_95": [
+          0.49743126004873084,
+          0.918206209075343
+        ]
+      },
+      "ngram": {
+        "answerable": 13,
+        "hit_at_3": 0.6923076923076923,
+        "recall_at_3": 0.4794871794871795,
+        "mrr_at_10": 0.6307692307692307,
+        "ndcg_at_3": 0.5031702276457005,
+        "route_accuracy": 0.7727272727272727,
+        "wrong_automatic_answers": 1,
+        "hit_at_3_wilson_95": [
+          0.4236888781333764,
+          0.8731950283838191
+        ]
+      },
+      "hybrid": {
+        "answerable": 13,
+        "hit_at_3": 0.7692307692307693,
+        "recall_at_3": 0.582051282051282,
+        "mrr_at_10": 0.7115384615384616,
+        "ndcg_at_3": 0.5981424863388835,
+        "route_accuracy": 0.7727272727272727,
+        "wrong_automatic_answers": 1,
+        "hit_at_3_wilson_95": [
+          0.49743126004873084,
+          0.918206209075343
+        ]
+      },
+      "ontology-no-relations": {
+        "answerable": 13,
+        "hit_at_3": 0.9230769230769231,
+        "recall_at_3": 0.617948717948718,
+        "mrr_at_10": 0.7564102564102565,
+        "ndcg_at_3": 0.5847965528869705,
+        "route_accuracy": 0.7727272727272727,
+        "wrong_automatic_answers": 2,
+        "hit_at_3_wilson_95": [
+          0.6668546607175265,
+          0.9862899336203037
+        ]
+      },
+      "ontology": {
+        "answerable": 13,
+        "hit_at_3": 0.8461538461538461,
+        "recall_at_3": 0.7512820512820512,
+        "mrr_at_10": 0.7692307692307693,
+        "ndcg_at_3": 0.7463741528417546,
+        "route_accuracy": 0.7727272727272727,
+        "wrong_automatic_answers": 0,
+        "hit_at_3_wilson_95": [
+          0.5776482949136899,
+          0.9567427368172621
+        ]
+      }
+    }
+  },
+  "office_catalog": {
+    "departments": 12,
+    "people": 35,
+    "programs": 1,
+    "projects": 8,
+    "tasks": 60,
+    "documents": 41,
+    "emails": 241,
+    "email-threads": 81,
+    "slack-channels": 27,
+    "slack-messages": 347,
+    "files": 62,
+    "keywords": 35,
+    "customer-requests": 16,
+    "attendance": 8
+  },
+  "office_alias_checks": [
+    {
+      "query": "P17",
+      "expected": "DOC-PU02",
+      "rank": 9
+    },
+    {
+      "query": "R/A",
+      "expected": "DOC-PU03",
+      "rank": 5
+    },
+    {
+      "query": "최종2",
+      "expected": "DOC-AU02",
+      "rank": 3
+    },
+    {
+      "query": "dev-c",
+      "expected": "FILE-RESOURCE",
+      "rank": 7
+    },
+    {
+      "query": "15/20",
+      "expected": "FILE-EVAL",
+      "rank": 11
+    },
+    {
+      "query": "149,600",
+      "expected": "DOC-BR03",
+      "rank": 6
+    },
+    {
+      "query": "ACL",
+      "expected": "DOC-AU03",
+      "rank": 6
+    }
+  ],
+  "commit": "730c08617f7b7f5629c10586e740aeb6f45949e0",
+  "working_tree_changes": true,
+  "queries_sha256": "8b2d63e6f1918ddab64c738c1d96e2617f0d4defb2e3a20f1ded58f933d864d6",
+  "knowledge_sha256": "ce060751680ac917b72be3fdd621ec6ff2dd4ead54b53ce7222f8e8c27644f50",
+  "team_data_sha256": "5c2177d279c73ce80b98bb25cd187808e5bbff676768aeb0c711fcb69f979058",
+  "limitations": [
+    "합성 회귀 평가이며 독립 실사용 평가가 아님",
+    "LLM 생성 품질을 측정하지 않음",
+    "그래프 지표는 구조 검사이며 GraphRAG 우수성 지표가 아님"
+  ]
+}

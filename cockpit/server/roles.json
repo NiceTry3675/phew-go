@@ -1,0 +1,24 @@
+{
+  "pm": [
+    "jiwoo",
+    "sunghun"
+  ],
+  "owners": {
+    "ab-doyun": "doyun",
+    "ab-serin": "serin",
+    "ab-taeoh": "taeoh",
+    "ab-minjun": "minjun",
+    "ab-yunji": "yunji",
+    "ab-jiho": "jiho"
+  },
+  "pmDecides": [
+    "ab-taeoh"
+  ],
+  "names": {
+    "jiwoo": "한지우 님",
+    "doyun": "박도윤 님",
+    "sunghun": "박성훈 님",
+    "taeoh": "문태오 님",
+    "haram": "유하람 님"
+  }
+}

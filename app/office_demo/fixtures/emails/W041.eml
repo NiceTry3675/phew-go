@@ -1,0 +1,17 @@
+From: =?utf-8?b?67Cw7IiY66+8?= <soomin@skala.example>
+To: =?utf-8?b?7J207LGE7J2A?= <client_jieun@bareun-logistics.example>, =?utf-8?b?7J2064+E7Jyk?= <doyun@skala.example>
+Cc: =?utf-8?b?7KCV7ZWY64qY?= <haneul@skala.example>
+Subject: Re: =?utf-8?b?ZXZlbnRJZOqwgCDqsJnsnYAg7JqU7LKt7J20IOuRkCDrsogg7KCB7J6s65Cp64uI64uk?=
+Date: Tue, 17 Nov 2026 09:19:00 +0900
+Message-ID: <w041@mail.skala.example>
+X-Synthetic-Data: true
+In-Reply-To: <w040@mail.skala.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+큐에 넣은 뒤 중복 레코드를 만드는 순서 때문에 동시에 들어오는 경우가 빠집니다. 먼저 접수 유일성을 확보하도록 바꾸겠습니다.
+
+관련 현재 문서: DOC-PU02, DOC-PU01
+
+[가상 업무 기록]

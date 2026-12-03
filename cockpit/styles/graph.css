@@ -1,0 +1,27 @@
+/* 그래프 보기: 화면에 맞추기와 이름표 겹침 풀기. 예전 규칙(screens.css 의 .gv)을 여기서 덮어쓴다 */
+
+/* 높이는 graphview.js 의 sizePane 이 창에 남은 자리만큼 잡는다. 본문의 아래 여백도 그 틈만큼만 두어, 화면을 내리지 않고 그래프 전체가 보인다 */
+main:has(> .gv) { padding-bottom: 24px; }
+.gv { min-height: 360px; }
+
+/* 이름표를 옆으로 밀거나 점에서 띄운 만큼 (--nx, --ny: graphview.js 의 declutter 가 화면 길이로 적는다). 이름표는 확대와 상관없이 같은 크기라서 배율(--k)로 나눈다 */
+.gv-label { translate: calc(-50% + var(--nx, 0px) / var(--k, 1)) calc(var(--ny, 0px) / var(--k, 1)); }
+.gv-node[data-side="left"] .gv-label, .gv-node[data-side="right"] .gv-label { translate: calc(var(--nx, 0px) / var(--k, 1)) calc(-50% + var(--ny, 0px) / var(--k, 1)); }
+/* 묶음 이름은 둘레의 위에 둔다. 위가 화면 밖이거나 막혔으면 둘레의 아래로 내린다 */
+.gv-node[data-t="project"] .gv-label { translate: -50% -100%; }
+.gv-node[data-t="project"][data-side="down"] .gv-label { top: calc(50% + var(--halo)); margin-top: 8px; translate: -50% 0; transform-origin: 50% 0; }
+/* 답이 가리킨 점은 둘레의 테만큼 이름표를 띄운다 */
+.gv-node[data-hit]:not([data-away], [data-t="project"])[data-side="down"] .gv-label { margin-top: 8px; }
+.gv-node[data-hit]:not([data-away], [data-t="project"])[data-side="up"] .gv-label { margin-bottom: 8px; }
+.gv-node[data-hit]:not([data-away], [data-t="project"])[data-side="left"] .gv-label { margin-right: 8px; }
+.gv-node[data-hit]:not([data-away], [data-t="project"])[data-side="right"] .gv-label { margin-left: 8px; }
+
+/* 카드의 이름표도 늘 자리를 잡아 둔다 (크기를 알아야 겹침을 풀 수 있다). 보일지는 declutter 가 data-quiet 로 정한다:
+   다른 이름표나 얼굴과 겹치는 것, 멀리서 볼 때의 카드 이름표는 숨기고, 올리거나 초점을 주면 그 자리에서 나온다 */
+.gv-node[data-t="card"] .gv-label { display: grid; }
+.gv-node[data-quiet]:not(:hover, :focus-visible) .gv-label { visibility: hidden; opacity: 0; }
+/* 올린 점의 이름표는 다른 것 위에 또렷하게 나온다 */
+.gv-node[data-t="person"]:is(:hover, :focus-visible) { z-index: 4; }
+.gv-node:is(:hover, :focus-visible) .gv-label b { background: var(--bg-raised); }
+/* 나타나고 사라질 때만 살짝 흐려진다. 처음 놓일 때(data-still)는 바로 정한 모양으로 나온다 */
+@media (prefers-reduced-motion: no-preference) { .gv:not([data-still]) .gv-label { transition: opacity 160ms var(--ease-out), visibility 160ms; } }

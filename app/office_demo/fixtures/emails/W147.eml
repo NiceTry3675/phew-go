@@ -1,0 +1,17 @@
+From: =?utf-8?b?6rOg66+87JWE?= <client_mina@haesol-retail.example>
+To: =?utf-8?b?7KCV7ZWY64qY?= <haneul@skala.example>, =?utf-8?b?7ISc7Jyk7KeA?= <yunji@skala.example>
+Subject: Re: Atlas =?utf-8?b?MeywqCDrspTsnITsmYAg67aA7ISc67OEIOyZhOujjCDquLDspIAg7ZmV7J24?=
+Date: Mon, 16 Nov 2026 10:49:00 +0900
+Message-ID: <w147@mail.skala.example>
+X-Synthetic-Data: true
+In-Reply-To: <w146@mail.skala.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+범위 확인했습니다. 주문을 찾고 상세 상태를 확인하는 흐름을 실제로 사용할 수 있어야 합니다. 화면이 보여도 타 고객 주문이 열리면 검수 통과로 볼 수 없습니다.
+운영 담당 장동호와 함께 주문 조회, 빈 목록, 날짜 경계, 상세 화면 복귀를 확인하겠습니다. 추가 요청은 별도 목록으로 보내겠습니다.
+
+관련 현재 문서: DOC-AT01, DOC-AT03, DOC-AT04
+
+[가상 업무 기록]

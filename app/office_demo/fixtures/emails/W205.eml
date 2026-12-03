@@ -1,0 +1,17 @@
+From: =?utf-8?b?7KGw7J2A7ISc?= <eunseo@skala.example>
+To: =?utf-8?b?7Jyk7LGE7JuQ?= <chaewon@skala.example>, =?utf-8?b?7Iug7J6s7JuQ?= <jaewon@skala.example>
+Cc: =?utf-8?b?7LWc7Zic7KeE?= <hyejin@skala.example>
+Subject: =?utf-8?b?67mE7Zmc7ISxIOyYiOyCsCDsvZTrk5zsnZgg6rO86rGwIOyalOyyrSDtkZzsi5wg7Jik66WY?=
+Date: Thu, 26 Nov 2026 12:07:00 +0900
+Message-ID: <w205@mail.skala.example>
+X-Synthetic-Data: true
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+예산 코드가 비활성화되면 예전 요청 상세에서 코드 이름까지 빈칸으로 보이는 현상을 확인했습니다. 신규 요청의 선택 목록에서 제외하는 조건을 상세 조회에도 사용한 것이 원인입니다.
+신규 선택 제한은 유지하고 과거 요청에서는 저장된 코드의 이름을 조회하도록 수정하겠습니다.
+
+관련 현재 문서: DOC-BR02, DOC-BR04
+
+[가상 업무 기록]

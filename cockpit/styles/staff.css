@@ -1,0 +1,88 @@
+/* 장기 변동(퇴사, 이동)의 대안 비교와 그 둘레의 화면. 색과 글자 크기는 tokens.css 의 값만 쓴다. */
+/* 장기 변동의 대안 비교: 업무 판단 표와 인력 대안 표 */
+.tri { display: grid; gap: 12px; }
+.tri-table { min-width: 760px; }
+.tri-table thead th, .tri-table td, .tri-table tbody th { padding-left: 16px; }
+.tri-table tbody tr:last-child > * { border-bottom: 0; }
+.tri-table tbody th { width: 40%; }
+.tri-table td small { display: block; margin-top: 4px; font-size: var(--fs-xs); color: var(--text-secondary); }
+.tri-no { display: inline-grid; place-items: center; width: 20px; height: 20px; margin-right: 8px; border-radius: var(--r-pill); background: var(--bg-hover); font-size: var(--fs-xs); font-weight: var(--fw-medium); color: var(--text-secondary); vertical-align: 1px; }
+.tri-ai { font-weight: var(--fw-medium); }
+.tri-seg > button { padding: 0 8px; font-size: var(--fs-sm); }
+.tri-seg > button[data-ai]::after { content: ""; display: inline-block; width: 4px; height: 4px; margin-left: 4px; border-radius: var(--r-pill); background: var(--accent); vertical-align: 4px; }
+.tri-table tr[data-changed] { background: var(--accent-subtle); }
+.tri-table td .tri-note { color: var(--accent-text); }
+.plan-given { display: flex; flex-wrap: wrap; gap: 4px 24px; font-size: var(--fs-sm); color: var(--text-secondary); }
+.plan-given b { margin-left: 4px; font-weight: var(--fw-medium); color: var(--text); }
+.plan-forced { display: inline-flex; align-items: center; gap: 4px; color: var(--accent-text); }
+.plan-forced .i { width: 12px; height: 12px; }
+.plan-tag { display: block; margin-bottom: 4px; font-size: var(--fs-xs); font-weight: var(--fw-medium); color: var(--text-tertiary); }
+.plan-table thead th[data-out] b, .plan-table thead th[data-out] .plan-tag { color: var(--text-tertiary); text-decoration: line-through; }
+.plan-line { display: block; }
+.plan-line + .plan-line { margin-top: 4px; }
+.plan-line small { margin-left: 8px; font-size: var(--fs-xs); color: var(--text-tertiary); }
+.plan-sub { display: block; margin-top: 4px; font-size: var(--fs-xs); color: var(--text-secondary); }
+.doc-staff-row { display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 4px 16px; align-items: start; padding: 8px 0; }
+.doc-staff-row + .doc-staff-row { border-top: 1px solid var(--border); }
+.mine-note { margin: -4px 0 12px; font-size: var(--fs-sm); }
+.plan-conds { margin: 0; }
+.rt .tbl .tri-no { vertical-align: 1px; }
+.plan-conds .more-body { max-width: none; }
+.rt .plan-conds .cond-list { grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 4px 0 0; border-top: 0; }
+@media (max-width: 1279px) { .rt .plan-conds .cond-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.plan-table thead td { width: 152px; }
+.plan-table th[scope="col"] { min-width: 200px; }
+/* 달력의 ! 표: 정할 것이 걸린 날. 가장 가까운 날 하나만 숨 쉬듯 깜빡인다 */
+.st-day { position: relative; }
+.day-mark { display: inline-grid; place-items: center; width: 12px; height: 12px; border-radius: var(--r-pill); background: var(--danger); color: var(--accent-fg); font-size: var(--fs-xs); font-weight: var(--fw-bold); font-style: normal; line-height: 1; }
+.st-day .day-mark { position: absolute; top: 0; right: 0; translate: 0 -25%; box-shadow: 0 0 0 2px var(--bg); }
+.st-day[data-mark="alert"] b { color: var(--danger); font-weight: var(--fw-bold); }
+.st-day[data-mark="key"] b { color: var(--text); font-weight: var(--fw-bold); }
+.st-day[data-today] b { color: var(--accent-fg); }
+.st-day[data-next] .day-mark { animation: breathe 1200ms ease-in-out infinite alternate; }
+.legend .day-mark { margin-right: 4px; }
+.day-why { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; margin: 0 0 8px; padding: 8px 16px; border-radius: var(--r-panel); background: var(--bg-subtle); font-size: var(--fs-sm); color: var(--text-secondary); }
+.day-why[data-tone="alert"] { background: var(--danger-subtle); }
+.day-why b { color: var(--text); }
+.day-why span[data-tone="danger"], .day-why span[data-tone="warn"] { color: var(--text); }
+:root[data-motion="less"] .st-day[data-next] .day-mark { animation: none; }
+@media (prefers-reduced-motion: reduce) { .st-day[data-next] .day-mark { animation: none; } }
+/* 넘겨받을지 답하기 */
+.reply-list { display: grid; margin: 0 0 12px; border: 1px solid var(--border); border-radius: var(--r-panel); background: var(--bg-raised); }
+.reply-list li { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 12px; align-items: center; padding: 12px 16px; }
+.reply-list li + li { border-top: 1px solid var(--border); }
+.reply-list li[data-wait] .reply-t b { color: var(--text); }
+.reply-t { display: grid; }
+.reply-t b { font-weight: var(--fw-medium); }
+.reply-t small { font-size: var(--fs-xs); color: var(--text-secondary); }
+.reply-act { display: inline-flex; gap: 8px; }
+.reply-done { font-size: var(--fs-sm); color: var(--text-secondary); }
+.reply-all { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0 0 8px; font-size: var(--fs-sm); color: var(--text-secondary); }
+/* 줄기 위 일정의 이름표: 이웃과 겹치면 하나는 줄기 아래에, 오른쪽 끝에서는 왼쪽으로 연다 */
+.st-trunk .cal-ms[data-low] span { top: 28px; }
+.st-trunk .cal-ms[data-edge="end"] span { left: auto; right: -4px; translate: 0 -50%; }
+
+/* 대안 표 아래: 추천이 바뀌는 때, 다른 대안을 고르면 얻는 것과 내주는 것, 규칙으로 만든 대안. 세 묶음이 나란히 놓이고 좁으면 아래로 내려간다 */
+.cmp-notes { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; margin-top: 12px; }
+.cmp-note { padding: 12px 16px; border: 1px solid var(--border); border-radius: var(--r-panel); background: var(--bg-raised); }
+.cmp-note h3 { display: flex; align-items: center; gap: 4px; margin: 0 0 8px; font-size: var(--fs-sm); font-weight: var(--fw-bold); color: var(--text); }
+.cmp-note ul { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; font-size: var(--fs-sm); color: var(--text-secondary); }
+.cmp-note li { display: grid; gap: 4px; }
+.cmp-note li > b { font-weight: var(--fw-medium); color: var(--text); }
+.cmp-note .btn { justify-self: start; margin-top: 4px; }
+.cmp-made { border-style: dashed; }
+.trade-pills { display: flex; flex-wrap: wrap; gap: 4px; }
+.trade-pill { display: inline-flex; align-items: center; gap: 4px; padding: 0 8px; min-height: 24px; border-radius: var(--r-pill); font-size: var(--fs-xs); background: var(--warning-subtle); color: var(--warning); }
+.trade-pill[data-good="true"] { background: var(--success-subtle); color: var(--success); }
+.trade-pill .i { width: 12px; height: 12px; flex: none; }
+/* 추천이 적어 둔 선호와 어긋날 때 */
+.cmp-off { display: flex; align-items: flex-start; gap: 4px; margin-top: 4px; color: var(--warning); }
+.cmp-off .i { width: 12px; height: 12px; margin-top: 4px; flex: none; }
+/* 먼저 볼 것을 바꾸기 전에 묻는 줄 */
+.cmp-ask { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 8px 12px; border-radius: var(--r-panel); background: var(--warning-subtle); font-size: var(--fs-sm); color: var(--text); }
+.cmp-ask .i { width: 16px; height: 16px; flex: none; color: var(--warning); }
+.cmp-ask span { flex: 1 1 240px; }
+/* 규칙으로 만든 대안의 칸 */
+.plan-table thead th[data-made] { border-top: 2px dashed var(--border); }
+.plan-drop { display: block; margin-top: 4px; font-size: var(--fs-xs); }
+.tri-table td .badge { margin-left: 4px; }

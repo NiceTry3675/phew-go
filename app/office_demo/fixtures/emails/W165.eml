@@ -1,0 +1,17 @@
+From: =?utf-8?b?7ZWc7KeA7Zi4?= <jiho@skala.example>
+To: =?utf-8?b?7J207KSA7Zi4?= <junho@skala.example>, =?utf-8?b?66WY7ISc7Jew?= <seoyeon@skala.example>
+Subject: Re: Studio =?utf-8?b?7Y+8IOyYiOyLnCDsoJXrpqzsnZgg7JmE66OMIOuylOychA==?=
+Date: Mon, 23 Nov 2026 10:56:00 +0900
+Message-ID: <w165@mail.skala.example>
+X-Synthetic-Data: true
+In-Reply-To: <w164@mail.skala.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+기존 Atlas와 Orbit 화면을 전체 교체하지 않고 예시 컴포넌트부터 연결하겠습니다. 같은 문구가 중복 정의되지 않도록 form_copy.json을 참고합니다.
+키보드 시험에서는 실제 Tab 순서와 아이콘 버튼의 접근 가능한 이름까지 확인하겠습니다.
+
+관련 현재 문서: DOC-ST01, DOC-ST02, DOC-UX01
+
+[가상 업무 기록]

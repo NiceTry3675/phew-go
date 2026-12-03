@@ -1,0 +1,18 @@
+From: =?utf-8?b?7ZWc7KeA7Zi4?= <jiho@skala.example>
+To: =?utf-8?b?7JWI7Jyg7KeE?= <yujin@skala.example>, =?utf-8?b?64W47ISc7ZiE?= <seohyun@skala.example>
+Cc: =?utf-8?b?7KCV7ZWY64qY?= <haneul@skala.example>
+Subject: Re: =?utf-8?b?7YyA7J6lIOyhsO2ajCDqtoztlZzsnZgg7KeB7KCRIFVSTCDsi5ztl5gg6rOE7KCV?=
+Date: Tue, 24 Nov 2026 09:35:00 +0900
+Message-ID: <w179@mail.skala.example>
+X-Synthetic-Data: true
+In-Reply-To: <w178@mail.skala.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+권한 검사는 목록과 상세에 각각 구현 중입니다. 요청 파라미터의 teamId를 그대로 허용하지 않고 인증된 사용자의 범위와 비교하겠습니다.
+부서장과 PM의 프로젝트 협업 관계가 다르므로 PM이라는 이유만으로 인사 요청을 전체 조회하게 하지 않겠습니다.
+
+관련 현재 문서: DOC-OR03
+
+[가상 업무 기록]

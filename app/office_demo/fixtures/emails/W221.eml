@@ -1,0 +1,18 @@
+From: =?utf-8?b?7JWI7Jyg7KeE?= <yujin@skala.example>
+To: =?utf-8?b?7LCo7ISx66+8?= <seongmin@skala.example>, =?utf-8?b?7Jik7ZWY64KY?= <hana@skala.example>
+Cc: =?utf-8?b?7J207KSA7Zi4?= <junho@skala.example>
+Subject: Re: =?utf-8?b?66Gc6re4IOyDmO2UjOqzvCDshJzruYTsiqTrs4Qg7KCE7LK0IOygkOqygCDqsrDqs7wg6rWs67aE?=
+Date: Wed, 25 Nov 2026 11:28:00 +0900
+Message-ID: <w221@mail.skala.example>
+X-Synthetic-Data: true
+In-Reply-To: <w220@mail.skala.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+에러 처리에서 요청 헤더 전체를 출력하는 경로가 없는지도 확인해 주세요. 정상 응답만 보면 예외 경로의 민감 값 노출을 놓칠 수 있습니다.
+조사용 식별자는 유지하되 사용자 입력 메모와 인증 값을 그대로 남기지 않는지 봅니다.
+
+관련 현재 문서: DOC-HB04
+
+[가상 업무 기록]

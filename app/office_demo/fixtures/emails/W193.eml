@@ -1,0 +1,17 @@
+From: =?utf-8?b?7J207LGE7J2A?= <client_jieun@bareun-logistics.example>
+To: =?utf-8?b?67Cw7IiY66+8?= <soomin@skala.example>, =?utf-8?b?7LCo7ISx66+8?= <seongmin@skala.example>
+Cc: =?utf-8?b?7KCV7ZWY64qY?= <haneul@skala.example>
+Subject: =?utf-8?b?64qm6rKMIOuPhOywqe2VnCDrsLDshqEg7J2067Kk7Yq47J2YIOq4sOuhneqzvCDtmITsnqwg7IOB7YOc?=
+Date: Wed, 25 Nov 2026 14:14:00 +0900
+Message-ID: <w193@mail.skala.example>
+X-Synthetic-Data: true
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+오후 2시 배송 완료 이벤트 뒤에 오후 1시 배송 중 이벤트가 늦게 들어오는 경우가 있습니다. 도착 순서만으로 상태를 갱신하면 배송 완료가 되돌아갑니다.
+전송 지연을 조사할 수 있도록 늦게 온 기록 자체는 남겨야 합니다. 발생 시각과 수신 시각을 구분해 주세요.
+
+관련 현재 문서: DOC-PU01, DOC-PU03, DOC-HB04
+
+[가상 업무 기록]

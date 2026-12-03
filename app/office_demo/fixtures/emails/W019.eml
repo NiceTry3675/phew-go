@@ -1,0 +1,15 @@
+From: =?utf-8?b?64W47ISc7ZiE?= <seohyun@skala.example>
+To: =?utf-8?b?67CV66+87KSA?= <minjun@skala.example>, =?utf-8?b?7KCV7ZWY64qY?= <haneul@skala.example>
+Subject: AT-Q02 =?utf-8?b?7ZWE7YSwIOuzteybkCDsmKTrpZgg7J6s7ZiEIOyekOujjA==?=
+Date: Fri, 27 Nov 2026 16:04:00 +0900
+Message-ID: <w019@mail.skala.example>
+X-Synthetic-Data: true
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+배송 중 2페이지에서 상세를 보고 뒤로 오면 전체 상태로 초기화됩니다. 새로고침은 정상이고 브라우저 뒤로 가기에서만 재현됩니다. 절차를 오류 분석에 적었습니다.
+
+관련 현재 문서: DOC-AT06, DOC-AT04
+
+[가상 업무 기록]

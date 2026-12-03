@@ -1,0 +1,17 @@
+From: =?utf-8?b?67CV66+87KSA?= <minjun@skala.example>
+To: =?utf-8?b?64W47ISc7ZiE?= <seohyun@skala.example>, =?utf-8?b?7KCV7ZWY64qY?= <haneul@skala.example>
+Subject: Re: AT-Q02 =?utf-8?b?7J6s7Iuc7ZeYIOyghOyXkCDtmZXsnbjtlaAg67iM65287Jqw7KCAIOydtOuPmSDsobDtlak=?=
+Date: Fri, 27 Nov 2026 14:28:00 +0900
+Message-ID: <w176@mail.skala.example>
+X-Synthetic-Data: true
+In-Reply-To: <w175@mail.skala.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+원인은 URL 상태를 읽기 전에 폼 초기값이 먼저 적용되는 순서입니다. URL 파싱이 끝난 후 초기화하고 복원 때 중복 조회를 줄이는 수정입니다.
+오늘 15:50 개발 환경 반영 예정입니다. 현재 메일 시점에는 반영 전이며, 실제 반영 후 채널에 별도로 남기겠습니다. 데이터베이스 변경은 없습니다.
+
+관련 현재 문서: DOC-AT06, DOC-AT04
+
+[가상 업무 기록]

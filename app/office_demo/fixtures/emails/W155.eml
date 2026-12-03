@@ -1,0 +1,17 @@
+From: =?utf-8?b?7J6E7IS47KeE?= <sejin@skala.example>
+To: =?utf-8?b?7LWc7Zic7KeE?= <hyejin@skala.example>, =?utf-8?b?6rCV7ZiE7Jqw?= <hyunwoo@skala.example>
+Subject: Re: Aurora =?utf-8?b?7Y+J6rCAIOuMgOyDgeqzvCDshLHqs7Ug7KeA7ZGcIOqzoOyglQ==?=
+Date: Wed, 18 Nov 2026 13:49:00 +0900
+Message-ID: <w155@mail.skala.example>
+X-Synthetic-Data: true
+In-Reply-To: <w154@mail.skala.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+평가 질문을 바꾸면서 점수를 올리면 비교가 어려워집니다. 질문 세트 버전과 문서 버전을 함께 남기겠습니다. 표 문서 8개의 병합 셀은 행별 의미가 사라지지 않도록 처리합니다.
+검색 대상에 답이 없는 질문은 본 평가의 성공률과 별도로 집계하겠습니다.
+
+관련 현재 문서: DOC-AU01, DOC-AU02, DOC-AU03
+
+[가상 업무 기록]

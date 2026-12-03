@@ -1,0 +1,265 @@
+/* 움직임. 누르고 놓을 때의 탄력, 들어오는 순서, 살아 있는 표시. 맨 마지막에 읽혀 앞의 규칙 위에 얹힌다. */
+/* 화면은 상태가 바뀔 때마다 통째로 다시 그려진다. 새로 그린 것에는 전환이 붙지 않으므로, 놓는 순간의 움직임은 세 길로만 만든다.
+   하나, 누르고 있는 동안(:active) 미리 움직인다. 둘, 다시 그린 뒤 초점이 돌아온 자리(:focus)를 한 번 부풀렸다 가라앉힌다.
+   셋, 한 번만 붙는 표시(data-enter, data-new, data-pop, 화면 전환 중)에 건다. 그 밖의 자리에 animation 을 걸면 그릴 때마다 다시 재생된다. */
+
+/* ================================================================ 누를 수 있는 것은 누를 수 있어 보이게. 움직임을 줄여도 남는다 */
+:root { --lift: 0 4px 12px color-mix(in oklch, var(--scrim) 28%, transparent); --glow: 0 4px 12px color-mix(in oklch, var(--accent) 36%, transparent); }
+label.btn { cursor: pointer; }
+.btn[data-variant="primary"]:not(:disabled, [aria-disabled="true"], [aria-busy="true"]):hover { box-shadow: var(--glow); }
+.ai-chip:hover { background: color-mix(in oklch, var(--on-navy) 16%, transparent); color: var(--on-navy); }
+.auth-acc:hover > .i { color: var(--accent-text); }
+.tile-check[aria-checked="false"]:hover { border-color: var(--text-tertiary); background: var(--bg-hover); color: var(--text); }
+/* 세그먼트: 고르지 않은 칸에 올리면 옅은 손잡이가 비친다 */
+.seg > button:not([aria-pressed="true"], [aria-selected="true"], :disabled):hover { background: color-mix(in oklch, var(--bg-raised) 56%, transparent); }
+.switch:not(:disabled):hover { background: var(--text-tertiary); }
+.switch[aria-checked="true"]:not(:disabled):hover { background: var(--accent-hover); }
+/* 카드와 줄: 올리면 옅은 그림자가 깔린다 */
+.kcard:hover, .tile:hover, .prow:hover, .req:hover, .askp-ex:hover, .cmp-teach:hover, .st-chip:hover, .alerts li:not(.alerts-more):hover { box-shadow: var(--lift); }
+.tile:hover { z-index: 1; }
+.alerts li:not(.alerts-more, [data-tone="danger"]):hover { border-color: var(--border-strong); }
+/* 단추가 있는 표의 줄: 올리면 그 줄이 한 장으로 떠 보인다. 양 끝은 조금 넓혀 글자가 가장자리에 붙지 않게 한다 */
+.tbl tbody tr:not([data-changed]):has(.btn, .link, .who-btn, .seg, .select):hover { background: var(--bg-raised); }
+.tbl tbody tr:not([data-changed]):has(.btn, .link, .who-btn, .seg, .select):hover > :first-child { box-shadow: -12px 0 0 var(--bg-raised); }
+.tbl tbody tr:not([data-changed]):has(.btn, .link, .who-btn, .seg, .select):hover > :last-child { box-shadow: 12px 0 0 var(--bg-raised); }
+.cmp-scroll .tbl tbody tr:not([data-changed]):has(.btn, .link, .who-btn, .seg, .select):hover { background: var(--bg); }
+.cmp-scroll .tbl tbody tr:not([data-changed]):has(.btn, .link, .who-btn, .seg, .select):hover > * { box-shadow: none; }
+
+/* 다음에 누를 주 단추: 단추 밖 2px 에 얇은 강조 테두리를 두른다. 움직임이 켜져 있으면 아래에서 이 테두리를 따라 빛줄기가 돈다 */
+:is(button, a, label).btn[data-variant="primary"]:not(:disabled, [aria-disabled="true"], [aria-busy="true"])::before { content: ""; position: absolute; inset: -4px; border: 1px solid color-mix(in oklch, var(--accent) 40%, transparent); border-radius: calc(var(--r-control) + 4px); pointer-events: none; }
+.btn[data-variant="primary"]:focus-visible::before { content: none; } /* 초점 테두리가 같은 자리를 쓴다 */
+
+/* 그릴 때마다 다시 재생되던 것은 끈다. 아래에서 한 번만 붙는 표시에 다시 건다 */
+.seeing, .srcgrp-body { animation: none; }
+.auth-card:has([aria-busy="true"], [aria-invalid="true"]) > *, .auth-card:has([aria-busy="true"], [aria-invalid="true"]) .logo { animation: none; }
+
+/* ================================================================ 움직임. 기기나 설정이 움직임을 줄이라고 하면 이 묶음이 통째로 꺼진다 */
+@keyframes mo-settle { /* 놓은 자리: 깊이(--sink)만큼 부풀었다가 두 번 출렁이고 멎는다 */
+  26% { scale: calc(1 + var(--sink, 0.04)); animation-timing-function: ease-in-out; }
+  54% { scale: calc(1 - var(--sink, 0.04) * 0.3); animation-timing-function: ease-in-out; }
+  80% { scale: calc(1 + var(--sink, 0.04) * 0.1); animation-timing-function: ease-in-out; }
+}
+@keyframes mo-squash { 26% { scale: 1.07 0.88; animation-timing-function: ease-in-out; } 54% { scale: 0.98 1.04; animation-timing-function: ease-in-out; } 80% { scale: 1.01 0.99; animation-timing-function: ease-in-out; } }
+@keyframes mo-knob { 26% { scale: 1.25 0.8; animation-timing-function: ease-in-out; } 54% { scale: 0.92 1.08; animation-timing-function: ease-in-out; } 80% { scale: 1.04 0.97; animation-timing-function: ease-in-out; } }
+@keyframes mo-tick { 40% { scale: 1.24; } }
+@keyframes mo-rise { from { opacity: 0; translate: 0 12px; } }
+@keyframes mo-drop { from { opacity: 0; translate: 0 -8px; scale: 0.98; } }
+@keyframes mo-pal { from { scale: 0.94; translate: 0 -8px; } }
+@keyframes mo-bubble { from { opacity: 0; scale: 0.8; } }
+@keyframes mo-shake { 20% { translate: -6px 0; } 40% { translate: 5px 0; } 60% { translate: -3px 0; } 80% { translate: 2px 0; } }
+@keyframes mo-meter { from { transform: scaleX(0); } }
+@keyframes mo-fill { from { background-color: transparent; } }
+@keyframes mo-bar { from { box-shadow: inset 0 0 0 var(--accent); } 55% { box-shadow: inset 0 4px 0 var(--accent); } }
+@keyframes mo-bell { 20% { rotate: 14deg; } 45% { rotate: -11deg; } 70% { rotate: 6deg; } 88% { rotate: -2deg; } }
+/* 도는 테두리의 각도와, 색 점과 아이콘의 숨 */
+@property --ang { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+@keyframes mo-orbit { to { --ang: 360deg; } }
+@keyframes mo-breath { 50% { filter: opacity(var(--dim, 0.55)); } }
+/* 흐름: 선 위의 빛이 왼쪽 끝 밖에서 오른쪽 끝 밖으로 지나간다 (빛의 폭이 선의 24% 라서 자기 폭의 420% 를 간다) */
+@keyframes mo-flow { from { translate: -100% 0; } to { translate: 420% 0; } }
+
+@media (prefers-reduced-motion: no-preference) {
+:where(:root:not([data-motion="less"])) {
+
+  /* ---------------------------------------------------------------- 1. 누르면 가라앉고 놓으면 튄다 */
+  /* 가라앉는 깊이. 넓은 것일수록 얕게 눌려야 가장자리가 같은 만큼 움직인다 */
+  .btn, .chip, .tile-check, .step, .top-ask, .ai-chip, .me, .src, .link, .link-plain, .st-day, .st-chip, .seg > button, .toast > button { --sink: 0.04; }
+  .icon-btn, .info { --sink: 0.1; }
+  .btn[data-size="lg"] { --sink: 0.03; }
+  .nav-item, .auth-acc, .auth-form .btn, .askp-ex, .st-proj, .st-who, .wb-who, .who-btn, .row, .ans-row, .menu > button, .palette li > button, .alt { --sink: 0.02; }
+  .top-find, .prow, .req, .cmp-teach, .kcard, .wcard, .tile, .iv-main .q-opts .chip { --sink: 0.012; }
+
+  .btn, .chip:is(button), .icon-btn, .tile-check, .step, .ai-chip, .me, .src, .info, .link, .link-plain, .st-day, .nav-item, .auth-acc, .st-proj, .st-who, .wb-who, .who-btn, .row:is(button), .top-find, .menu > button, .palette li > button, .toast > button, .seg > button {
+    transition: transform var(--t-press-out) var(--spring-chewy), translate var(--t-pop) var(--spring-chewy), box-shadow var(--t-fade) var(--ease-out);
+  }
+  /* 테두리나 바탕이 함께 바뀌는 것 */
+  .kcard, .alt, .prow, .st-chip, .top-ask, .askp-ex, .cmp-teach, .req, .ans-row:is(button) {
+    transition: transform var(--t-press-out) var(--spring-chewy), translate var(--t-pop) var(--spring-chewy), box-shadow var(--t-fade) var(--ease-out), border-color var(--t-fade) var(--ease-out), background-color var(--t-fade) var(--ease-out), opacity var(--t-fade) var(--ease-out);
+  }
+  :is(.btn, .chip, .icon-btn, .tile-check, .step, .ai-chip, .me, .src, .info, .link, .link-plain, .st-day, .nav-item, .auth-acc, .st-proj, .st-who, .wb-who, .who-btn, .row, .top-find, .top-ask, .alt, .prow, .req, .askp-ex, .cmp-teach, .st-chip, .ans-row, .kcard):is(button, a, label):not(:disabled, [aria-disabled="true"], [data-dragging]):active,
+  :is(.menu, .toast, .palette li, .seg) > button:not(:disabled):active {
+    transform: scale(calc(1 - var(--sink, 0.04))); translate: 0 0;
+    transition: transform var(--t-press-in) var(--ease-out), translate var(--t-press-in) var(--ease-out), box-shadow var(--t-press-in) var(--ease-out);
+  }
+  .kw .chip:active { transform: none; } /* 지우는 단추를 눌러도 낱말 칩은 눌리지 않는다 */
+  /* 놓은 자리. 화면을 다시 그려도 초점이 그 단추로 돌아오므로 이어진다. 글쇠로 옮긴 초점에는 걸지 않는다 */
+  :is(.btn, .chip, .icon-btn, .tile-check, .step, .me, .src, .info, .link, .link-plain, .st-day, .auth-acc, .st-proj, .st-who, .wb-who, .who-btn, .top-ask, .prow, .req, .askp-ex, .cmp-teach, .st-chip, .ans-row, .kcard):is(button):focus:not(:focus-visible, :active, [data-dragging]) { animation: mo-settle var(--t-press-out) var(--ease-out); }
+  /* 다른 화면으로 가는 주 단추는 놓을 때 화면이 바뀌므로 걸지 않는다 (초점을 되찾을 때 엉뚱하게 부풀지 않게) */
+  .alerts .btn:focus:not(:focus-visible), .page-actions > .btn[data-variant="primary"]:focus:not(:focus-visible), .pop .link:focus:not(:focus-visible) { animation: none; }
+
+  /* 카드는 겉의 틀까지 함께 눌린다. 누르면 떠 있던 카드가 바닥에 닿는다 */
+  .wcard, .tile { transition: translate var(--t-pop) var(--spring-chewy), scale var(--t-press-out) var(--spring-chewy), box-shadow var(--t-fade) var(--ease-out), border-color var(--t-fade) var(--ease-out); }
+  .wcard-main:active, .tile-main:active { transform: none; }
+  .wcard:has(> .wcard-main:active), .tile:has(> .tile-main:active) {
+    scale: calc(1 - var(--sink)); translate: 0 0; box-shadow: none;
+    transition: translate var(--t-press-in) var(--ease-out), scale var(--t-press-in) var(--ease-out), box-shadow var(--t-press-in) var(--ease-out);
+  }
+  .wcard:has(> .wcard-main:focus:not(:focus-visible, :active)), .tile:has(> .tile-main:focus:not(:focus-visible, :active)) { animation: mo-settle var(--t-press-out) var(--ease-out); }
+  /* 열매: 올리면 출렁이며 커지고, 누르면 조금 줄어든다 */
+  .st-fruit { transition: transform var(--t-press-out) var(--spring-jelly), opacity var(--t-fade) var(--ease-out); }
+  .st-fruit:active { transform: scale(1.12); transition: transform var(--t-press-in) var(--ease-out), opacity var(--t-fade) var(--ease-out); }
+  .st-fruit:is(:hover, :focus-visible) .st-tip { animation: fade-in var(--t-fade) var(--ease-out); }
+  .gv-node { transition: opacity var(--t-fade) var(--ease-out), scale var(--t-press-out) var(--spring-jelly); }
+
+  /* ---------------------------------------------------------------- 2. 고른 것이 옮겨 간다 */
+  /* 스위치와 세그먼트의 손잡이: 놓은 뒤(다시 그린 뒤)에는 제자리에서 말랑하게 눌렸다 펴진다 */
+  .switch { transition: background-color var(--t-fade) var(--ease-out); }
+  .switch::after { transition: translate var(--t-toggle) var(--spring-chewy), scale var(--t-pop) var(--spring-jelly); }
+  .switch:not(:disabled):hover::after { scale: 1.1; }
+  .switch:focus:not(:focus-visible, :active)::after { animation: mo-knob var(--t-toggle) var(--ease-out); }
+  .seg:has(> button:is([aria-pressed="true"], [aria-selected="true"], [aria-checked="true"]):focus:not(:focus-visible, :active))::before { animation: mo-squash var(--t-toggle) var(--ease-out); }
+  /* 마우스로 누르고 있는 동안 손잡이가 먼저 건너간다. 놓으면 다시 그린 화면이 그 자리에서 이어받고, 밖에서 놓으면 되돌아온다 */
+  @media (hover: hover) and (pointer: fine) {
+    &:not(.kbd-mode) {
+      .seg:has(> button:not(:disabled):active)::before { transition: translate var(--t-fade) var(--ease-out); }
+      .seg:has(> button:nth-child(1):not(:disabled):active)::before { translate: 0 0; }
+      .seg:has(> button:nth-child(2):not(:disabled):active)::before { translate: 100% 0; }
+      .seg:has(> button:nth-child(3):not(:disabled):active)::before { translate: 200% 0; }
+      .seg:has(> button:nth-child(4):not(:disabled):active)::before { translate: 300% 0; }
+      .seg:has(> button:nth-child(5):not(:disabled):active)::before { translate: 400% 0; }
+      .seg > button:not(:disabled):active { background: none; color: var(--text); }
+      .switch[aria-checked="false"]:not(:disabled):active { background: var(--accent); }
+      .switch[aria-checked="true"]:not(:disabled):active { background: var(--border-strong); }
+      .switch:not(:disabled):active::after { scale: 1.2 0.88; transition: translate var(--t-fade) var(--ease-out), scale var(--t-fade) var(--ease-out); }
+      .switch[aria-checked="false"]:not(:disabled):active::after { translate: 12px 0; }
+      .switch[aria-checked="true"]:not(:disabled):active::after { translate: 0 0; }
+      /* 옆 패널도 같다: 카드나 사람을 누르는 동안 빈 패널이 먼저 미끄러져 들어온다. 끌어 옮기는 보드 카드는 뺀다 */
+      .frame:has(:is([data-act="wcard"], [data-act="open-person"], [data-act="open-card"]:not(.kcard)):not(:disabled):active) + .panel[data-open="false"] { translate: 0 0; visibility: visible; transition: translate var(--t-slide-out) var(--ease-out); }
+    }
+  }
+  /* 화면이나 단계가 바뀌면 메뉴와 단계의 고른 자리가 한 번 부푼다 */
+  .shell:has(> main[data-enter="page"]) .nav-item[aria-current="page"], & main[data-enter] .step[aria-current="step"] { animation: mo-settle var(--t-press-out) var(--ease-out); }
+  .shell:has(> main[data-enter="page"]) .nav-item[aria-current="page"] > .i, & main[data-enter] .step[aria-current="step"] > .step-mark { animation: mo-tick var(--t-pop) var(--ease-out); }
+  /* 방금 확인한 카드의 체크 */
+  .tile-check[aria-checked="true"]:focus:not(:focus-visible) > .i { animation: pop var(--t-pop) var(--spring-jelly); }
+  /* 보는 날의 세로선은 살짝 지나쳤다가 돌아온다 */
+  .st-nowline[data-move] { transition-duration: var(--t-move); transition-timing-function: var(--spring-press); }
+  /* 대안을 고르거나 조건을 바꿔 카드가 옮겨 가는 동안, 고른 대안의 칸이 채워진다 (화면 전환이 도는 동안에만 걸린다) */
+  &:active-view-transition .cmp-table [data-sel="true"] { animation: mo-fill var(--t-fill) var(--ease-out); }
+  &:active-view-transition .cmp-table thead th[data-sel="true"] { animation: mo-fill var(--t-fill) var(--ease-out), mo-bar var(--t-move) var(--ease-out); }
+
+  /* ---------------------------------------------------------------- 3. 열리는 것은 튀어나오고, 닫히는 것은 곧바로 사라진다 */
+  .pop { scale: 0.92; }
+  .pop[data-open="true"] { scale: 1; transition: scale var(--t-pop) var(--spring-chewy), opacity var(--t-fade) var(--ease-out), visibility 0s; }
+  .toast { translate: -50% 20px; scale: 0.94; transition: translate var(--t-pop-out) var(--ease-in), scale var(--t-pop-out) var(--ease-in), opacity var(--t-pop-out) var(--ease-in), visibility 0s var(--t-pop-out); }
+  .toast[data-open="true"] { translate: -50% 0; scale: 1; transition: translate var(--t-pop) var(--spring-chewy), scale var(--t-pop) var(--spring-chewy), opacity var(--t-fade) var(--ease-out); }
+  .toast[data-open="true"] > span { animation: mo-rise var(--t-pop) var(--ease-out); } /* 떠 있는 알림의 글이 바뀔 때 */
+  /* 명령 팔레트: 위에서 내려앉고, 닫힐 때는 짧게 흐려진다 */
+  & dialog.palette { opacity: 0; scale: 0.97; transition: opacity var(--t-pop-out) var(--ease-in), scale var(--t-pop-out) var(--ease-in), display var(--t-pop-out) allow-discrete, overlay var(--t-pop-out) allow-discrete; }
+  & dialog.palette[open] { opacity: 1; scale: 1; animation: mo-pal var(--t-modal) var(--spring-chewy), fade-in var(--t-fade) var(--ease-out); }
+  & dialog.palette::backdrop { opacity: 0; transition: opacity var(--t-pop-out) var(--ease-in), display var(--t-pop-out) allow-discrete, overlay var(--t-pop-out) allow-discrete; }
+  & dialog.palette[open]::backdrop { opacity: 1; }
+  /* 물어보기 패널: 틀은 가장자리에 붙어 있어 넘치지 않게 들어오고, 안의 것이 차례로 튀어 오른다 */
+  .askp[data-pop] .askp-form, .askp[data-pop] .askp-empty > * { animation: mo-rise var(--t-toggle) var(--spring-chewy) backwards; animation-delay: 120ms; }
+  .askp[data-pop] .askp-empty > * { animation-delay: calc(min(sibling-index(), 7) * 40ms + 40ms); }
+  .turn-q:has(+ .turn-a[data-new]) { transform-origin: 100% 100%; animation: mo-bubble var(--t-pop) var(--spring-chewy) backwards; }
+  .turn-a[data-new], .answer[data-new] { animation: mo-rise var(--t-toggle) var(--spring-chewy) backwards; }
+  .turn-a[data-new] { animation-delay: 80ms; }
+  /* 묻는 칸 아래의 보기 */
+  .ask:focus-within .ask-chips, .ask-chips:has(:active) { transform-origin: 50% 0; animation: mo-drop var(--t-pop) var(--spring-chewy); }
+  /* 접힌 것: 브라우저가 여닫는 것은 내용이 내려앉으며 나타난다. 다시 그릴 때는 움직이지 않는다 */
+  :is(.brief-fold, .more, .feed details)::details-content { opacity: 0; translate: 0 -4px; transition: opacity var(--t-pop-out) var(--ease-in), translate var(--t-pop-out) var(--ease-in), content-visibility var(--t-pop-out) allow-discrete; }
+  :is(.brief-fold, .more, .feed details)[open]::details-content { opacity: 1; translate: 0 0; transition: opacity var(--t-fade) var(--ease-out), translate var(--t-pop) var(--spring-chewy), content-visibility var(--t-pop) allow-discrete; }
+  .brief-fold > summary::after, .feed summary::after, & details.more > summary::before { transition: rotate var(--t-toggle) var(--spring-toggle), translate var(--t-toggle) var(--spring-toggle); }
+  /* 자료 묶음은 화면이 다시 그려지며 열린다. 방금 누른 묶음만 움직인다 */
+  .srcgrp details[open]:has(> summary:focus:not(:focus-visible)) > .srcgrp-body { animation: mo-rise var(--t-pop) var(--spring-chewy); }
+  & main[data-enter] .seeing { animation: mo-rise var(--t-pop) var(--spring-chewy) backwards; }
+
+  /* ---------------------------------------------------------------- 4. 올리면 부른다 */
+  /* 뜨는 것: 주 단추와 카드, 줄 */
+  .btn[data-variant="primary"]:not(:disabled, [aria-disabled="true"], [aria-busy="true"]):hover:not(:active) { translate: 0 -1px; }
+  .kcard:not([data-dragging]):hover:not(:active), .prow:hover:not(:active), .req:hover:not(:active), .askp-ex:hover:not(:active), .cmp-teach:hover:not(:active), .st-chip:hover:not(:active), .alt:hover:not(:active) { translate: 0 -1px; }
+  .tile:hover { translate: 0 -2px; }
+  .alerts li { transition: translate var(--t-pop) var(--spring-chewy), box-shadow var(--t-fade) var(--ease-out), border-color var(--t-fade) var(--ease-out); }
+  .alerts li:not(.alerts-more):hover { translate: 0 -1px; }
+  /* 얼굴과 아이콘이 먼저 반응한다 */
+  .avatar { transition: scale var(--t-pop) var(--spring-jelly); }
+  :is(.st-who, .wb-who, .who-btn, .me, .auth-acc):hover .avatar { scale: 1.12; }
+  .i { transition: translate var(--t-pop) var(--spring-chewy), rotate var(--t-toggle) var(--spring-chewy), scale var(--t-pop) var(--spring-jelly); }
+  :where(.nav-item, .top-ask, .top-find, .ai-chip):hover > .i { scale: 1.12; }
+  /* 가는 쪽을 가리키는 아이콘은 그쪽으로 조금 나간다 */
+  :where(.btn:not(:disabled, [aria-disabled="true"]), .link, .auth-acc, .req, .ans-row, .icon-btn:not(:disabled)):hover > :is([data-lucide="arrow-right"], [data-lucide="chevron-right"]) { translate: 2px 0; }
+  :where(.btn:not(:disabled, [aria-disabled="true"]), .link, .icon-btn:not(:disabled)):hover > :is([data-lucide="arrow-left"], [data-lucide="chevron-left"]) { translate: -2px 0; }
+  :where(.btn:not(:disabled, [aria-disabled="true"])):hover > [data-lucide="arrow-up"] { translate: 0 -2px; }
+  :where(.askp-ex):hover > [data-lucide="arrow-up-right"] { translate: 2px -2px; }
+  :where(.me):hover > [data-lucide="chevron-down"] { translate: 0 2px; }
+  :where(.alerts li:not(.alerts-more)):hover [data-lucide="arrow-right"] { translate: 2px 0; }
+  :where(.btn:not(:disabled, [aria-disabled="true"])):hover > [data-lucide="plus"], :where(.icon-btn):hover > [data-lucide="x"] { rotate: 90deg; }
+  :where(.icon-btn):hover > [data-lucide="settings"] { rotate: 60deg; }
+  :where(.btn:not(:disabled, [aria-disabled="true"])):hover > [data-lucide="rotate-ccw"] { rotate: -60deg; }
+
+  /* ---------------------------------------------------------------- 5. 새 화면에 들어올 때: 위에서부터 네 묶음이 차례로 튀어 오른다 */
+  & main[data-enter="page"] > * { animation: mo-rise var(--t-move) var(--spring-chewy) backwards; }
+  & main[data-enter="page"] > :nth-child(2) { animation-delay: 50ms; }
+  & main[data-enter="page"] > :nth-child(3) { animation-delay: 100ms; }
+  & main[data-enter="page"] > :nth-child(n + 4) { animation-delay: 150ms; }
+  & main[data-enter="tab"] .tabpane > * { animation: mo-rise var(--t-toggle) var(--spring-chewy) backwards; }
+  /* 이미 차례로 들어오던 것은 곡선만 바꾼다 */
+  & main[data-enter] :is(.stats li, .wk-day, .st-branch, .flow li, .wcard) { animation-timing-function: var(--spring-chewy); }
+  & main[data-enter] :is(.st-fruit, .st-chip, .cal-ms i, .gv-node) { animation-timing-function: var(--spring-jelly); }
+  .input-row[data-new], .feed li[data-new], .tiles[data-fresh] .tile, .stems[data-fresh] .st-pin { animation-timing-function: var(--spring-chewy); }
+  /* 목록은 앞의 아홉 줄까지 차례로 */
+  & main[data-enter] :is(.alerts li, .tbl tbody tr, .req-list li, .set > section) { animation: mo-rise var(--t-toggle) var(--spring-chewy) backwards; animation-delay: 160ms; animation-delay: calc(min(sibling-index(), 9) * 36ms + 60ms); }
+  & main[data-enter] .meter > i { animation: mo-meter var(--t-move) var(--ease-out) backwards; animation-delay: 200ms; }
+  /* 정할 변동의 종은 들어올 때 한 번 흔들린다 */
+  & main[data-enter="page"] .alerts li > .i { transform-origin: 50% 10%; animation: mo-bell var(--t-move) var(--ease-out) backwards; animation-delay: 320ms; }
+  /* 로그인: 틀리면 양식이 좌우로 흔들린다 */
+  .auth-card > * { animation-timing-function: var(--spring-chewy); }
+  .auth-form:has([aria-invalid="true"]) { animation: mo-shake var(--t-toggle) var(--ease-out); }
+
+  /* ---------------------------------------------------------------- 6. 살아 있는 표시 */
+  /* 색 점과 아이콘은 3초에 한 번 천천히 숨 쉰다. 점은 0.55 까지, 글 옆의 아이콘은 0.7 까지만 옅어진다. 투명도 값은 건드리지 않고 filter 로 옅게 해서, 흐려 둔 것이나 숨겨 둔 것과 겹치지 않는다.
+     이미 깜빡이는 것(빈자리의 고리, 오늘 표시, 가장 가까운 ! 표)과 얼굴, 입력 칸 안의 아이콘, 누르고 있거나 켜 둔 단추의 아이콘은 뺀다 */
+  :where(.fruit-dot, .st-pulse, .ans-dot, .cal-ms i, .lg-band, .day-mark, .key-line, .key-bar, .key-band), :where(.badge, .ptag)::before, :where(.tri-seg > button[data-ai])::after { animation: mo-breath 3000ms ease-in-out infinite; animation-delay: calc(var(--pa, 0ms) + var(--pb, 0ms)); }
+  :where(.i:not(:is(.wb-find, .ask-ic, .top-find, .avatar, button:active, a:active, label:active, [aria-pressed="true"], [aria-busy="true"]) .i)) { --dim: 0.7; animation: mo-breath 3200ms ease-in-out infinite; animation-delay: calc(var(--pa, 0ms) + var(--pb, 0ms)); }
+  .st-fruit .fruit-dot:is([data-state="gap"], [data-state="risk"]), .wcard-top .fruit-dot[data-state="risk"], .wel-item[data-lead][data-tone="danger"] .badge::before { animation: none; }
+  /* 모두가 같은 박자로 깜빡이지 않게 줄의 차례와 칸의 차례로 시작 시점을 어긋나게 한다 */
+  :where(li, tr, .st-row, .set-row, .nav-item, .col, .wb-proj):nth-child(4n + 2) { --pa: -1700ms; }
+  :where(li, tr, .st-row, .set-row, .nav-item, .col, .wb-proj):nth-child(4n + 3) { --pa: -800ms; }
+  :where(li, tr, .st-row, .set-row, .nav-item, .col, .wb-proj):nth-child(4n) { --pa: -2400ms; }
+  :where(span, button, td, i, svg):nth-child(3n + 2) { --pb: -1100ms; }
+  :where(span, button, td, i, svg):nth-child(3n) { --pb: -500ms; }
+
+  /* 흐름: 콕핏의 가로는 시간이다. 줄기와 가지의 선 위를 옅은 빛이 왼쪽에서 오른쪽으로 천천히 지나간다. 줄마다 차례(--k)만큼 어긋나 물결처럼 보인다.
+     옮겨 가는 것은 선 위의 빛뿐이고 글자와 열매는 그대로다. 빛은 선 안에만 그려져 열매 아래에 있고 눌리지 않는다 */
+  .st-stem, .st-line { position: relative; overflow: hidden; }
+  .st-stem::before, .st-line::before {
+    content: ""; position: absolute; top: 0; bottom: 0; left: 0; width: 24%; pointer-events: none; translate: -100% 0;
+    background: linear-gradient(90deg, transparent, color-mix(in oklch, var(--accent) 64%, transparent), transparent);
+    animation: mo-flow 7000ms linear infinite; animation-delay: calc(var(--k, 0) * -800ms);
+  }
+  .st-line::before { background: linear-gradient(90deg, transparent 30%, color-mix(in oklch, var(--accent) 40%, transparent) 50%, transparent 70%); animation-duration: 9600ms; } /* 가지는 더 느리고 훨씬 옅다 */
+  /* 빛은 보는 날의 세로선 근처에서 가장 밝다. 아직 오지 않은 오른쪽으로 갈수록 선의 색이 덮어 옅어진다 */
+  .st-stem::after, .st-line::after { content: ""; position: absolute; inset: 0; pointer-events: none; --at: calc((var(--i, 0) + 1.5) / 13 * 100%); background: linear-gradient(90deg, color-mix(in oklch, var(--pc) 50%, transparent), transparent var(--at), var(--pc)); }
+  .st-line::after { background: linear-gradient(90deg, color-mix(in oklch, var(--text-tertiary) 50%, transparent), transparent var(--at), var(--text-tertiary)); }
+
+  /* 다음에 누를 주 단추: 강조 테두리를 따라 파란 빛줄기가 돈다. 누르고 있는 동안에는 멈춘다 */
+  :is(button, a, label).btn[data-variant="primary"]:not(:disabled, [aria-disabled="true"], [aria-busy="true"])::before {
+    border: 0; padding: 2px; background: conic-gradient(from var(--ang), color-mix(in oklch, var(--accent) 24%, transparent) 0 58%, var(--accent-subtle) 74%, var(--accent) 94% 100%);
+    -webkit-mask: linear-gradient(black 0 0) content-box, linear-gradient(black 0 0); -webkit-mask-composite: xor; mask: linear-gradient(black 0 0) content-box exclude, linear-gradient(black 0 0);
+    animation: mo-orbit 2600ms linear infinite;
+  }
+  .btn[data-variant="primary"]:active::before { animation-play-state: paused; }
+
+  /* 지금 누가 손대야 하는 빨간 것: 테두리를 따라 빨간 빛줄기가 돈다. 한 화면에 너무 많이 돌지 않게 묶음마다 앞의 둘까지만 건다.
+     빈자리 카드와 줄, 채워 달라는 요청, 준비 없이 생긴 변동, 첫 화면의 급한 줄, ! 표가 붙은 날과 그 까닭, 고른 대안의 조건 위반 칸, 조건을 끌지 묻는 줄, 빈칸을 채우는 칸, 내 답을 기다리는 묶음 */
+  .deck > :nth-child(-n + 2 of .wcard[data-state="gap"]), .prows > :nth-child(1 of :has(.fruit-dot[data-state="gap"])) > .prow, .req-list > :nth-child(-n + 2) > .req, .alerts > li[data-tone="danger"], :nth-child(-n + 2 of .wel-item[data-tone="danger"]) > .wel-row,
+  .st-track > :nth-child(-n + 2 of .st-day[data-mark="alert"]), .day-why[data-tone="alert"], .cmp-table td[data-sel="true"][data-tone="danger"], .cmp-ask, .fv-form, .ask-box:not([data-sent], [data-in]), .reply-list:has(> li[data-wait]) { position: relative; }
+  .deck > :nth-child(-n + 2 of .wcard[data-state="gap"])::after, .prows > :nth-child(1 of :has(.fruit-dot[data-state="gap"])) > .prow::after, .req-list > :nth-child(-n + 2) > .req::after, .alerts > li[data-tone="danger"]::after, :nth-child(-n + 2 of .wel-item[data-tone="danger"]) > .wel-row::after,
+  .st-track > :nth-child(-n + 2 of .st-day[data-mark="alert"])::after, .day-why[data-tone="alert"]::after, .cmp-table td[data-sel="true"][data-tone="danger"]::after, .cmp-ask::after, .fv-form::after, .ask-box:not([data-sent], [data-in])::after, .reply-list:has(> li[data-wait])::after {
+    content: ""; position: absolute; inset: -1px; padding: 2px; border-radius: inherit; pointer-events: none;
+    background: conic-gradient(from var(--ang), transparent 0 58%, var(--danger-subtle) 72%, var(--danger) 94% 100%);
+    -webkit-mask: linear-gradient(black 0 0) content-box, linear-gradient(black 0 0); -webkit-mask-composite: xor; mask: linear-gradient(black 0 0) content-box exclude, linear-gradient(black 0 0);
+    animation: mo-orbit 2800ms linear infinite;
+  }
+  .cmp-table td[data-sel="true"][data-tone="danger"]::after { inset: 4px; border-radius: var(--r-control); } /* 표의 칸은 칸 안쪽에서 돈다 */
+  /* 이미 빨간 테두리가 있는 것은 테두리를 옅게 해서 그 위를 도는 빛줄기가 보이게 한다 */
+  .deck > :nth-child(-n + 2 of .wcard[data-state="gap"]), .req-list > :nth-child(-n + 2) > .req, .alerts > li[data-tone="danger"], .fv-form, .ask-box:not([data-sent], [data-in]) { border-color: color-mix(in oklch, var(--danger) 36%, transparent); }
+  /* 입력 칸에는 가상 요소를 달 수 없어 바탕 두 겹으로 같은 테두리를 그린다 */
+  .input[aria-invalid="true"] { border-color: transparent; background: linear-gradient(var(--bg-raised), var(--bg-raised)) padding-box, conic-gradient(from var(--ang), color-mix(in oklch, var(--danger) 36%, transparent) 0 58%, var(--danger-subtle) 72%, var(--danger) 94% 100%) border-box; animation: mo-orbit 2800ms linear infinite; }
+}
+}
+
+/* 움직임을 줄일 때: 위의 묶음은 통째로 꺼져 있다 (주 단추의 정지한 강조 테두리만 남는다). 끝없이 도는 것은 앞의 파일과 같은 방식으로 한 번 더 막아 둔다. 아이콘은 여기 적지 않는다 (도는 로딩 표시까지 멈추지 않게) */
+:root[data-motion="less"] :is(.fruit-dot, .st-pulse, .ans-dot, .cal-ms i, .lg-band, .key-line, .key-bar, .key-band, .input[aria-invalid="true"]), :root[data-motion="less"] :is(.badge, .ptag, .btn[data-variant="primary"], .st-stem, .st-line)::before { animation: none !important; }
+@media (prefers-reduced-motion: reduce) { :is(.fruit-dot, .st-pulse, .ans-dot, .cal-ms i, .lg-band, .key-line, .key-bar, .key-band, .input[aria-invalid="true"]), :is(.badge, .ptag, .btn[data-variant="primary"], .st-stem, .st-line)::before { animation: none !important; } }

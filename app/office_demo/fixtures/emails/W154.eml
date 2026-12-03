@@ -1,0 +1,16 @@
+From: =?utf-8?b?7LWc7Zic7KeE?= <hyejin@skala.example>
+To: =?utf-8?b?7J6E7IS47KeE?= <sejin@skala.example>, =?utf-8?b?6rCV7ZiE7Jqw?= <hyunwoo@skala.example>
+Subject: Aurora =?utf-8?b?7Y+J6rCAIOuMgOyDgeqzvCDshLHqs7Ug7KeA7ZGcIOqzoOyglQ==?=
+Date: Wed, 18 Nov 2026 13:28:00 +0900
+Message-ID: <w154@mail.skala.example>
+X-Synthetic-Data: true
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+사내 업무 문서 검색 PoC는 문서 60개를 대상으로 시작합니다. 평가 질문 20개와 정답 문서를 고정하고, 정답 문서가 상위 3개에 포함되는지 측정하겠습니다.
+임세진님이 검색 조건, 문태오님이 문서 정제와 평가, 류서연님이 출처 표시, 안유진님이 접근 범위 시험을 맡습니다.
+
+관련 현재 문서: DOC-AU01, DOC-AU02, DOC-AU03
+
+[가상 업무 기록]

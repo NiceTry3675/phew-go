@@ -1,0 +1,16 @@
+{
+  "name": "phewgo-desktop",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Phew, Go! 데스크톱 에이전트 (배포 대상 아님 — 노트북에서 실행)",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "start:local": "PHEWGO_API_URL=http://localhost:8080 electron .",
+    "test": "node --test tests/"
+  },
+  "devDependencies": {
+    "@playwright/mcp": "0.0.86",
+    "electron": "45.5.0"
+  }
+}

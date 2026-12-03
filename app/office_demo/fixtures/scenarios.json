@@ -1,0 +1,10 @@
+[
+  {"id":"base","label":"11월 27일 업무 기록","description":"2026-11-27 18:30 기준의 작성된 원본 기록","changes":[]},
+  {"id":"atlas-qa-delay","label":"가정: Atlas 재시험 1일 지연","description":"가정 비교용 상태만 변경한다. 기존 메일, 대화, 문서는 원본으로 유지한다. 최적 일정 계산 결과가 아니다.","changes":[
+    {"collection":"tasks","id":"AT-08","set":{"end_date":"2026-12-01","status_at_baseline":"가정: 재시험 지연"}},
+    {"collection":"tasks","id":"AT-10","set":{"end_date":"2026-12-02"}},
+    {"collection":"tasks","id":"AT-11","set":{"end_date":"2026-12-04"}},
+    {"collection":"tasks","id":"AT-12","set":{"end_date":"2026-12-07"}},
+    {"collection":"projects","id":"atlas","set":{"target_date":"2026-12-07"}}
+  ]}
+]

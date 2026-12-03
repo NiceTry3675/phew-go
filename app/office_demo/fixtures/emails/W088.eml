@@ -1,0 +1,16 @@
+From: =?utf-8?b?7LCo7ISx66+8?= <seongmin@skala.example>
+To: =?utf-8?b?67CV66+87KSA?= <minjun@skala.example>, =?utf-8?b?7J2064+E7Jyk?= <doyun@skala.example>
+Cc: =?utf-8?b?7J207KSA7Zi4?= <junho@skala.example>
+Subject: =?utf-8?b?7Jik66WYIOuhnOq3uOyXkOyEnCDsoITssrQg7Zek642UIOy2nOugpeydhCDsoJzqsbDtlbQg7KO87IS47JqU?=
+Date: Wed, 25 Nov 2026 11:30:00 +0900
+Message-ID: <w088@mail.skala.example>
+X-Synthetic-Data: true
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+오류 처리 분기에 헤더 객체 전체를 출력하는 코드가 있습니다. 토큰이 기록될 수 있어 허용 필드만 남기도록 수정 부탁드립니다.
+
+관련 현재 문서: DOC-HB04, DOC-SEC01
+
+[가상 업무 기록]

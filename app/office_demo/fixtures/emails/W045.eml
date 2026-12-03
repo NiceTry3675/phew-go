@@ -1,0 +1,16 @@
+From: =?utf-8?b?67Cw7IiY66+8?= <soomin@skala.example>
+To: =?utf-8?b?7J207LGE7J2A?= <client_jieun@bareun-logistics.example>, =?utf-8?b?7KCV7ZWY64qY?= <haneul@skala.example>
+Subject: Re: =?utf-8?b?7YyM7Yq464SIIOyYiOyLnCDtjIzsnbzsnZgg7Iuc6rCE64yAIOq4sOykgA==?=
+Date: Wed, 18 Nov 2026 10:37:00 +0900
+Message-ID: <w045@mail.skala.example>
+X-Synthetic-Data: true
+In-Reply-To: <w044@mail.skala.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+수정본 확인했습니다. partner_event_sample.json에 같은 형식으로 저장했고 시간대가 없는 입력은 400으로 처리하겠습니다.
+
+관련 현재 문서: DOC-PU01
+
+[가상 업무 기록]

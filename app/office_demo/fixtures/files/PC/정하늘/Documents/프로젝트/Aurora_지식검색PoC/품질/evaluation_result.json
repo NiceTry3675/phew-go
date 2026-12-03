@@ -1,0 +1,16 @@
+{
+  "version": "eval-20261126",
+  "metric": "정답 문서의 상위 3개 포함",
+  "questionCount": 20,
+  "passed": 15,
+  "failed": 5,
+  "failureTypes": {
+    "구버전 우선": 2,
+    "약어 불일치": 2,
+    "표 누락": 1
+  },
+  "noSourceQuestions": {
+    "separateCount": 3,
+    "correctlyAbstained": 3
+  }
+}

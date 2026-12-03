@@ -1,0 +1,16 @@
+From: =?utf-8?b?64W47ISc7ZiE?= <seohyun@skala.example>
+To: =?utf-8?b?67CV66+87KSA?= <minjun@skala.example>, =?utf-8?b?7KCV7ZWY64qY?= <haneul@skala.example>
+Subject: AT-Q02 =?utf-8?b?7J6s7Iuc7ZeYIOyghOyXkCDtmZXsnbjtlaAg67iM65287Jqw7KCAIOydtOuPmSDsobDtlak=?=
+Date: Fri, 27 Nov 2026 14:07:00 +0900
+Message-ID: <w175@mail.skala.example>
+X-Synthetic-Data: true
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+AT-Q02는 배송 중 필터의 2페이지에서 상세를 열고 브라우저 뒤로 가기를 눌렀을 때 전체 상태로 바뀌는 문제입니다. 서버 주문 데이터 수정 문제는 아닙니다.
+오늘 수정 빌드 확인 후 월요일 재시험에서 뒤로 가기, 앞으로 가기, 새로고침 조합을 보겠습니다. 수정 반영 시각을 알려 주세요.
+
+관련 현재 문서: DOC-AT06, DOC-AT04
+
+[가상 업무 기록]

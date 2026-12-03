@@ -1,0 +1,15 @@
+From: =?utf-8?b?7ZWc7KeA7Zi4?= <jiho@skala.example>
+To: =?utf-8?b?67CV66+87KSA?= <minjun@skala.example>, =?utf-8?b?7KCV7ZWY64qY?= <haneul@skala.example>
+Subject: =?utf-8?b?7KO866y4IOuqqeuhnSB0b3RhbENvdW50IO2VhOuTnCDtmZXsnbgg67aA7YOB65Oc66a964uI64uk?=
+Date: Mon, 16 Nov 2026 10:07:00 +0900
+Message-ID: <w001@mail.skala.example>
+X-Synthetic-Data: true
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+목록 페이지네이션을 붙이고 있습니다. 응답 예시에는 totalCount가 없는데 전체 건수는 별도 API에서 받아야 할까요? 화면에서는 전체 건수와 현재 페이지가 필요합니다.
+
+관련 현재 문서: DOC-AT03
+
+[가상 업무 기록]

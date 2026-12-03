@@ -1,0 +1,18 @@
+From: =?utf-8?b?7J6E7IS47KeE?= <sejin@skala.example>
+To: =?utf-8?b?7JWI7Jyg7KeE?= <yujin@skala.example>, =?utf-8?b?66WY7ISc7Jew?= <seoyeon@skala.example>
+Cc: =?utf-8?b?7LWc7Zic7KeE?= <hyejin@skala.example>
+Subject: Re: ACL =?utf-8?b?6rKA7IKs7JeQ7IScIOygnOuqqeqzvCDqsoDsg4kg6rG07IiYIOuFuOy2nCDrspTsnIQ=?=
+Date: Wed, 25 Nov 2026 11:21:00 +0900
+Message-ID: <w203@mail.skala.example>
+X-Synthetic-Data: true
+In-Reply-To: <w202@mail.skala.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+검색 후 화면에서 지우는 방식 대신 검색 단계에 권한 필터를 적용하겠습니다. Orbit의 팀과 역할 기준을 참고하지만 문서별 공개 범위가 우선입니다.
+공용 태블릿 같은 실제 환경은 이번 평가에 포함하지 않고 역할이 다른 시험 계정의 목록 결과부터 검증합니다.
+
+관련 현재 문서: DOC-AU03, DOC-OR03
+
+[가상 업무 기록]

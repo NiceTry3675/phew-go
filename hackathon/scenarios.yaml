@@ -1,0 +1,142 @@
+# 서비스 주요 기능 호출 목록 — 제출한 서비스(http://hack2026-team12.pre-skala.com)의 기능을 기능마다 하나씩 적는다.
+# 위에서부터 순서대로 호출된다. 서비스 기능이 늘어나면 함께 늘린다.
+scenarios:
+  - name: 대시보드 첫 화면
+    method: GET
+    path: /
+    expect_status: 200
+    expect_contains: "Phew, Go!"
+
+  - name: 서비스 정보 API
+    method: GET
+    path: /api/info
+    expect_status: 200
+    expect_json_keys: [team, message]
+
+  - name: 헬스 체크
+    method: GET
+    path: /healthz
+    expect_status: 200
+    expect_contains: ok
+
+  - name: DB 연결과 pgvector
+    method: GET
+    path: /db
+    expect_status: 200
+    expect_contains: [PostgreSQL, pgvector]
+
+  - name: API 문서
+    method: GET
+    path: /openapi.json
+    expect_status: 200
+    expect_json_keys: [openapi, paths]
+
+  - name: 없는 경로는 404
+    method: GET
+    path: /no-such-page
+    expect_status: 404
+
+  # 콕핏: 화면은 "/" 에서, 로그인과 저장과 모델은 같은 서버의 /api 에서 받는다
+  - name: 콕핏 화면 코드
+    method: GET
+    path: /src/main.js
+    expect_status: 200
+    expect_contains: import
+
+  - name: 모델 연결 상태
+    method: GET
+    path: /api/status
+    expect_status: 200
+    expect_json_keys: [ai, model]
+
+  - name: 로그인 상태
+    method: GET
+    path: /api/auth/me
+    expect_status: 200
+    expect_json_keys: [user, demo]
+
+  - name: 작업 공간은 로그인해야 읽는다
+    method: GET
+    path: /api/workspace
+    expect_status: 401
+    expect_contains: login_required
+
+  - name: 에이전트가 실행한 기록은 로그인해야 읽는다
+    method: GET
+    path: /api/agent/runs
+    expect_status: 401
+    expect_contains: login_required
+
+
+  - name: 합성 업무 데이터 목록
+    method: GET
+    path: /api/office/v1/catalog
+    expect_status: 200
+    expect_json_keys: [data, meta]
+
+  - name: 업무 이슈 약칭 검색
+    method: GET
+    path: /api/office/v1/search?q=P17
+    expect_status: 200
+    expect_json_keys: [data, meta]
+
+  - name: 오피스 Slack 시연 화면
+    method: GET
+    path: /office-demo/slack.html
+    expect_status: 200
+    expect_contains: api-boot.js
+
+  # 로그인 뒤의 요청은 Set-Cookie를 보존하는 같은 HTTP 세션으로 호출한다.
+  # scripts/verify_scenarios.py가 이 순서를 그대로 실행한다.
+  - name: 시연 계정 로그인 (PM)
+    method: POST
+    path: /api/auth/login
+    headers: { Content-Type: application/json }
+    body: { user: "sunghun", password: "phew-go-demo" }
+    expect_status: 200
+    expect_json_keys: [user]
+
+  - name: 로그인한 PM의 작업 공간
+    method: GET
+    path: /api/workspace
+    expect_status: 200
+    expect_json_keys: [rev, data]
+
+  - name: 에이전트 실행 결과와 PM 판단 목록
+    method: GET
+    path: /api/agent/runs
+    expect_status: 200
+    expect_json_keys: [runs, last]
+
+  - name: 실제 AI가 근거를 선택하고 원문으로 답하기
+    method: POST
+    path: /api/answer
+    headers: { Content-Type: application/json }
+    body:
+      question: 고객포털 검수 마감은 언제인가요?
+      candidates:
+        - { n: 1, card: 고객포털 검수, field: 기한, value: "고객포털 검수 마감은 2026년 12월 8일입니다." }
+    expect_status: 200
+    expect_json_keys: [decision, answer, grounded, inference]
+    expect_contains: "2026년 12월 8일"
+
+  - name: 실제 챗봇이 업무 근거로 대화하기
+    method: POST
+    path: /api/chat
+    headers: { Content-Type: application/json }
+    body:
+      question: 고객포털 검수 담당과 마감은 어떻게 되나요?
+      sources:
+        - { id: portal-qa, title: 고객포털 검수, text: "고객포털 검수 담당은 유하람이며 마감은 2026년 12월 8일입니다." }
+    expect_status: 200
+    expect_json_keys: [status, answer, citations, grounded, inference]
+    expect_contains: "유하람"
+
+#  POST 예시
+#  - name: 항목 등록
+#    method: POST
+#    path: /api/items
+#    headers: { Content-Type: application/json }
+#    body: { name: "테스트" }
+#    expect_status: 201
+#    expect_json_keys: [id]

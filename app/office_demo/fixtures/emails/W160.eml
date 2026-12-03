@@ -1,0 +1,16 @@
+From: =?utf-8?b?7J207KSA7Zi4?= <junho@skala.example>
+To: =?utf-8?b?7Jik7ZWY64KY?= <hana@skala.example>, =?utf-8?b?67CV7IaM7JiB?= <soyoung@skala.example>
+Subject: Harbor =?utf-8?b?6rO17Ya1IOyatOyYgSDquLDspIDsnZgg7KCB7JqpIOuylOychA==?=
+Date: Thu, 19 Nov 2026 09:07:00 +0900
+Message-ID: <w160@mail.skala.example>
+X-Synthetic-Data: true
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Harbor에서는 배포 점검표, 저트래픽 경보, 개발 자원 비용 태그, 민감 로그 필드를 정리합니다. Atlas와 Pulse가 같은 기준을 사용할 수 있도록 서비스별 적용 결과를 남기겠습니다.
+오하나님은 운영 기준, 이도윤님은 경보와 자원 조사, 차성민님은 로그, 저는 프로젝트별 확인 일정을 맡습니다.
+
+관련 현재 문서: DOC-HB01, DOC-HB02, DOC-HB03, DOC-HB04
+
+[가상 업무 기록]

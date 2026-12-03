@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Phew, Go!">
+  <title>Phew, Go!</title>
+  <style>rect{fill:#112d53}path{fill:#ffffff}@media (prefers-color-scheme:dark){rect{fill:#a9c9f5}path{fill:#0d141c}}</style>
+  <rect width="32" height="32" rx="8"/>
+  <path d="M16.4 5.6A7 7 0 0 1 23.4 12.6C23.4 20.3 19.2 24.97 12.43 27.07L10.8 24.03C13.83 22.63 15.47 21.23 16.05 19.59A7 7 0 0 1 16.4 5.6Z"/>
+</svg>

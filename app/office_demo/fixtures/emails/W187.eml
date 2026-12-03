@@ -1,0 +1,17 @@
+From: =?utf-8?b?67Cw7IiY66+8?= <soomin@skala.example>
+To: =?utf-8?b?7J2064+E7Jyk?= <doyun@skala.example>, =?utf-8?b?64W47ISc7ZiE?= <seohyun@skala.example>
+Cc: =?utf-8?b?7KCV7ZWY64qY?= <haneul@skala.example>
+Subject: P17 =?utf-8?b?64uo7J28IO2UhOuhnOyEuOyKpCDqsrDqs7zsmYAg67OR66CsIOyLnO2XmOydgCDrs4Trj4TsnoXri4jri6Q=?=
+Date: Thu, 26 Nov 2026 12:00:00 +0900
+Message-ID: <w187@mail.skala.example>
+X-Synthetic-Data: true
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+제목의 P17은 PULSE-17 중복 접수 건입니다. eventId와 partnerId 조합에 유일성 제약을 두는 방향으로 수정했고 오늘 단일 프로세스 재현은 통과했습니다.
+이 결과로 복수 인스턴스 동시 요청까지 통과한 것은 아닙니다. 같은 이벤트를 두 인스턴스에 동시에 보냈을 때 업무 큐에 한 건만 남는지 추가 확인이 필요합니다.
+
+관련 현재 문서: DOC-PU02, DOC-PU04
+
+[가상 업무 기록]

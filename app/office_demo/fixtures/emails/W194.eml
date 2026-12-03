@@ -1,0 +1,18 @@
+From: =?utf-8?b?67Cw7IiY66+8?= <soomin@skala.example>
+To: =?utf-8?b?7J207LGE7J2A?= <client_jieun@bareun-logistics.example>, =?utf-8?b?7LCo7ISx66+8?= <seongmin@skala.example>
+Cc: =?utf-8?b?7KCV7ZWY64qY?= <haneul@skala.example>
+Subject: Re: =?utf-8?b?64qm6rKMIOuPhOywqe2VnCDrsLDshqEg7J2067Kk7Yq47J2YIOq4sOuhneqzvCDtmITsnqwg7IOB7YOc?=
+Date: Wed, 25 Nov 2026 14:35:00 +0900
+Message-ID: <w194@mail.skala.example>
+X-Synthetic-Data: true
+In-Reply-To: <w193@mail.skala.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+현재 상태 판단은 occurredAt을 기준으로 하고 이전 이벤트는 이력에 남기는 방향으로 구현 중입니다. UTC 값을 한국 시간으로 표시하는 문제와 이벤트 순서 문제는 구분합니다.
+동일 eventId 재전송 문제인 P17과도 원인이 다릅니다. 중복 억제만 해서는 순서 역전이 해결되지 않습니다.
+
+관련 현재 문서: DOC-PU01, DOC-PU03, DOC-HB04
+
+[가상 업무 기록]

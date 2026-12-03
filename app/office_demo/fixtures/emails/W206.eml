@@ -1,0 +1,18 @@
+From: =?utf-8?b?7Jyk7LGE7JuQ?= <chaewon@skala.example>
+To: =?utf-8?b?7KGw7J2A7ISc?= <eunseo@skala.example>, =?utf-8?b?7Iug7J6s7JuQ?= <jaewon@skala.example>
+Cc: =?utf-8?b?7LWc7Zic7KeE?= <hyejin@skala.example>
+Subject: Re: =?utf-8?b?67mE7Zmc7ISxIOyYiOyCsCDsvZTrk5zsnZgg6rO86rGwIOyalOyyrSDtkZzsi5wg7Jik66WY?=
+Date: Thu, 26 Nov 2026 12:28:00 +0900
+Message-ID: <w206@mail.skala.example>
+X-Synthetic-Data: true
+In-Reply-To: <w205@mail.skala.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+기존 요청을 열었을 때 어느 예산으로 올렸는지 보여야 검토 이력을 이해할 수 있습니다. 비활성은 신규 선택 불가라는 뜻이지 과거 요청 무효라는 뜻이 아닙니다.
+신규 요청에 비활성 코드를 다시 넣는 것은 막고, 과거 요청의 이름만 읽을 수 있게 해 주세요.
+
+관련 현재 문서: DOC-BR02, DOC-BR04
+
+[가상 업무 기록]

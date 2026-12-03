@@ -1,0 +1,7 @@
+{
+  "requiredName": "이름을 입력해 주세요.",
+  "titleTooLong": "제목을 50자 이내로 입력해 주세요.",
+  "invalidDate": "종료일을 시작일 이후로 선택해 주세요.",
+  "save": "저장",
+  "preparing": "준비 중"
+}

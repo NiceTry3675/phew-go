@@ -1,0 +1,158 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "name",
+    "title",
+    "description",
+    "input",
+    "heading",
+    "purpose",
+    "allowed",
+    "environment",
+    "steps",
+    "decision",
+    "sections",
+    "stop_when",
+    "report",
+    "summary_ko",
+    "questions"
+  ],
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "input": {
+      "type": "string"
+    },
+    "heading": {
+      "type": "string"
+    },
+    "purpose": {
+      "type": "string"
+    },
+    "allowed": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "environment": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "steps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "text",
+          "effect"
+        ],
+        "properties": {
+          "text": {
+            "type": "string"
+          },
+          "effect": {
+            "type": "string",
+            "enum": [
+              "read",
+              "record",
+              "send"
+            ]
+          }
+        }
+      }
+    },
+    "decision": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "sections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "heading",
+          "items"
+        ],
+        "properties": {
+          "heading": {
+            "type": "string"
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "stop_when": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "report": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "summary_ko": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "questions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "topic",
+          "question",
+          "why"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "topic": {
+            "type": "string",
+            "enum": [
+              "purpose",
+              "limit",
+              "not_found",
+              "odd_value",
+              "conflict",
+              "other"
+            ]
+          },
+          "question": {
+            "type": "string"
+          },
+          "why": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

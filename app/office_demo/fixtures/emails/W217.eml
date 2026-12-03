@@ -1,0 +1,17 @@
+From: =?utf-8?b?7J2064+E7Jyk?= <doyun@skala.example>
+To: =?utf-8?b?7Jik7ZWY64KY?= <hana@skala.example>, =?utf-8?b?7J6E7IS47KeE?= <sejin@skala.example>
+Cc: =?utf-8?b?7J207KSA7Zi4?= <junho@skala.example>
+Subject: dev-c =?utf-8?b?7IaM7JygIO2MgCDtmZXsnbgg7KCEIOyVvOqwhCDsoJXsp4Ag67O066WY?=
+Date: Fri, 27 Nov 2026 10:00:00 +0900
+Message-ID: <w217@mail.skala.example>
+X-Synthetic-Data: true
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+조사한 개발 자원은 전체 18개이고 소유 팀 태그 누락은 3개였습니다. dev-a와 dev-b는 확인했고 dev-c 한 개가 아직 미확인입니다.
+resource_inventory.json은 누락 3개만 담은 조사 파일입니다. 파일의 행 수를 전체 자원 수로 보고하지 않겠습니다.
+
+관련 현재 문서: DOC-HB03
+
+[가상 업무 기록]

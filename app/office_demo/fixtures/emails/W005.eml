@@ -1,0 +1,16 @@
+From: =?utf-8?b?67CV66+87KSA?= <minjun@skala.example>
+To: =?utf-8?b?7JWI7Jyg7KeE?= <yujin@skala.example>, =?utf-8?b?7KCV7ZWY64qY?= <haneul@skala.example>
+Subject: Re: =?utf-8?b?6rOg6rCd67OEIOyjvOusuCDsobDtmowg7KGw6rG0IOqygO2GoA==?=
+Date: Tue, 17 Nov 2026 11:25:00 +0900
+Message-ID: <w005@mail.skala.example>
+X-Synthetic-Data: true
+In-Reply-To: <w004@mail.skala.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+두 API 모두 로그인 컨텍스트의 tenantId를 기준으로 조회합니다. 요청 파라미터로 다른 고객 ID를 넣어도 바뀌지 않습니다. QA에서 직접 URL 조회를 포함해 주세요.
+
+관련 현재 문서: DOC-AT01, DOC-AT03
+
+[가상 업무 기록]

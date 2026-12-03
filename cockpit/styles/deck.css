@@ -1,0 +1,82 @@
+/* 빈자리 채우기: 카드를 한 장씩 넘기며 받을 사람을 정하는 더미, 업무 카드의 간단히 보기 */
+
+/* ---------------------------------------------------------------- 업무 카드: 간단히 보기 */
+/* 겉에는 머리 줄, 제목, 담당자, 상황, 받을 사람만 둔다. 배경, 평가, 제안은 카드를 누르면 옆에서 열린다.
+   올렸을 때 펼치면 줄이 밀려서, 같은 HTML 에서 줄만 숨긴다 (줄마다 data-k 이름표가 있다) */
+main[data-view="cards"] { padding-top: 20px; }
+main[data-view="cards"] .page-head { margin-bottom: 16px; }
+main[data-view="cards"] .page-head > div:first-child { flex: 1 1 160px; }
+main[data-view="cards"] .wb-find .input { width: 160px; }
+
+/* ---------------------------------------------------------------- 빈자리 채우기 */
+/* 카드 더미가 업무 카드의 자리를 대신한다. 맨 위 한 장에 추천과 후보가 있고, 다음 두 장이 조금 작게 뒤에 비친다 */
+.fd { display: grid; gap: 12px; justify-items: center; }
+main .fd > .page-head { width: 100%; margin-bottom: 0; }
+.fd-prog { font-size: var(--fs-sm); font-weight: var(--fw-medium); color: var(--text-secondary); }
+.fd-last { display: flex; align-items: center; gap: 8px; min-height: 24px; font-size: var(--fs-sm); color: var(--text-secondary); }
+.fd-last b { font-weight: var(--fw-medium); color: var(--text); }
+.fd-last > .i { color: var(--success); }
+.fd-stack { position: relative; width: min(100%, 880px); padding-bottom: 24px; }
+.fd-card { border: 1px solid var(--border); border-radius: var(--r-dialog); background: var(--bg-raised); transform-origin: 50% 100%; }
+.fd-card[data-top] { position: relative; z-index: 2; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; padding: 24px; box-shadow: var(--shadow-pop); touch-action: pan-y; user-select: none; cursor: grab; transition: transform var(--t-move) var(--spring-move), border-color var(--t-fade) var(--ease-out); }
+.fd-card[data-top]:not(:has(.fd-others)) { grid-template-columns: minmax(0, 1fr); }
+.fd-card[data-top][data-dragging] { cursor: grabbing; transition: none; will-change: transform; } /* 끄는 동안에는 손을 그대로 따라온다 */
+.fd-card[data-top][data-fly] { opacity: 0; transition: transform 240ms var(--ease-in), opacity 240ms var(--ease-in); }
+.fd-card[data-top][data-rise] { animation: fd-rise 240ms var(--ease-out); } /* 뒤에 있던 카드가 맨 위로 올라온다 */
+.fd-card[data-peek] { position: absolute; inset: 0 0 24px; overflow: hidden; padding: 24px; }
+.fd-card[data-peek="1"] { z-index: 1; transform: translateY(12px) scale(0.96); }
+.fd-card[data-peek="2"] { transform: translateY(24px) scale(0.92); }
+@keyframes fd-rise { from { transform: translateY(12px) scale(0.96); } }
+.fd[data-dir="take"] .fd-card[data-top] { border-color: var(--accent); }
+.fd[data-dir="later"] .fd-card[data-top] { border-color: var(--border-strong); }
+.fd[data-dir="take"] [data-act="fill-take"], .fd[data-dir="later"] [data-act="fill-later"] { outline: 2px solid var(--focus); outline-offset: 2px; } /* 놓으면 어느 쪽으로 넘어가는지 */
+
+.fd-main { display: grid; gap: 16px; align-content: start; min-width: 0; }
+.fd-face { display: grid; gap: 8px; align-content: start; min-width: 0; }
+.fd-top { display: flex; align-items: center; gap: 12px; font-size: var(--fs-xs); color: var(--text-tertiary); }
+.fd-when { display: inline-flex; align-items: baseline; gap: 4px; color: var(--text-secondary); }
+.fd-when b { font-weight: var(--fw-medium); }
+.fd-hours { display: inline-flex; align-items: center; gap: 4px; margin-left: auto; }
+.fd-hours .i { width: 12px; height: 12px; }
+.fd-title { font-size: var(--fs-lg); font-weight: var(--fw-bold); letter-spacing: -0.01em; line-height: var(--lh-title); }
+.fd-owner { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.fd-owner b { flex: none; font-weight: var(--fw-medium); }
+.fd-owner small { overflow: hidden; color: var(--text-tertiary); text-overflow: ellipsis; white-space: nowrap; }
+.fd-sum { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; color: var(--text-secondary); }
+
+.fd-label { display: flex; align-items: center; gap: 4px; font-size: var(--fs-xs); font-weight: var(--fw-medium); color: var(--text-tertiary); }
+.fd-rec { display: grid; gap: 8px; padding: 12px; border: 1px solid color-mix(in oklch, var(--accent) 32%, transparent); border-radius: var(--r-card); background: color-mix(in oklch, var(--accent-subtle) 48%, transparent); }
+.fd-rec[data-none] { border-color: color-mix(in oklch, var(--danger) 32%, transparent); background: var(--danger-subtle); }
+.fd-who { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.fd-who b { flex: none; font-size: var(--fs-md); font-weight: var(--fw-bold); }
+.fd-who small { overflow: hidden; color: var(--text-secondary); text-overflow: ellipsis; white-space: nowrap; }
+.fd-why { display: flex; flex-wrap: wrap; gap: 4px; }
+.fd-why li { padding: 2px 8px; border: 1px solid var(--border); border-radius: var(--r-card); background: var(--bg-raised); font-size: var(--fs-xs); }
+.fd-none { display: flex; align-items: center; gap: 8px; font-weight: var(--fw-medium); color: var(--danger); }
+
+.fd-others { display: grid; gap: 8px; align-content: start; min-width: 0; }
+.fd-rows { display: grid; gap: 4px; align-content: start; max-height: 288px; overflow: auto; overscroll-behavior: contain; cursor: default; }
+.fd-rows li { display: grid; grid-template-columns: 24px minmax(0, 1fr) auto; align-items: center; gap: 8px; padding: 4px 8px; border-radius: var(--r-control); }
+.fd-rows li:hover { background: var(--bg-hover); }
+.fd-row-t { display: grid; min-width: 0; }
+.fd-row-t b { font-weight: var(--fw-medium); }
+.fd-row-t small { color: var(--text-secondary); }
+.fd-rows li[data-off] b { color: var(--text-tertiary); }
+.fd-rows li[data-off] small { color: var(--danger); }
+
+/* 넘기는 단추 둘은 더미 아래에 늘 보인다. 화면이 낮으면 아래에 붙는다 */
+.fd-ctl { position: sticky; bottom: 0; z-index: 3; display: flex; justify-content: center; gap: 12px; width: min(100%, 880px); padding: 8px 0; background: var(--bg); }
+.fd-ctl .btn { min-width: 160px; }
+.fd-hint { font-size: var(--fs-xs); color: var(--text-tertiary); }
+.fd-end { display: grid; gap: 16px; justify-items: center; width: min(100%, 880px); padding: 48px 24px; border: 1px dashed var(--border-strong); border-radius: var(--r-dialog); text-align: center; }
+.fd-end-t { display: inline-flex; align-items: center; gap: 8px; font-size: var(--fs-lg); font-weight: var(--fw-bold); }
+.fd-end-t .i { color: var(--success); }
+.fd-end-act { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+
+@media (max-width: 960px) {
+  .fd-card[data-top] { grid-template-columns: minmax(0, 1fr); }
+  .fd-rows { max-height: 200px; }
+}
+/* 움직임을 줄였으면 날리거나 튕기지 않고 바로 바뀐다 */
+:root[data-motion="less"] .fd-card { animation: none !important; transition: none !important; }
+@media (prefers-reduced-motion: reduce) { .fd-card { animation: none !important; transition: none !important; } }

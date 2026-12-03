@@ -1,0 +1,16 @@
+From: =?utf-8?b?7KCV7ZWY64qY?= <haneul@skala.example>
+To: =?utf-8?b?7ISc7Jyk7KeA?= <yunji@skala.example>, =?utf-8?b?6rOg66+87JWE?= <client_mina@haesol-retail.example>
+Subject: Atlas =?utf-8?b?MeywqCDrspTsnITsmYAg67aA7ISc67OEIOyZhOujjCDquLDspIAg7ZmV7J24?=
+Date: Mon, 16 Nov 2026 10:07:00 +0900
+Message-ID: <w145@mail.skala.example>
+X-Synthetic-Data: true
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+해솔리테일 고객 포털 1차 범위를 주문 조회, 고객별 접근 범위, 검색 필터, 문의 상태로 정리했습니다. 결제와 정산은 기존 시스템을 유지합니다. 12월 1일 고객 검수 후 12월 4일 결과 확인 일정입니다.
+서윤지님은 요구사항 범위, 박민준님은 조회 API, 김유나님은 화면 기준, 서지원님은 검수 케이스를 맡습니다. 새로운 요청에는 현재 범위와 일정에 미치는 영향을 함께 남겨 주세요.
+
+관련 현재 문서: DOC-AT01, DOC-AT03, DOC-AT04
+
+[가상 업무 기록]

@@ -1,0 +1,17 @@
+From: =?utf-8?b?67Cw7IiY66+8?= <soomin@skala.example>
+To: =?utf-8?b?7J207LGE7J2A?= <client_jieun@bareun-logistics.example>, =?utf-8?b?7KCV7ZWY64qY?= <haneul@skala.example>
+Subject: Re: R/A =?utf-8?b?7ZmV7J24IO2ajOyLoOydgCDsm5TsmpTsnbzquYzsp4Ag64yA6riw7ZWp64uI64uk?=
+Date: Fri, 27 Nov 2026 17:21:00 +0900
+Message-ID: <w191@mail.skala.example>
+X-Synthetic-Data: true
+In-Reply-To: <w190@mail.skala.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+기존 계약의 5초, 30초, 2분 재시도와 최대 3회는 연결 실패와 5xx 기준으로 유지합니다. 400은 입력 수정 전 반복하지 않습니다.
+429 처리 분기는 미확정으로 남기겠습니다. 헤더 유무에 대한 확인 없이 임의의 대기 시간을 확정하지 않겠습니다.
+
+관련 현재 문서: DOC-PU03, DOC-PU04
+
+[가상 업무 기록]

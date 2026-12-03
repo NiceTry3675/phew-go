@@ -1,0 +1,17 @@
+From: =?utf-8?b?7ZWc7KeA7Zi4?= <jiho@skala.example>
+To: =?utf-8?b?66WY7ISc7Jew?= <seoyeon@skala.example>, =?utf-8?b?64W47ISc7ZiE?= <seohyun@skala.example>
+Cc: =?utf-8?b?7J207KSA7Zi4?= <junho@skala.example>
+Subject: =?utf-8?b?NTDsnpAg7KCc7ZWc7JeQ7IScIOyeheugpSDsnKDsp4DsmYAg7Jik66WYIO2VtOygnCDsi5zsoJA=?=
+Date: Fri, 27 Nov 2026 13:21:00 +0900
+Message-ID: <w226@mail.skala.example>
+X-Synthetic-Data: true
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+제목 50자 제한 예시에서 오류가 나면 기존 제목을 비우는 동작은 제거하는 중입니다. 사용자가 초과분만 줄일 수 있어야 합니다.
+오류 문구는 form_copy.json의 제목을 50자 이내로 입력해 주세요를 사용합니다. 실제 50자와 51자 입력으로 확인하겠습니다.
+
+관련 현재 문서: DOC-ST01, DOC-ST02
+
+[가상 업무 기록]

@@ -1,0 +1,17 @@
+From: =?utf-8?b?7Jik7ZWY64KY?= <hana@skala.example>
+To: =?utf-8?b?7J207KSA7Zi4?= <junho@skala.example>, =?utf-8?b?67CV7IaM7JiB?= <soyoung@skala.example>
+Subject: Re: Harbor =?utf-8?b?6rO17Ya1IOyatOyYgSDquLDspIDsnZgg7KCB7JqpIOuylOychA==?=
+Date: Thu, 19 Nov 2026 09:28:00 +0900
+Message-ID: <w161@mail.skala.example>
+X-Synthetic-Data: true
+In-Reply-To: <w160@mail.skala.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+개발 환경에서 확인한 경보 조건을 운영에 그대로 복사하지 않겠습니다. 요청량과 관측 구간이 다르므로 최근 7일 자료를 보고 영향 범위를 검토해야 합니다.
+배포 점검표에는 이미지 버전과 확인 담당, 되돌리기 기준을 남깁니다. 배포 창이 겹치면 담당 PM끼리 우선순위를 조율해 주세요.
+
+관련 현재 문서: DOC-HB01, DOC-HB02, DOC-HB03, DOC-HB04
+
+[가상 업무 기록]

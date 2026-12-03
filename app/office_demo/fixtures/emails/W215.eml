@@ -1,0 +1,17 @@
+From: =?utf-8?b?7Jik7ZWY64KY?= <hana@skala.example>
+To: =?utf-8?b?7J2064+E7Jyk?= <doyun@skala.example>, =?utf-8?b?7J207KSA7Zi4?= <junho@skala.example>
+Subject: Re: =?utf-8?b?7KCA7Yq4656Y7ZS9IOqyveuztOydmCDqsJzrsJwg7ZmY6rK9IO2ZleyduCDrspTsnIQ=?=
+Date: Thu, 26 Nov 2026 09:49:00 +0900
+Message-ID: <w215@mail.skala.example>
+X-Synthetic-Data: true
+In-Reply-To: <w214@mail.skala.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+운영은 최근 7일의 요청 수와 오류 건수를 함께 보고 11월 30일 영향 범위를 검토하겠습니다. 요청량이 적다고 모든 5xx를 무시하는 조건으로 바꾸면 안 됩니다.
+0건 구간, 소량 요청 중 실패, 정상 트래픽 증가를 나눠 비교해 주세요.
+
+관련 현재 문서: DOC-HB01
+
+[가상 업무 기록]

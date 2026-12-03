@@ -1,0 +1,30 @@
+{
+  "rounds": 600000,
+  "users": {
+    "jiwoo": {
+      "salt": "c1805e57da4d56b3be20460bc876a6ca",
+      "hash": "ae42173c77da8076f2a40d55287240644e878df014df93ace1f03c10f4627f82",
+      "demo": true
+    },
+    "doyun": {
+      "salt": "bc054030a688c6b2d2c3515352c4f06e",
+      "hash": "6163382be2d70c60b1d87747cefe4bb1cdd27023bfafb6b39488e8e12145b540",
+      "demo": true
+    },
+    "sunghun": {
+      "salt": "70a875b4bb3331a39f42ce621ac7057a",
+      "hash": "2ad6d26420340729aa15c6e2616209644e048983a384222c60774977773836a6",
+      "demo": true
+    },
+    "taeoh": {
+      "salt": "fb02d8f7af94d5c3834b7c29025a5b1e",
+      "hash": "ab88e560a17d61c990ff5ce253f433c03f136ba87969a00b5ea7ad15bbeda6f9",
+      "demo": true
+    },
+    "haram": {
+      "salt": "3f2c9e65338613625a08814424b5b5d1",
+      "hash": "8064caaf1899a058db9ec96c490a0b6f987b737efe42d040afd85acf7560acc3",
+      "demo": true
+    }
+  }
+}

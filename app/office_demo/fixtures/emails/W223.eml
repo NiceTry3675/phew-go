@@ -1,0 +1,17 @@
+From: =?utf-8?b?66WY7ISc7Jew?= <seoyeon@skala.example>
+To: =?utf-8?b?7ZWc7KeA7Zi4?= <jiho@skala.example>, =?utf-8?b?6rmA7Jyg64KY?= <yuna@skala.example>
+Cc: =?utf-8?b?7J207KSA7Zi4?= <junho@skala.example>
+Subject: =?utf-8?b?6rKA7IOJIOyVhOydtOy9mCDrs4Dqsr3snZgg64yA7IOBIO2MjOydvOqzvCDsoIHsmqkg7ZmU66m0?=
+Date: Thu, 26 Nov 2026 12:14:00 +0900
+Message-ID: <w223@mail.skala.example>
+X-Synthetic-Data: true
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+search.svg의 1px 여백 수정은 11월 25일 완료했습니다. 16px와 20px 크기에서 중심을 맞춘 파일입니다.
+이 파일이 바뀌었다고 Atlas와 Orbit의 모든 화면이 자동으로 갱신된 것은 아닙니다. 개발 예시에서 실제 참조 경로를 확인해 주세요.
+
+관련 현재 문서: DOC-UX01, DOC-ST02
+
+[가상 업무 기록]

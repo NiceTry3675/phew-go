@@ -1,0 +1,17 @@
+From: =?utf-8?b?6rOg66+87JWE?= <client_mina@haesol-retail.example>
+To: =?utf-8?b?7JWI7Jyg7KeE?= <yujin@skala.example>, =?utf-8?b?7KCV7ZWY64qY?= <haneul@skala.example>
+Subject: Re: =?utf-8?b?6rOg6rCdIOqygOyImOyaqSDso7zrrLgg6rOE7KCV6rO8IOymneu5mSDrspTsnIQ=?=
+Date: Thu, 26 Nov 2026 13:42:00 +0900
+Message-ID: <w174@mail.skala.example>
+X-Synthetic-Data: true
+In-Reply-To: <w173@mail.skala.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+검수에는 주문 조회와 상태 표기를 확인할 수 있는 샘플이면 충분합니다. 실제 고객 주문을 추가할 필요는 없습니다.
+발견한 이슈는 계정 역할, 재현 순서, 기대 화면으로 전달하겠습니다. 인증 값이나 내부 로그 원본을 메일에 붙이지 않겠습니다.
+
+관련 현재 문서: DOC-AT04, DOC-SEC01
+
+[가상 업무 기록]

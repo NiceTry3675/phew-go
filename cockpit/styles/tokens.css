@@ -1,0 +1,129 @@
+/* 토큰. 색 값은 이 파일에만 있다. 화면 CSS는 역할 이름만 쓴다.
+   밝은 화면의 값은 팀 디자인 토큰(docs/design/code/tokens.css)을 그대로 따른다: 네이비 머리, 파랑 하나, 무채색 면.
+   어두운 화면의 값은 같은 색상에서 밝기만 뒤집어 만들었다. */
+@font-face {
+  font-family: "Pretendard Variable";
+  src: url("../assets/PretendardVariable.woff2") format("woff2-variations");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light dark;
+
+  /* 면 */
+  --bg: light-dark(#f4f6f9, oklch(0.19 0.012 255));
+  --bg-subtle: light-dark(#ffffff, oklch(0.225 0.014 255));
+  --bg-raised: light-dark(#ffffff, oklch(0.255 0.016 255));
+  --bg-hover: light-dark(#eaeef3, oklch(0.285 0.018 255));
+  --bg-active: light-dark(#e2e6ec, oklch(0.325 0.02 255));
+  --border: light-dark(#e2e6ec, oklch(0.32 0.016 255));
+  --border-strong: light-dark(#c8d0db, oklch(0.43 0.018 255));
+
+  /* 글자 */
+  --text: light-dark(#1a2433, oklch(0.93 0.008 255));
+  --text-secondary: light-dark(#5a6678, oklch(0.77 0.014 255));
+  --text-tertiary: light-dark(#5f6a7c, oklch(0.66 0.016 255)); /* 팀 토큰(#6b7688)보다 조금 짙다: 옅은 바탕 위의 작은 라벨이 4.5:1 을 넘게 */
+
+  /* 강조 (파랑 하나) */
+  --accent: light-dark(#1f5fbf, oklch(0.6 0.15 258));
+  --accent-hover: light-dark(#174a96, oklch(0.66 0.15 258));
+  --accent-fg: #ffffff;
+  --accent-text: light-dark(#174a96, #a9c9f5);
+  --accent-subtle: light-dark(#dbe8fb, oklch(0.32 0.07 258));
+  --focus: light-dark(#1f5fbf, #a9c9f5);
+
+  /* 머리 영역과 로고 */
+  --navy: light-dark(#112d53, oklch(0.24 0.05 258));
+  --on-navy: #ffffff;
+  --on-navy-2: #a9c9f5;
+  --logo-tile: light-dark(#112d53, #ffffff);
+  --logo-comma: light-dark(#ffffff, #112d53);
+  --logo-text: light-dark(#112d53, #ffffff);
+  --logo-word-comma: light-dark(#1f5fbf, #a9c9f5);
+
+  /* 상태 */
+  --success: light-dark(#1f6e4f, oklch(0.78 0.12 160));
+  --success-subtle: light-dark(#e3f1ea, oklch(0.29 0.045 160));
+  --warning: light-dark(#7a4a00, oklch(0.82 0.12 80));
+  --warning-subtle: light-dark(#fdf4e3, oklch(0.31 0.05 75));
+  --danger: light-dark(#b3362b, oklch(0.76 0.15 27));
+  --danger-subtle: light-dark(#fbeceb, oklch(0.31 0.06 27));
+
+  /* 프로젝트 구분 (항상 글자와 함께) */
+  --p1: light-dark(#3d6fc4, oklch(0.74 0.1 255));
+  --p2: light-dark(#2f8f73, oklch(0.76 0.09 165));
+  --p3: light-dark(#b07a2a, oklch(0.78 0.1 70));
+  --p0: light-dark(#8a94a3, oklch(0.68 0.012 255));
+
+  /* 핵심 변수 감싸기 (항상 종류 표시와 함께) */
+  --v-date: light-dark(#dbe8fb, oklch(0.34 0.07 258));
+  --v-person: light-dark(#ddf0e7, oklch(0.33 0.055 165));
+  --v-amount: light-dark(#fbeccb, oklch(0.34 0.06 75));
+  --v-file: light-dark(#e6eaf0, oklch(0.32 0.016 255));
+  --v-mark: light-dark(#fbe7a8, oklch(0.38 0.07 90));
+
+  /* 부재 기간 빗금, 겹침, 그림자 */
+  --hatch: light-dark(rgb(26 36 51 / 0.1), rgb(255 255 255 / 0.11));
+  /* 얼굴 아이콘은 밝기와 상관없이 같은 명암을 쓴다 (밝은 피부, 짙은 머리와 선). 어두운 화면에서 뒤집히지 않게 한다. */
+  --face-bg: light-dark(#e2e6ec, #c9d1dc);
+  --face-skin: #ffffff;
+  --face-ink: #3a4658;
+  --scrim: light-dark(rgb(13 20 28 / 0.4), rgb(0 0 0 / 0.6));
+  --shadow-pop: 0 2px 8px light-dark(rgb(13 20 28 / 0.08), rgb(0 0 0 / 0.4)), 0 12px 32px light-dark(rgb(13 20 28 / 0.16), rgb(0 0 0 / 0.4));
+  --shadow-modal: 0 2px 8px light-dark(rgb(13 20 28 / 0.1), rgb(0 0 0 / 0.4)), 0 16px 48px light-dark(rgb(13 20 28 / 0.2), rgb(0 0 0 / 0.5));
+
+  /* 글자 크기 5단계, 굵기 3단계 (로고 워드마크만 700) */
+  --fs-xs: 12px;
+  --fs-sm: 14px;
+  --fs-md: 16px;
+  --fs-lg: 20px;
+  --fs-xl: 24px;
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-bold: 600;
+  --fw-logo: 700;
+  --lh-body: 1.55;
+  --lh-title: 1.3;
+
+  /* 모서리 */
+  --r-control: 6px;
+  --r-card: 8px;
+  --r-panel: 8px;
+  --r-dialog: 12px;
+  --r-pill: 999px;
+
+  /* 모션: 누르면 100ms 안에, 어떤 전환도 400ms를 넘지 않는다 */
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --spring-press: linear(0, 0.043, 0.148, 0.284, 0.429, 0.568, 0.692, 0.796, 0.88, 0.943, 0.988, 1.018, 1.036, 1.044, 1.046, 1.043, 1.038, 1.032, 1.025, 1.019, 1.013, 1.009, 1);
+  --spring-toggle: linear(0, 0.05, 0.172, 0.327, 0.49, 0.642, 0.773, 0.878, 0.957, 1.012, 1.045, 1.063, 1.068, 1.065, 1.057, 1.046, 1.035, 1.025, 1.016, 1.009, 1.003, 0.999, 1);
+  --spring-pop: linear(0, 0.046, 0.152, 0.284, 0.418, 0.544, 0.653, 0.744, 0.818, 0.875, 0.917, 0.949, 0.971, 0.986, 0.995, 1.001, 1.004, 1.006, 1.006, 1.006, 1.005, 1.004, 1);
+  --spring-move: linear(0, 0.042, 0.143, 0.271, 0.405, 0.532, 0.645, 0.741, 0.819, 0.88, 0.926, 0.96, 0.983, 0.999, 1.008, 1.013, 1.015, 1.015, 1.014, 1.012, 1.01, 1.008, 1);
+  --spring-slide: linear(0, 0.041, 0.133, 0.247, 0.362, 0.471, 0.567, 0.651, 0.721, 0.778, 0.825, 0.863, 0.893, 0.917, 0.936, 0.951, 0.962, 0.971, 0.978, 0.983, 0.987, 0.99, 1);
+  --spring-modal: linear(0, 0.043, 0.143, 0.266, 0.392, 0.511, 0.615, 0.704, 0.777, 0.835, 0.881, 0.915, 0.942, 0.961, 0.975, 0.984, 0.991, 0.995, 0.998, 1, 1.001, 1.001, 1);
+  /* 쫀득한 스프링 (motion.css 가 쓴다). chewy: 16% 넘었다가 한 번 되돌아와 멎는다. jelly: 손잡이, 아이콘, 열매처럼 작은 것에만. 27% 넘고 두 번 출렁인다 */
+  --spring-chewy: linear(0, 0.063, 0.216, 0.413, 0.618, 0.803, 0.953, 1.061, 1.128, 1.159, 1.161, 1.144, 1.115, 1.082, 1.049, 1.021, 1, 0.985, 0.976, 0.973, 0.975, 0.978, 0.983, 0.989, 0.994, 0.998, 1.001, 1.003, 1);
+  --spring-jelly: linear(0, 0.075, 0.262, 0.504, 0.751, 0.968, 1.132, 1.232, 1.273, 1.264, 1.22, 1.156, 1.087, 1.024, 0.975, 0.942, 0.926, 0.925, 0.935, 0.952, 0.971, 0.989, 1.004, 1.014, 1.019, 1.021, 1.019, 1.015, 1.01, 1.004, 1, 0.997, 0.995, 0.994, 1);
+  --t-press-in: 90ms;
+  --t-press-out: 400ms;
+  --t-toggle: 360ms;
+  --t-pop: 280ms;
+  --t-pop-out: 120ms;
+  --t-move: 400ms;
+  --t-slide: 400ms;
+  --t-slide-out: 160ms;
+  --t-modal: 340ms;
+  --t-fade: 160ms;
+  --t-fill: 320ms;
+  --t-done: 400ms;
+
+  /* 뼈대 */
+  --header-h: 56px;
+  --nav-w: 240px;
+  --panel-w: 432px;
+}
+
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }

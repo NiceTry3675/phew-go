@@ -1,0 +1,16 @@
+From: =?utf-8?b?7J207KSA7Zi4?= <junho@skala.example>
+To: =?utf-8?b?66WY7ISc7Jew?= <seoyeon@skala.example>, =?utf-8?b?7ZWc7KeA7Zi4?= <jiho@skala.example>
+Subject: Studio =?utf-8?b?7Y+8IOyYiOyLnCDsoJXrpqzsnZgg7JmE66OMIOuylOychA==?=
+Date: Mon, 23 Nov 2026 10:14:00 +0900
+Message-ID: <w163@mail.skala.example>
+X-Synthetic-Data: true
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+이번 소규모 작업은 새 디자인 시스템 구축이 아니라 공통 폼 사용 예시를 맞추는 범위입니다. 입력창 기본 상태, 오류, 포커스, 비활성 상태와 아이콘 사용법을 정리합니다.
+류서연님이 기준과 예시, 한지호님이 개발 연결, 노서현님이 키보드 이동을 확인합니다. 김유나님 검토 후 11월 30일 마무리 예정입니다.
+
+관련 현재 문서: DOC-ST01, DOC-ST02, DOC-UX01
+
+[가상 업무 기록]

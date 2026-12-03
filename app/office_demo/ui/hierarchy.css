@@ -1,0 +1,477 @@
+.org-ceo {
+  max-width: 270px;
+  margin: 0 auto 42px;
+  background: #fff;
+  border: 1px solid #cbd8c7;
+  border-radius: 10px;
+  padding: 10px 22px;
+  position: relative;
+}
+.org-ceo:after {
+  content: "";
+  position: absolute;
+  width: 1px;
+  height: 43px;
+  background: #bacbb4;
+  left: 50%;
+  bottom: -43px;
+}
+.org-ceo .person-row {
+  justify-content: center;
+}
+.org-branches {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  position: relative;
+}
+.org-branches:before {
+  content: "";
+  position: absolute;
+  top: -21px;
+  height: 1px;
+  background: #bacbb4;
+  left: 16.6%;
+  right: 16.6%;
+}
+.org-branch {
+  position: relative;
+}
+.org-branch:before {
+  content: "";
+  height: 21px;
+  width: 1px;
+  background: #bacbb4;
+  position: absolute;
+  top: -21px;
+  left: 50%;
+}
+.org-director {
+  background: #edf2e9;
+  border: 1px solid #d0dbcb;
+  border-radius: 9px;
+  padding: 7px 18px;
+  position: relative;
+  margin-bottom: 22px;
+}
+.org-director:after {
+  content: "";
+  height: 23px;
+  width: 1px;
+  background: #c8d4c2;
+  position: absolute;
+  bottom: -23px;
+  left: 20px;
+}
+.branch-departments {
+  padding-left: 20px;
+  border-left: 1px solid #c8d4c2;
+  margin-left: 20px;
+  display: grid;
+  gap: 12px;
+}
+.branch-departments .dept-card {
+  position: relative;
+  overflow: visible;
+}
+.branch-departments .dept-card:before {
+  content: "";
+  height: 1px;
+  width: 21px;
+  background: #c8d4c2;
+  position: absolute;
+  left: -21px;
+  top: 40px;
+}
+.branch-departments .dept-card summary {
+  padding: 17px 14px;
+  min-height: 76px;
+}
+.branch-departments .dept-card h2 {
+  font-size: 13px;
+}
+.org-note {
+  margin-top: 20px;
+}
+.network-lead {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 18px 22px;
+  background: #eaf0e6;
+  border-radius: 8px;
+  margin-bottom: 22px;
+  font-size: 12px;
+  color: #6b7f61;
+}
+.network-lead button {
+  border: 0;
+  background: none;
+  color: #2e4b2a;
+  font-weight: 650;
+}
+.network-lead svg {
+  width: 14px;
+}
+.pm-lanes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+.pm-lane {
+  background: #fff;
+  border: 1px solid #dce2d7;
+  border-radius: 10px;
+  padding: 10px 16px 18px;
+}
+.pm-lane > header {
+  border-bottom: 1px solid #e3e9df;
+  padding: 5px 4px 12px;
+  margin-bottom: 16px;
+}
+.network-project {
+  border-left: 2px solid #c5d4bb;
+  padding-left: 13px;
+  margin: 18px 0 26px;
+}
+.network-project > button {
+  border: 0;
+  background: none;
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 8px;
+  padding: 0;
+  text-align: left;
+  margin-bottom: 13px;
+}
+.network-project > button strong {
+  font-size: 15px;
+  flex: 1;
+}
+.network-project > button svg {
+  width: 15px;
+  color: #8a9981;
+}
+.size-badge {
+  font-size: 10px;
+  padding: 3px 5px;
+  background: #edf1e8;
+  color: #657d55;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+.network-project > div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+  margin: 7px 0;
+}
+.network-project > div span {
+  color: #839078;
+  font-size: 11px;
+  width: 58px;
+}
+.network-project > div button {
+  border: 0;
+  padding: 0;
+  background: none;
+  font-size: 12px;
+  color: #405c37;
+}
+.network-project > p {
+  font-size: 10px;
+  line-height: 1.7;
+  color: #86967b;
+  margin-top: 12px;
+}
+.program-banner {
+  background: #eef2e9;
+  border: 1px solid #dbe4d3;
+  border-radius: 10px;
+  padding: 23px 25px;
+  margin: 0 0 22px;
+}
+.pm-lanes + .program-banner {
+  margin-top: 24px;
+}
+.program-title {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: space-between;
+}
+.program-title h2 {
+  font-size: 20px;
+  margin: 3px 0 10px;
+  font-weight: 600;
+}
+.program-title button {
+  background: none;
+  border: 0;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #547347;
+}
+.program-title svg {
+  width: 15px;
+}
+.program-banner > p {
+  font-size: 12px;
+  color: #7a8b6d;
+  margin: 0 0 20px;
+}
+.program-children {
+  display: flex;
+  gap: 12px;
+}
+.program-children button {
+  border: 1px solid #cfdbc4;
+  background: #fff;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 15px;
+  font-size: 12px;
+  color: #3d5b31;
+}
+.program-children svg {
+  width: 14px;
+}
+.project-progress {
+  height: 3px;
+  background: #edf0e9;
+  border-radius: 3px;
+  margin-bottom: 16px;
+  overflow: hidden;
+}
+.project-progress span {
+  display: block;
+  height: 100%;
+  background: #8ca779;
+}
+.project-card footer {
+  border: 0;
+  padding-top: 0;
+}
+.dependency-list {
+  display: grid;
+  gap: 12px;
+}
+.dependency-list > div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+}
+.dependency-list button {
+  border: 0;
+  background: none;
+  padding: 0;
+  color: #3c6034;
+  white-space: nowrap;
+}
+.dependency-list span {
+  margin-left: auto;
+  color: #7b8d6c;
+  font-size: 11px;
+}
+.dependency-list svg {
+  width: 15px;
+  color: #8da17e;
+}
+.project-modal-goal {
+  font-size: 14px;
+  color: #667561;
+}
+.project-meta {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-size: 11px;
+}
+.project-meta > span,
+.project-meta > button {
+  border: 1px solid #dfe6d8;
+  border-radius: 5px;
+  padding: 5px 9px;
+  background: #f8faf5;
+  color: #657a57;
+}
+.project-meta button {
+  font-size: 11px;
+}
+.role-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 9px;
+}
+.role-card {
+  border: 1px solid #e2e7dd;
+  border-radius: 7px;
+}
+.role-card summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px;
+  cursor: pointer;
+  list-style: none;
+}
+.role-card summary::-webkit-details-marker {
+  display: none;
+}
+.role-card summary > span:nth-child(2) {
+  flex: 1;
+  min-width: 0;
+}
+.role-card summary strong {
+  display: block;
+  font-size: 12px;
+}
+.role-card summary small {
+  display: block;
+  font-size: 10px;
+  color: #7b8b71;
+  margin-top: 3px;
+  line-height: 1.4;
+}
+.role-card summary > svg {
+  width: 14px;
+  color: #91a285;
+}
+.role-card .avatar {
+  width: 28px;
+  height: 28px;
+  font-size: 10px;
+}
+.role-card > div {
+  padding: 0 12px 14px;
+  font-size: 11px;
+  line-height: 1.7;
+  border-top: 1px solid #edf0e8;
+}
+.task-table-wrap {
+  overflow: auto;
+}
+.task-link {
+  border: 0;
+  background: none;
+  padding: 0;
+  text-align: left;
+  color: #345b3b;
+  font-size: 12px;
+  line-height: 1.65;
+}
+.task-link small {
+  display: block;
+  color: #92a088;
+  font-size: 10px;
+}
+.task-link:hover {
+  text-decoration: underline;
+}
+.task-state {
+  font-size: 10px;
+  background: #f4f2e7;
+  color: #84773f;
+  padding: 4px 7px;
+  white-space: nowrap;
+  border-radius: 4px;
+}
+.task-state.done {
+  background: #edf3e8;
+  color: #5d7f4c;
+}
+.library-table .inline-person {
+  font-size: 11px;
+  background: transparent;
+  padding: 0;
+  color: #51674b;
+}
+.library-table td {
+  font-size: 11px;
+}
+.role-card[open] summary > svg {
+  transform: rotate(180deg);
+}
+@media (max-width: 850px) {
+  .org-branches {
+    gap: 12px;
+  }
+  .branch-departments {
+    margin-left: 10px;
+    padding-left: 12px;
+  }
+  .branch-departments .dept-card:before {
+    width: 13px;
+    left: -13px;
+  }
+  .org-director {
+    padding: 6px 10px;
+  }
+  .branch-departments .dept-card summary {
+    padding: 12px 8px;
+  }
+  .role-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .pm-lanes {
+    gap: 10px;
+  }
+  .pm-lane {
+    padding: 10px;
+  }
+  .dependency-list > div {
+    flex-wrap: wrap;
+  }
+  .dependency-list span {
+    margin-left: 0;
+  }
+}
+@media (max-width: 650px) {
+  .org-branches,
+  .pm-lanes {
+    grid-template-columns: 1fr;
+  }
+  .org-branches:before,
+  .org-branch:before,
+  .org-ceo:after {
+    display: none;
+  }
+  .org-ceo {
+    margin-bottom: 22px;
+  }
+  .org-branches {
+    gap: 26px;
+  }
+  .program-title {
+    display: block;
+  }
+  .program-title button {
+    padding: 0;
+    margin: 6px 0 15px;
+  }
+  .program-children {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .program-children button {
+    padding: 8px 10px;
+    font-size: 11px;
+  }
+  .role-grid {
+    grid-template-columns: 1fr;
+  }
+  .network-lead {
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+  .project-meta {
+    gap: 6px;
+  }
+}

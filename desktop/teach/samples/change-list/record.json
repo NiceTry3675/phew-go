@@ -1,0 +1,30 @@
+{
+  "example_request": "보낸 사람: 고민아 (고객 포털 개편 프로젝트의 고객사 담당자). 받은 경로: 메일. 내용: 배포 전에 변경 목록을 정리해서 주신다고 했는데, 언제쯤 받을 수 있나요? 담당하시는 분도 알려 주세요.",
+  "apps": [
+    { "app": "Google Chrome", "url": "http://127.0.0.1:8781/office-demo/portal.html" },
+    { "app": "스칼라 근태", "path": "demo-apps/attendance/build/스칼라 근태.app" }
+  ],
+  "moments": [
+    { "at": 0, "app": null, "window": null, "action": null, "said": "고객사에서 요청이 오면 제가 하는 순서예요. 지금은 이 메일로 해 볼게요." },
+    { "at": 6, "app": "Google Chrome", "window": "스칼라 업무포털 / 고객 요청 대장", "action": "click button \"작업 현황\"", "said": "먼저 작업 현황에서 무슨 업무 얘기인지 찾아요." },
+    { "at": 11, "app": "Google Chrome", "window": "스칼라 업무포털 / 작업 현황", "action": "select \"프로젝트\" = \"고객 포털 개편\"", "said": "고객사 프로젝트를 고르고" },
+    { "at": 13, "app": "Google Chrome", "window": "스칼라 업무포털 / 작업 현황", "action": "click button \"조회\"", "said": "조회. 요청에 쓴 말이랑 업무명이 똑같지는 않아서 뜻으로 찾아야 해요. 변경 목록 얘기니까 이거네요." },
+    { "at": 21, "app": "Google Chrome", "window": "스칼라 업무포털 / 작업 현황", "action": "click button \"AT-11\"", "said": "눌러서 상세를 보면 담당이 누구고 마감이 언제인지, 상태가 뭔지 나와요. 앞에 끝나야 하는 업무랑 뒤에 걸린 업무도 여기서 같이 봐요." },
+    { "at": 34, "app": "Google Chrome", "window": "스칼라 업무포털 / 작업 현황", "action": "click button \"상세 닫기\"", "said": null },
+    { "at": 37, "app": "Google Chrome", "window": "스칼라 업무포털 / 작업 현황", "action": "click button \"담당자 일정\"", "said": "다음은 담당자 일정이에요. 마감일이 들어 있는 주에서 그 담당자 줄을 봐요. 지금은 그 주가 떠 있는데 아니면 주를 바꿔서 조회해요. 같은 주에 다른 마감이 몰려 있는지 보는 거예요." },
+    { "at": 52, "app": "스칼라 근태", "window": "스칼라 근태관리", "action": "type \"성명\" = \"박민준\"", "said": "근태는 근태 프로그램에서 확인해요. 담당자 이름을 넣고" },
+    { "at": 57, "app": "스칼라 근태", "window": "스칼라 근태관리", "action": "click button \"조회\"", "said": "조회하면 연차, 교육, 외근이 나와요. 마감 주에 걸리는 게 있는지 봐요. 12월 3일 오전에 교육이 있네요. 이런 건 메모에 적어 둬요." },
+    { "at": 70, "app": "Google Chrome", "window": "스칼라 업무포털 / 담당자 일정", "action": "click button \"고객 요청 대장\"", "said": "확인이 끝났으면 요청 대장에 남겨요." },
+    { "at": 74, "app": "Google Chrome", "window": "스칼라 업무포털 / 고객 요청 대장", "action": "click button \"신규 등록\"", "said": null },
+    { "at": 78, "app": "Google Chrome", "window": "스칼라 업무포털 / 고객 요청 등록", "action": "select \"요청자\" = \"고민아 (해솔리테일)\"", "said": "접수 경로는 요청이 온 데로, 요청자랑 프로젝트를 고르고" },
+    { "at": 82, "app": "Google Chrome", "window": "스칼라 업무포털 / 고객 요청 등록", "action": "select \"프로젝트\" = \"고객 포털 개편\"", "said": null },
+    { "at": 86, "app": "Google Chrome", "window": "스칼라 업무포털 / 고객 요청 등록", "action": "type \"관련 업무 번호\" = \"AT-11\"", "said": "아까 찾은 업무 번호를 넣어요." },
+    { "at": 92, "app": "Google Chrome", "window": "스칼라 업무포털 / 고객 요청 등록", "action": "type \"요청 제목\" = \"배포 전 변경 목록 전달 시점과 담당자 문의\"", "said": "제목은 요청을 한 줄로 줄여서 쓰고" },
+    { "at": 104, "app": "Google Chrome", "window": "스칼라 업무포털 / 고객 요청 등록", "action": "type \"요청 내용 요약\" = \"배포 전 변경 목록을 언제 받을 수 있는지와 담당자가 누구인지 문의함.\"", "said": null },
+    { "at": 118, "app": "Google Chrome", "window": "스칼라 업무포털 / 고객 요청 등록", "action": "select \"구분\" = \"진행 확인\"", "said": "구분은 요청 성격에 맞는 걸로. 이건 진행 상황을 묻는 거니까 진행 확인." },
+    { "at": 123, "app": "Google Chrome", "window": "스칼라 업무포털 / 고객 요청 등록", "action": "click radio \"사실 확인 답변\"", "said": "화면에 있는 사실만 알려 주면 되는 요청이라 사실 확인 답변이에요." },
+    { "at": 130, "app": "Google Chrome", "window": "스칼라 업무포털 / 고객 요청 등록", "action": "type \"처리 메모\" = \"AT-11 배포 전 변경 목록 정리: 실행 담당 박민준, 마감 12.03, 상태 예정. 선행 AT-10 고객 검수 진행(마감 12.01, 예정). 박민준 12.03 오전 리더십 교육.\"", "said": "메모에는 확인한 걸 그대로 적어요." },
+    { "at": 150, "app": "Google Chrome", "window": "스칼라 업무포털 / 고객 요청 등록", "action": "click button \"저장\"", "said": "저장하고" },
+    { "at": 154, "app": "Google Chrome", "window": "스칼라 업무포털 / 고객 요청 대장", "action": null, "said": "접수번호가 나오고 목록 맨 위에 올라왔는지 확인하면 끝이에요. 고객 답장은 여기서 안 보내요. 등록까지만 하고, 접수번호랑 확인한 내용, 답장에 쓸 말을 정리해서 알려 주면 돼요." }
+  ]
+}

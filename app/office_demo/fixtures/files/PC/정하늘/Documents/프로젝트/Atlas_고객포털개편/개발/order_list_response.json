@@ -1,0 +1,12 @@
+{
+  "items": [
+    {
+      "orderId": "DEMO-1024",
+      "status": "SHIPPED",
+      "orderedAt": "2026-11-19T15:10:00Z"
+    }
+  ],
+  "totalCount": 41,
+  "page": 1,
+  "pageSize": 20
+}

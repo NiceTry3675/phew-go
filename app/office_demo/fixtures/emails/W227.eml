@@ -1,0 +1,18 @@
+From: =?utf-8?b?66WY7ISc7Jew?= <seoyeon@skala.example>
+To: =?utf-8?b?7ZWc7KeA7Zi4?= <jiho@skala.example>, =?utf-8?b?64W47ISc7ZiE?= <seohyun@skala.example>
+Cc: =?utf-8?b?7J207KSA7Zi4?= <junho@skala.example>
+Subject: Re: =?utf-8?b?NTDsnpAg7KCc7ZWc7JeQ7IScIOyeheugpSDsnKDsp4DsmYAg7Jik66WYIO2VtOygnCDsi5zsoJA=?=
+Date: Fri, 27 Nov 2026 13:42:00 +0900
+Message-ID: <w227@mail.skala.example>
+X-Synthetic-Data: true
+In-Reply-To: <w226@mail.skala.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+문구와 입력값을 가까이 두고, 잘못된 필드로 포커스가 이동하더라도 입력값을 선택한 상태로 모두 지우지는 않게 해 주세요.
+오류를 수정한 뒤에는 성공 안내를 크게 추가하기보다 해당 오류 설명이 사라지는 것으로 충분합니다.
+
+관련 현재 문서: DOC-ST01, DOC-ST02
+
+[가상 업무 기록]

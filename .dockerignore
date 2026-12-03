@@ -1,0 +1,27 @@
+.git
+.github
+k8s
+desktop/*
+tests
+hackathon
+**/node_modules
+**/dist
+app/static
+**/__pycache__
+*.md
+!desktop/src/
+!desktop/skills/
+!desktop/skills/**/SKILL.md
+# 콕핏에서 이미지에 필요한 것은 화면(index.html, src, styles, assets)과 서버 모듈(server)뿐이다
+cockpit/tests
+cockpit/scripts
+cockpit/docs
+cockpit/var
+cockpit/*.md
+**/.env
+**/.env.*
+**/*apikey*
+**/*.pem
+**/*.key
+web
+docs

@@ -1,0 +1,16 @@
+From: =?utf-8?b?7J2064+E7Jyk?= <doyun@skala.example>
+To: =?utf-8?b?7Jik7ZWY64KY?= <hana@skala.example>, =?utf-8?b?7J207KSA7Zi4?= <junho@skala.example>
+Subject: =?utf-8?b?7KCA7Yq4656Y7ZS9IOqyveuztOydmCDqsJzrsJwg7ZmY6rK9IO2ZleyduCDrspTsnIQ=?=
+Date: Thu, 26 Nov 2026 09:28:00 +0900
+Message-ID: <w214@mail.skala.example>
+X-Synthetic-Data: true
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+개발 환경에서 요청 0건 구간을 오류율 100%로 표시하던 집계는 수정했습니다. 0을 분모로 계산한 결과를 실패율로 취급한 문제였습니다.
+이 변경은 개발 환경 확인 결과입니다. 운영 환경의 경보 기준을 이미 바꾼 것은 아닙니다.
+
+관련 현재 문서: DOC-HB01
+
+[가상 업무 기록]

@@ -1,0 +1,101 @@
+/* 물어보기 창: 주고받는 말이 보이는 대화 창. 예전 규칙(screens.css 의 .askp)을 여기서 덮어쓴다 */
+
+/* ---------------------------------------------------------------- 보내는 단추: 첫 화면의 묻는 칸과 패널이 함께 쓴다 */
+/* 강조 색으로 채운 단추. 주 단추가 아니라서 도는 테두리가 없다 (그 강조는 화면마다 하나뿐인 다음 할 일에만 쓴다). 칸이 비어 있으면 흐리다 */
+.ask-send { display: inline-grid; place-items: center; flex: none; width: 32px; height: 32px; border-radius: var(--r-control); background: var(--accent); color: var(--accent-fg); transition: background var(--t-fade) var(--ease-out), color var(--t-fade) var(--ease-out), transform var(--t-press-out) var(--spring-press); }
+.ask-send:hover { background: var(--accent-hover); }
+.ask-send:active { transform: scale(0.92); transition: transform var(--t-press-in) var(--ease-out); }
+.ask-send:not(:disabled):hover > .i { translate: 0 -2px; }
+.ask-send:disabled, .ask:has(.ask-input:placeholder-shown) .ask-send { background: var(--bg-active); color: var(--text-tertiary); }
+.ask-send:disabled { cursor: not-allowed; transform: none; }
+
+/* ---------------------------------------------------------------- 패널의 틀과 머리: 표시, 이름, 지금 누가 답하는지 */
+.askp { --bubble: 16px; background: var(--bg); }
+.askp-id { line-height: var(--lh-title); }
+.askp-status { display: inline-flex; align-items: center; gap: 4px; min-width: 0; font-size: var(--fs-xs); color: var(--text-secondary); white-space: nowrap; }
+.askp-status > i { flex: none; width: 8px; height: 8px; border-radius: var(--r-pill); background: var(--success); }
+.askp-status[data-by="model"] { color: var(--accent-text); }
+.askp-status .i { width: 12px; height: 12px; }
+
+/* ---------------------------------------------------------------- 주고받은 말. 한 차례(물음과 답) 안은 붙이고, 차례 사이는 넓힌다 */
+.askp-log { gap: 8px; padding: 16px 12px 24px; overscroll-behavior: contain; mask-image: linear-gradient(to bottom, black calc(100% - 16px), transparent); } /* 묻는 칸 아래로 들어가는 말은 옅어지며 사라진다 */
+.askp-log > * { flex-shrink: 0; min-width: 0; }
+.askp-log > .turn-a + .turn-q { margin-top: 16px; }
+/* 내 말: 오른쪽 말풍선 */
+.askp .turn-q { max-width: 84%; padding: 8px 16px; border-radius: var(--bubble) var(--bubble) 4px var(--bubble); line-height: 24px; }
+.turn-q > p { white-space: pre-wrap; }
+/* 답: 왼쪽에 표시, 그 옆에 첫 줄의 말풍선. 줄 묶음과 가리키는 것은 그 아래에 창의 폭대로 붙는다 */
+.askp .turn-a { display: grid; grid-template-columns: 24px minmax(0, 1fr); gap: 8px; align-items: start; padding: 0; border: 0; border-radius: 0; background: none; }
+.askp .turn-a > * { grid-column: 1 / -1; min-width: 0; }
+.askp .turn-a > .turn-mark { display: grid; grid-column: 1; grid-row: 1; margin-top: 12px; }
+.askp .turn-a > :is(.turn-content, .ans-wait) { grid-column: 2; grid-row: 1; padding: 12px; border: 1px solid var(--border); border-radius: 4px var(--bubble) var(--bubble) var(--bubble); background: var(--bg-raised); font-size: var(--fs-sm); line-height: 1.65; }
+.askp .turn-content .ans-text { font-size: inherit; font-weight: var(--fw-regular, 400); line-height: inherit; white-space: pre-wrap; }
+.askp .turn-content > small { display: block; margin-bottom: 8px; font-size: var(--fs-xs); }
+.askp .turn-a:is([data-kind="unknown"], [data-kind="help"]) > .turn-content { border-style: dashed; }
+/* 줄 묶음: 한 장의 카드. 줄 사이는 선으로 가른다 */
+.askp .turn-a > .ans-rows { gap: 0; margin: 0; overflow: hidden; border: 1px solid var(--border); border-radius: var(--r-dialog); background: var(--bg-raised); }
+.askp .ans-rows > li + li { border-top: 1px solid var(--border); }
+.askp .ans-row { grid-template-columns: 24px minmax(0, 1fr) 16px; min-height: 44px; padding: 12px; border-radius: 0; align-items: start; }
+.askp .ans-t { grid-column: 2; min-width: 0; }
+.askp .ans-end { grid-column: 2; grid-row: 2; flex-wrap: wrap; gap: 4px 12px; min-width: 0; }
+.askp .ans-end:empty { display: none; }
+.askp .ans-row > .i:last-child { grid-column: 3; grid-row: 1; }
+.askp :is(.ans-v, .ans-st) { white-space: normal; overflow-wrap: anywhere; }
+.askp button.ans-row:focus-visible { outline-offset: -2px; }
+.askp .turn-a > .ans-foot { gap: 8px; margin: 0; }
+/* 자료와, 이 답으로 할 일(복사, 다시 묻기). 단추는 답에 올리거나 초점이 들어오면 보이고, 마지막 답에는 늘 보인다 */
+.turn-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; min-height: 28px; padding-left: 4px; font-size: var(--fs-xs); color: var(--text-tertiary); }
+.turn-meta .ans-src { min-width: 0; margin-right: 0; }
+.turn-acts { display: inline-flex; flex: none; gap: 4px; margin-left: auto; opacity: 0; transition: opacity var(--t-fade) var(--ease-out); }
+.turn-a:is(:hover, :focus-within, [data-last]) .turn-acts { opacity: 1; }
+@media (hover: none) { .turn-acts { opacity: 1; } }
+.turn-act { display: inline-flex; align-items: center; gap: 4px; height: 28px; padding: 0 8px; border-radius: var(--r-control); font-size: var(--fs-xs); color: var(--text-secondary); white-space: nowrap; transition: background var(--t-fade) var(--ease-out), color var(--t-fade) var(--ease-out); }
+.turn-act:hover { background: var(--bg-hover); color: var(--text); }
+.turn-act .i { width: 12px; height: 12px; }
+/* 이어서 물을 말 */
+.askp .turn-a > .ans-next { gap: 8px; margin-top: 4px; }
+.askp .turn-a .chip { max-width: 100%; height: auto; min-height: 32px; padding-block: 6px; white-space: normal; text-align: left; overflow-wrap: anywhere; }
+.askp .ans-next .chip { border-color: color-mix(in oklch, var(--accent) 32%, var(--border-strong)); color: var(--accent-text); }
+.askp .ans-next .chip:hover { border-color: var(--accent); background: var(--accent-subtle); }
+
+/* ---------------------------------------------------------------- 답을 기다리는 동안: 점 셋이 차례로 숨 쉰다. 모델을 부르고 있으면 그 이름이 옆에 붙는다 */
+.ans-wait { display: inline-flex; align-items: center; gap: 12px; min-height: 40px; }
+.dots { display: inline-flex; align-items: center; gap: 4px; }
+.dots > i { width: 8px; height: 8px; border-radius: var(--r-pill); background: var(--text-tertiary); opacity: 0.56; animation: chat-dot 1200ms ease-in-out infinite; }
+.dots > i:nth-child(2) { animation-delay: 160ms; }
+.dots > i:nth-child(3) { animation-delay: 320ms; }
+@keyframes chat-dot { 0%, 60%, 100% { opacity: 0.32; translate: 0 0; } 30% { opacity: 1; translate: 0 -2px; } }
+.ans-by { display: inline-flex; align-items: center; gap: 4px; font-size: var(--fs-xs); color: var(--text-secondary); white-space: nowrap; }
+.ans-by .i { width: 12px; height: 12px; }
+:root[data-motion="less"] .dots > i { animation: none !important; }
+@media (prefers-reduced-motion: reduce) { .dots > i { animation: none !important; } }
+
+/* ---------------------------------------------------------------- 새 답이 나타날 때: 말풍선, 줄, 단추가 차례로 올라온다. 다 합쳐 400ms 안에 끝난다 */
+.askp .turn-a[data-new], .askp .turn-a[data-new] .ans-rows li { animation: none; }
+.askp .turn-q[data-kept]:has(+ .turn-a) { animation: none; }
+@keyframes chat-rise { from { opacity: 0; translate: 0 8px; } }
+@media (prefers-reduced-motion: no-preference) {
+  :root:not([data-motion="less"]) .askp .turn-a[data-new] > * { animation: chat-rise 200ms var(--ease-out) backwards; }
+  :root:not([data-motion="less"]) .askp .turn-a[data-new] > .ans-rows { animation-delay: 40ms; }
+  :root:not([data-motion="less"]) .askp .turn-a[data-new] .ans-rows li { animation: fade-in 160ms var(--ease-out) backwards; animation-delay: 120ms; animation-delay: calc(min(sibling-index(), 6) * 20ms + 60ms); }
+  :root:not([data-motion="less"]) .askp .turn-a[data-new] > .ans-foot { animation-delay: 120ms; }
+  :root:not([data-motion="less"]) .askp .turn-a[data-new] > .turn-meta { animation-delay: 160ms; }
+  :root:not([data-motion="less"]) .askp .turn-a[data-new] > .ans-next { animation-delay: 180ms; }
+}
+
+/* ---------------------------------------------------------------- 묻는 칸: 아래에 붙은 둥근 칸. 한 줄에서 다섯 줄까지 자란다 */
+.askp-form { padding: 8px 12px 12px; border-top: 0; background: none; }
+.askp-field { grid-template-columns: minmax(0, 1fr) 32px; align-items: end; padding: 8px 8px 8px 16px; border-radius: 24px; background: var(--bg-raised); box-shadow: 0 2px 8px color-mix(in oklch, var(--scrim) 12%, transparent); }
+.askp-field:focus-within { box-shadow: 0 0 0 4px var(--accent-subtle); }
+.askp-field .ask-input { display: block; width: 100%; height: auto; min-height: 24px; max-height: 120px; margin: 4px 0; padding: 0; overflow-y: auto; resize: none; font-size: var(--fs-sm); line-height: 24px; field-sizing: content; }
+.askp-field .ask-send { border-radius: var(--r-pill); }
+.askp-note { justify-content: center; }
+
+/* ---------------------------------------------------------------- 빈 대화: 인사 한 줄과 바로 누를 수 있는 물음 */
+.askp .askp-empty { justify-items: start; gap: 8px; margin: auto 0; }
+.askp-empty > .logo { margin-bottom: 8px; }
+.askp .askp-sub { margin-top: 0; }
+.askp-starters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; width: 100%; margin-top: 16px; }
+.askp .askp-ex { display: grid; align-content: space-between; justify-content: stretch; justify-items: start; gap: 12px; min-height: 88px; padding: 12px; border-radius: var(--r-dialog); line-height: var(--lh-title); }
+.askp .askp-ex .i { color: var(--accent); }
+.askp-starters > :last-child:nth-child(odd) { grid-column: 1 / -1; grid-auto-flow: column; align-items: center; justify-content: start; min-height: 48px; }

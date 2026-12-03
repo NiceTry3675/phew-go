@@ -1,0 +1,160 @@
+diff --git a/computer-use/native/macos/Sources/ComputerUseProviderKit/ComputerUseRuntimeAccessibility.swift b/computer-use/native/macos/Sources/ComputerUseProviderKit/ComputerUseRuntimeAccessibility.swift
+index 5ea727e..13a0ede 100644
+--- a/computer-use/native/macos/Sources/ComputerUseProviderKit/ComputerUseRuntimeAccessibility.swift
++++ b/computer-use/native/macos/Sources/ComputerUseProviderKit/ComputerUseRuntimeAccessibility.swift
+@@ -89,6 +89,17 @@ extension ComputerUseRuntimeBridge {
+             ]
+         }
+ 
++        PointerFeed.emit(
++            action: tool,
++            point: pointerFeedPoint(
++                operation: operation,
++                elementIndex: elementIndex,
++                snapshot: initialSnapshot
++            ),
++            pid: appDescriptor.pid,
++            windowID: initialSnapshot.targetWindowID
++        )
++
+         var executedRoute = "macos.native"
+         var geometrySampled = false
+         var readbackSampled = false
+@@ -269,6 +280,29 @@ extension ComputerUseRuntimeBridge {
+         return result
+     }
+ 
++    /// Global point of an action's target, for the pointer feed only.
++    private func pointerFeedPoint(
++        operation: [String: Any],
++        elementIndex: String?,
++        snapshot: AppSnapshot
++    ) -> CGPoint? {
++        guard let bounds = snapshot.windowBounds else {
++            return nil
++        }
++        if let elementIndex, let position = Int(elementIndex),
++           let frame = snapshot.elements[position]?.localFrame
++        {
++            return CGPoint(
++                x: bounds.minX + frame.midX,
++                y: bounds.minY + frame.midY
++            )
++        }
++        if let x = double(operation["x"]), let y = double(operation["y"]) {
++            return CGPoint(x: bounds.minX + x, y: bounds.minY + y)
++        }
++        return nil
++    }
++
+     private func postActionTargetWindowAbsentResult(
+         evidence: [String: Any]
+     ) -> [String: Any] {
+diff --git a/computer-use/native/macos/Sources/ComputerUseProviderKit/DesktopRuntime.swift b/computer-use/native/macos/Sources/ComputerUseProviderKit/DesktopRuntime.swift
+index 3d729f9..61ca728 100644
+--- a/computer-use/native/macos/Sources/ComputerUseProviderKit/DesktopRuntime.swift
++++ b/computer-use/native/macos/Sources/ComputerUseProviderKit/DesktopRuntime.swift
+@@ -213,7 +213,9 @@ func captureDesktopImage(
+ 
+             let filter = SCContentFilter(
+                 display: display,
+-                excludingWindows: []
++                excludingWindows: content.windows.filter {
++                    $0.title == PointerFeed.overlayWindowTitle
++                }
+             )
+             let image = try await SCScreenshotManager.captureImage(
+                 contentFilter: filter,
+diff --git a/computer-use/native/macos/Sources/ComputerUseProviderKit/PointerFeed.swift b/computer-use/native/macos/Sources/ComputerUseProviderKit/PointerFeed.swift
+new file mode 100644
+index 0000000..d3bd1be
+--- /dev/null
++++ b/computer-use/native/macos/Sources/ComputerUseProviderKit/PointerFeed.swift
+@@ -0,0 +1,75 @@
++import CoreGraphics
++import Foundation
++
++/// Side channel for a host UI that shows where the agent is acting.
++///
++/// A host opts in by creating the feed file. The provider then appends one
++/// JSON line per targeted action, just before the input is sent. The feed
++/// never enters a tool result, so nothing here is model-visible. Points are
++/// global display points with the origin at the top left of the main display.
++enum PointerFeed {
++    /// Title a host gives its pointer overlay window. Desktop captures leave
++    /// out windows with this title, so the overlay never reaches the model.
++    static let overlayWindowTitle = "HCU Pointer Overlay"
++
++    private static var directory: String {
++        NSHomeDirectory() + "/.hcu"
++    }
++
++    static func emit(
++        action: String,
++        point: CGPoint?,
++        pid: pid_t? = nil,
++        windowID: CGWindowID? = nil
++    ) {
++        let path = directory + "/pointer-feed.jsonl"
++        guard FileManager.default.fileExists(atPath: path),
++              let handle = FileHandle(forWritingAtPath: path)
++        else {
++            return
++        }
++        defer { try? handle.close() }
++
++        var event: [String: Any] = [
++            "action": action,
++            "t": Date().timeIntervalSince1970,
++        ]
++        if let point, point.x.isFinite, point.y.isFinite {
++            event["x"] = Double(point.x)
++            event["y"] = Double(point.y)
++        }
++        if let pid {
++            event["pid"] = Int(pid)
++        }
++        if let windowID {
++            event["window_id"] = Int(windowID)
++        }
++        guard var line = try? JSONSerialization.data(withJSONObject: event) else {
++            return
++        }
++        line.append(0x0A)
++        _ = try? handle.seekToEnd()
++        try? handle.write(contentsOf: line)
++
++        // A host may ask the provider to hold the input briefly so its
++        // pointer can reach the target first. Only pointed actions wait.
++        if event["x"] != nil, let lead = leadTime() {
++            Thread.sleep(forTimeInterval: lead)
++        }
++    }
++
++    private static func leadTime() -> TimeInterval? {
++        guard let raw = try? String(
++                  contentsOfFile: directory + "/pointer-lead-ms",
++                  encoding: .utf8
++              ),
++              let milliseconds = Double(
++                  raw.trimmingCharacters(in: .whitespacesAndNewlines)
++              ),
++              milliseconds > 0
++        else {
++            return nil
++        }
++        return min(milliseconds, 1_000) / 1_000
++    }
++}
+diff --git a/computer-use/native/macos/build.sh b/computer-use/native/macos/build.sh
+index 4007544..8bd288a 100755
+--- a/computer-use/native/macos/build.sh
++++ b/computer-use/native/macos/build.sh
+@@ -102,6 +102,7 @@ elif [[ "${build_driver}" == "swiftc" ]]; then
+     "${runtime_root}/Sources/ComputerUseProviderKit/InputSimulation.swift"
+     "${runtime_root}/Sources/ComputerUseProviderKit/KeyMapping.swift"
+     "${runtime_root}/Sources/ComputerUseProviderKit/Permissions.swift"
++    "${runtime_root}/Sources/ComputerUseProviderKit/PointerFeed.swift"
+     "${runtime_root}/Sources/ComputerUseProviderKit/PostInputObservation.swift"
+     "${runtime_root}/Sources/ComputerUseProviderKit/ProviderLineTransport.swift"
+     "${runtime_root}/Sources/ComputerUseProviderKit/ProviderObjectIdentity.swift"

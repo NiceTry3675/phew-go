@@ -1,0 +1,4030 @@
+{
+ "generated": "2026-11-28T22:28:39+09:00",
+ "quick": false,
+ "command": "python scripts/evaluate.py",
+ "env": {
+  "os": "Windows 10",
+  "python": "3.11.9",
+  "browser": "158",
+  "cpus": 16,
+  "clockStepMs": 0.1,
+  "pages": [
+   "tests/eval/",
+   "tests/eval/ask.html",
+   "tests/eval/soak.html"
+  ]
+ },
+ "app": {
+  "cards": 25,
+  "people": 9,
+  "projects": 4
+ },
+ "kinds": [
+  "now",
+  "person",
+  "project",
+  "away",
+  "cover",
+  "gap",
+  "schedule",
+  "clash",
+  "spare",
+  "todo",
+  "knowledge",
+  "help",
+  "unknown"
+ ],
+ "router": {
+  "minCover": 0.45,
+  "calibrated": {
+   "threshold": 0.45,
+   "band": [
+    0.4,
+    0.5
+   ]
+  },
+  "cards": 10,
+  "dev": {
+   "n": 40,
+   "answerable": 23,
+   "correct": 40,
+   "accuracy": {
+    "k": 40,
+    "n": 40,
+    "rate": 1.0,
+    "ci95": [
+     0.9124,
+     1.0
+    ]
+   },
+   "autoAnswers": 23,
+   "wrongAuto": 0,
+   "wrongAutoOfAuto": {
+    "k": 0,
+    "n": 23,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.1431
+    ]
+   },
+   "confusion": {
+    "answer": {
+     "answer_right": 23
+    },
+    "delegate": {
+     "delegate": 13
+    },
+    "call": {
+     "call": 4
+    }
+   },
+   "sweep": [
+    {
+     "t": 0,
+     "answered": 30,
+     "rightAuto": 22,
+     "wrongAuto": 8,
+     "correct": 32,
+     "risk": 0.2667,
+     "coverage": 0.9565,
+     "accuracy": 0.8
+    },
+    {
+     "t": 0.05,
+     "answered": 29,
+     "rightAuto": 22,
+     "wrongAuto": 7,
+     "correct": 33,
+     "risk": 0.2414,
+     "coverage": 0.9565,
+     "accuracy": 0.825
+    },
+    {
+     "t": 0.1,
+     "answered": 27,
+     "rightAuto": 22,
+     "wrongAuto": 5,
+     "correct": 35,
+     "risk": 0.1852,
+     "coverage": 0.9565,
+     "accuracy": 0.875
+    },
+    {
+     "t": 0.15,
+     "answered": 27,
+     "rightAuto": 22,
+     "wrongAuto": 5,
+     "correct": 35,
+     "risk": 0.1852,
+     "coverage": 0.9565,
+     "accuracy": 0.875
+    },
+    {
+     "t": 0.2,
+     "answered": 26,
+     "rightAuto": 22,
+     "wrongAuto": 4,
+     "correct": 36,
+     "risk": 0.1538,
+     "coverage": 0.9565,
+     "accuracy": 0.9
+    },
+    {
+     "t": 0.25,
+     "answered": 26,
+     "rightAuto": 22,
+     "wrongAuto": 4,
+     "correct": 36,
+     "risk": 0.1538,
+     "coverage": 0.9565,
+     "accuracy": 0.9
+    },
+    {
+     "t": 0.3,
+     "answered": 25,
+     "rightAuto": 22,
+     "wrongAuto": 3,
+     "correct": 37,
+     "risk": 0.12,
+     "coverage": 0.9565,
+     "accuracy": 0.925
+    },
+    {
+     "t": 0.35,
+     "answered": 24,
+     "rightAuto": 22,
+     "wrongAuto": 2,
+     "correct": 38,
+     "risk": 0.0833,
+     "coverage": 0.9565,
+     "accuracy": 0.95
+    },
+    {
+     "t": 0.4,
+     "answered": 23,
+     "rightAuto": 23,
+     "wrongAuto": 0,
+     "correct": 40,
+     "risk": 0.0,
+     "coverage": 1.0,
+     "accuracy": 1.0
+    },
+    {
+     "t": 0.45,
+     "answered": 23,
+     "rightAuto": 23,
+     "wrongAuto": 0,
+     "correct": 40,
+     "risk": 0.0,
+     "coverage": 1.0,
+     "accuracy": 1.0
+    },
+    {
+     "t": 0.5,
+     "answered": 23,
+     "rightAuto": 23,
+     "wrongAuto": 0,
+     "correct": 40,
+     "risk": 0.0,
+     "coverage": 1.0,
+     "accuracy": 1.0
+    },
+    {
+     "t": 0.55,
+     "answered": 22,
+     "rightAuto": 22,
+     "wrongAuto": 0,
+     "correct": 39,
+     "risk": 0.0,
+     "coverage": 0.9565,
+     "accuracy": 0.975
+    },
+    {
+     "t": 0.6,
+     "answered": 21,
+     "rightAuto": 21,
+     "wrongAuto": 0,
+     "correct": 38,
+     "risk": 0.0,
+     "coverage": 0.913,
+     "accuracy": 0.95
+    },
+    {
+     "t": 0.65,
+     "answered": 19,
+     "rightAuto": 19,
+     "wrongAuto": 0,
+     "correct": 36,
+     "risk": 0.0,
+     "coverage": 0.8261,
+     "accuracy": 0.9
+    },
+    {
+     "t": 0.7,
+     "answered": 19,
+     "rightAuto": 19,
+     "wrongAuto": 0,
+     "correct": 36,
+     "risk": 0.0,
+     "coverage": 0.8261,
+     "accuracy": 0.9
+    },
+    {
+     "t": 0.75,
+     "answered": 17,
+     "rightAuto": 17,
+     "wrongAuto": 0,
+     "correct": 34,
+     "risk": 0.0,
+     "coverage": 0.7391,
+     "accuracy": 0.85
+    },
+    {
+     "t": 0.8,
+     "answered": 16,
+     "rightAuto": 16,
+     "wrongAuto": 0,
+     "correct": 33,
+     "risk": 0.0,
+     "coverage": 0.6957,
+     "accuracy": 0.825
+    },
+    {
+     "t": 0.85,
+     "answered": 16,
+     "rightAuto": 16,
+     "wrongAuto": 0,
+     "correct": 33,
+     "risk": 0.0,
+     "coverage": 0.6957,
+     "accuracy": 0.825
+    },
+    {
+     "t": 0.9,
+     "answered": 15,
+     "rightAuto": 15,
+     "wrongAuto": 0,
+     "correct": 32,
+     "risk": 0.0,
+     "coverage": 0.6522,
+     "accuracy": 0.8
+    },
+    {
+     "t": 0.95,
+     "answered": 15,
+     "rightAuto": 15,
+     "wrongAuto": 0,
+     "correct": 32,
+     "risk": 0.0,
+     "coverage": 0.6522,
+     "accuracy": 0.8
+    },
+    {
+     "t": 1,
+     "answered": 14,
+     "rightAuto": 14,
+     "wrongAuto": 0,
+     "correct": 31,
+     "risk": 0.0,
+     "coverage": 0.6087,
+     "accuracy": 0.775
+    }
+   ],
+   "latencyMs": {
+    "n": 40,
+    "p50": 3.7,
+    "p95": 4.167,
+    "p99": 4.233,
+    "max": 4.233,
+    "mean": 3.381
+   },
+   "failures": []
+  },
+  "heldout": {
+   "n": 22,
+   "answerable": 13,
+   "correct": 17,
+   "accuracy": {
+    "k": 17,
+    "n": 22,
+    "rate": 0.7727,
+    "ci95": [
+     0.5656,
+     0.8988
+    ]
+   },
+   "autoAnswers": 8,
+   "wrongAuto": 0,
+   "wrongAutoOfAuto": {
+    "k": 0,
+    "n": 8,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "confusion": {
+    "answer": {
+     "delegate": 5,
+     "answer_right": 8
+    },
+    "delegate": {
+     "delegate": 7
+    },
+    "call": {
+     "call": 2
+    }
+   },
+   "sweep": [
+    {
+     "t": 0,
+     "answered": 18,
+     "rightAuto": 11,
+     "wrongAuto": 7,
+     "correct": 15,
+     "risk": 0.3889,
+     "coverage": 0.8462,
+     "accuracy": 0.6818
+    },
+    {
+     "t": 0.05,
+     "answered": 18,
+     "rightAuto": 11,
+     "wrongAuto": 7,
+     "correct": 15,
+     "risk": 0.3889,
+     "coverage": 0.8462,
+     "accuracy": 0.6818
+    },
+    {
+     "t": 0.1,
+     "answered": 17,
+     "rightAuto": 11,
+     "wrongAuto": 6,
+     "correct": 16,
+     "risk": 0.3529,
+     "coverage": 0.8462,
+     "accuracy": 0.7273
+    },
+    {
+     "t": 0.15,
+     "answered": 16,
+     "rightAuto": 11,
+     "wrongAuto": 5,
+     "correct": 17,
+     "risk": 0.3125,
+     "coverage": 0.8462,
+     "accuracy": 0.7727
+    },
+    {
+     "t": 0.2,
+     "answered": 12,
+     "rightAuto": 10,
+     "wrongAuto": 2,
+     "correct": 19,
+     "risk": 0.1667,
+     "coverage": 0.7692,
+     "accuracy": 0.8636
+    },
+    {
+     "t": 0.25,
+     "answered": 12,
+     "rightAuto": 10,
+     "wrongAuto": 2,
+     "correct": 19,
+     "risk": 0.1667,
+     "coverage": 0.7692,
+     "accuracy": 0.8636
+    },
+    {
+     "t": 0.3,
+     "answered": 12,
+     "rightAuto": 10,
+     "wrongAuto": 2,
+     "correct": 19,
+     "risk": 0.1667,
+     "coverage": 0.7692,
+     "accuracy": 0.8636
+    },
+    {
+     "t": 0.35,
+     "answered": 11,
+     "rightAuto": 10,
+     "wrongAuto": 1,
+     "correct": 19,
+     "risk": 0.0909,
+     "coverage": 0.7692,
+     "accuracy": 0.8636
+    },
+    {
+     "t": 0.4,
+     "answered": 10,
+     "rightAuto": 9,
+     "wrongAuto": 1,
+     "correct": 18,
+     "risk": 0.1,
+     "coverage": 0.6923,
+     "accuracy": 0.8182
+    },
+    {
+     "t": 0.45,
+     "answered": 8,
+     "rightAuto": 8,
+     "wrongAuto": 0,
+     "correct": 17,
+     "risk": 0.0,
+     "coverage": 0.6154,
+     "accuracy": 0.7727
+    },
+    {
+     "t": 0.5,
+     "answered": 7,
+     "rightAuto": 7,
+     "wrongAuto": 0,
+     "correct": 16,
+     "risk": 0.0,
+     "coverage": 0.5385,
+     "accuracy": 0.7273
+    },
+    {
+     "t": 0.55,
+     "answered": 7,
+     "rightAuto": 7,
+     "wrongAuto": 0,
+     "correct": 16,
+     "risk": 0.0,
+     "coverage": 0.5385,
+     "accuracy": 0.7273
+    },
+    {
+     "t": 0.6,
+     "answered": 6,
+     "rightAuto": 6,
+     "wrongAuto": 0,
+     "correct": 15,
+     "risk": 0.0,
+     "coverage": 0.4615,
+     "accuracy": 0.6818
+    },
+    {
+     "t": 0.65,
+     "answered": 5,
+     "rightAuto": 5,
+     "wrongAuto": 0,
+     "correct": 14,
+     "risk": 0.0,
+     "coverage": 0.3846,
+     "accuracy": 0.6364
+    },
+    {
+     "t": 0.7,
+     "answered": 3,
+     "rightAuto": 3,
+     "wrongAuto": 0,
+     "correct": 12,
+     "risk": 0.0,
+     "coverage": 0.2308,
+     "accuracy": 0.5455
+    },
+    {
+     "t": 0.75,
+     "answered": 2,
+     "rightAuto": 2,
+     "wrongAuto": 0,
+     "correct": 11,
+     "risk": 0.0,
+     "coverage": 0.1538,
+     "accuracy": 0.5
+    },
+    {
+     "t": 0.8,
+     "answered": 1,
+     "rightAuto": 1,
+     "wrongAuto": 0,
+     "correct": 10,
+     "risk": 0.0,
+     "coverage": 0.0769,
+     "accuracy": 0.4545
+    },
+    {
+     "t": 0.85,
+     "answered": 1,
+     "rightAuto": 1,
+     "wrongAuto": 0,
+     "correct": 10,
+     "risk": 0.0,
+     "coverage": 0.0769,
+     "accuracy": 0.4545
+    },
+    {
+     "t": 0.9,
+     "answered": 1,
+     "rightAuto": 1,
+     "wrongAuto": 0,
+     "correct": 10,
+     "risk": 0.0,
+     "coverage": 0.0769,
+     "accuracy": 0.4545
+    },
+    {
+     "t": 0.95,
+     "answered": 1,
+     "rightAuto": 1,
+     "wrongAuto": 0,
+     "correct": 10,
+     "risk": 0.0,
+     "coverage": 0.0769,
+     "accuracy": 0.4545
+    },
+    {
+     "t": 1,
+     "answered": 1,
+     "rightAuto": 1,
+     "wrongAuto": 0,
+     "correct": 10,
+     "risk": 0.0,
+     "coverage": 0.0769,
+     "accuracy": 0.4545
+    }
+   ],
+   "latencyMs": {
+    "n": 22,
+    "p50": 3.867,
+    "p95": 4.667,
+    "p99": 6.733,
+    "max": 6.733,
+    "mean": 3.733
+   },
+   "failures": [
+    {
+     "i": 0,
+     "q": "결제 QA 끝나면 뭐부터 하면 돼요?",
+     "expected": "answer",
+     "got": "delegate",
+     "ok": false,
+     "wrongAuto": false,
+     "cite": "",
+     "gold": "k1#next|steps"
+    },
+    {
+     "i": 3,
+     "q": "체크리스트 초안이랑 최신본 중에 어느 게 맞아요?",
+     "expected": "answer",
+     "got": "delegate",
+     "ok": false,
+     "wrongAuto": false,
+     "cite": "",
+     "gold": "k3#cautions"
+    },
+    {
+     "i": 4,
+     "q": "4.2 출시 점검은 누구랑 해요?",
+     "expected": "answer",
+     "got": "delegate",
+     "ok": false,
+     "wrongAuto": false,
+     "cite": "",
+     "gold": "k4#steps"
+    },
+    {
+     "i": 5,
+     "q": "4.2 스토어 제출 승인은 누구예요?",
+     "expected": "answer",
+     "got": "delegate",
+     "ok": false,
+     "wrongAuto": false,
+     "cite": "",
+     "gold": "k4#approver"
+    },
+    {
+     "i": 7,
+     "q": "결제 집계는 누가 받아요?",
+     "expected": "answer",
+     "got": "delegate",
+     "ok": false,
+     "wrongAuto": false,
+     "cite": "",
+     "gold": "k6#approver|done|next"
+    }
+   ]
+  }
+ },
+ "ask": {
+  "heldout": {
+   "n": 82,
+   "accuracy": {
+    "k": 82,
+    "n": 82,
+    "rate": 1.0,
+    "ci95": [
+     0.9552,
+     1.0
+    ]
+   },
+   "lenient": {
+    "k": 82,
+    "n": 82,
+    "rate": 1.0,
+    "ci95": [
+     0.9552,
+     1.0
+    ]
+   },
+   "ambiguous": 8,
+   "unknown": {
+    "k": 5,
+    "n": 82,
+    "rate": 0.061,
+    "ci95": [
+     0.0263,
+     0.1349
+    ]
+   },
+   "unknownWrong": {
+    "k": 0,
+    "n": 77,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0475
+    ]
+   },
+   "errors": 0,
+   "badShape": 0,
+   "relabeled": [
+    {
+     "id": "h66",
+     "was": "check.cardsAny 가 k1, k10 이었다. 이 파일은 src/data.js 에서 k1 에만 있어서 k10 을 뺐다 (종류 라벨은 그대로)"
+    }
+   ],
+   "structure": {
+    "all": {
+     "k": 49,
+     "n": 51,
+     "rate": 0.9608,
+     "ci95": [
+      0.8678,
+      0.9892
+     ]
+    },
+    "kindCorrect": {
+     "k": 49,
+     "n": 51,
+     "rate": 0.9608,
+     "ci95": [
+      0.8678,
+      0.9892
+     ]
+    },
+    "byCheck": {
+     "cards": {
+      "k": 4,
+      "n": 4,
+      "rate": 1.0,
+      "ci95": [
+       0.5101,
+       1.0
+      ]
+     },
+     "cardsAny": {
+      "k": 11,
+      "n": 13,
+      "rate": 0.8462,
+      "ci95": [
+       0.5777,
+       0.9567
+      ]
+     },
+     "date": {
+      "k": 4,
+      "n": 4,
+      "rate": 1.0,
+      "ci95": [
+       0.5101,
+       1.0
+      ]
+     },
+     "day": {
+      "k": 5,
+      "n": 5,
+      "rate": 1.0,
+      "ci95": [
+       0.5655,
+       1.0
+      ]
+     },
+     "num": {
+      "k": 5,
+      "n": 5,
+      "rate": 1.0,
+      "ci95": [
+       0.5655,
+       1.0
+      ]
+     },
+     "person": {
+      "k": 11,
+      "n": 11,
+      "rate": 1.0,
+      "ci95": [
+       0.7412,
+       1.0
+      ]
+     },
+     "project": {
+      "k": 7,
+      "n": 7,
+      "rate": 1.0,
+      "ci95": [
+       0.6457,
+       1.0
+      ]
+     },
+     "who": {
+      "k": 18,
+      "n": 18,
+      "rate": 1.0,
+      "ci95": [
+       0.8241,
+       1.0
+      ]
+     }
+    }
+   },
+   "perKind": {
+    "now": {
+     "support": 6,
+     "predicted": 6,
+     "tp": 6,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "person": {
+     "support": 6,
+     "predicted": 6,
+     "tp": 6,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "project": {
+     "support": 6,
+     "predicted": 6,
+     "tp": 6,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "away": {
+     "support": 7,
+     "predicted": 7,
+     "tp": 7,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "cover": {
+     "support": 7,
+     "predicted": 7,
+     "tp": 7,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "gap": {
+     "support": 6,
+     "predicted": 6,
+     "tp": 6,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "schedule": {
+     "support": 7,
+     "predicted": 7,
+     "tp": 7,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "clash": {
+     "support": 6,
+     "predicted": 6,
+     "tp": 6,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "spare": {
+     "support": 7,
+     "predicted": 7,
+     "tp": 7,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "todo": {
+     "support": 6,
+     "predicted": 6,
+     "tp": 6,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "knowledge": {
+     "support": 8,
+     "predicted": 8,
+     "tp": 8,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "help": {
+     "support": 5,
+     "predicted": 5,
+     "tp": 5,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "unknown": {
+     "support": 5,
+     "predicted": 5,
+     "tp": 5,
+     "precision": 1.0,
+     "recall": 1.0
+    }
+   },
+   "confusion": {
+    "now": {
+     "now": 6
+    },
+    "person": {
+     "person": 6
+    },
+    "project": {
+     "project": 6
+    },
+    "away": {
+     "away": 7
+    },
+    "cover": {
+     "cover": 7
+    },
+    "gap": {
+     "gap": 6
+    },
+    "schedule": {
+     "schedule": 7
+    },
+    "clash": {
+     "clash": 6
+    },
+    "spare": {
+     "spare": 7
+    },
+    "todo": {
+     "todo": 6
+    },
+    "knowledge": {
+     "knowledge": 8
+    },
+    "help": {
+     "help": 5
+    },
+    "unknown": {
+     "unknown": 5
+    }
+   },
+   "latencyMs": {
+    "n": 82,
+    "p50": 0.42,
+    "p95": 10.79,
+    "p99": 11.5,
+    "max": 11.5,
+    "mean": 1.669
+   },
+   "latencyReps": 10,
+   "failures": [],
+   "structureFailures": [
+    {
+     "id": "h66",
+     "q": "QA 결과 정리 양식 어디 있어?",
+     "kindOk": true,
+     "got": "knowledge",
+     "failed": [
+      "cardsAny"
+     ]
+    },
+    {
+     "id": "h69",
+     "q": "체크리스트 최신본이 어느 문서야",
+     "kindOk": true,
+     "got": "knowledge",
+     "failed": [
+      "cardsAny"
+     ]
+    }
+   ]
+  },
+  "dev": {
+   "n": 67,
+   "accuracy": {
+    "k": 67,
+    "n": 67,
+    "rate": 1.0,
+    "ci95": [
+     0.9458,
+     1.0
+    ]
+   },
+   "lenient": {
+    "k": 67,
+    "n": 67,
+    "rate": 1.0,
+    "ci95": [
+     0.9458,
+     1.0
+    ]
+   },
+   "ambiguous": 4,
+   "unknown": {
+    "k": 3,
+    "n": 67,
+    "rate": 0.0448,
+    "ci95": [
+     0.0153,
+     0.1236
+    ]
+   },
+   "unknownWrong": {
+    "k": 0,
+    "n": 64,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0566
+    ]
+   },
+   "errors": 0,
+   "badShape": 0,
+   "relabeled": [],
+   "structure": {
+    "all": {
+     "k": 46,
+     "n": 46,
+     "rate": 1.0,
+     "ci95": [
+      0.9229,
+      1.0
+     ]
+    },
+    "kindCorrect": {
+     "k": 46,
+     "n": 46,
+     "rate": 1.0,
+     "ci95": [
+      0.9229,
+      1.0
+     ]
+    },
+    "byCheck": {
+     "cards": {
+      "k": 3,
+      "n": 3,
+      "rate": 1.0,
+      "ci95": [
+       0.4385,
+       1.0
+      ]
+     },
+     "cardsAny": {
+      "k": 10,
+      "n": 10,
+      "rate": 1.0,
+      "ci95": [
+       0.7225,
+       1.0
+      ]
+     },
+     "date": {
+      "k": 4,
+      "n": 4,
+      "rate": 1.0,
+      "ci95": [
+       0.5101,
+       1.0
+      ]
+     },
+     "day": {
+      "k": 8,
+      "n": 8,
+      "rate": 1.0,
+      "ci95": [
+       0.6756,
+       1.0
+      ]
+     },
+     "num": {
+      "k": 4,
+      "n": 4,
+      "rate": 1.0,
+      "ci95": [
+       0.5101,
+       1.0
+      ]
+     },
+     "person": {
+      "k": 13,
+      "n": 13,
+      "rate": 1.0,
+      "ci95": [
+       0.7719,
+       1.0
+      ]
+     },
+     "project": {
+      "k": 8,
+      "n": 8,
+      "rate": 1.0,
+      "ci95": [
+       0.6756,
+       1.0
+      ]
+     },
+     "who": {
+      "k": 14,
+      "n": 14,
+      "rate": 1.0,
+      "ci95": [
+       0.7847,
+       1.0
+      ]
+     }
+    }
+   },
+   "perKind": {
+    "now": {
+     "support": 5,
+     "predicted": 5,
+     "tp": 5,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "person": {
+     "support": 6,
+     "predicted": 6,
+     "tp": 6,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "project": {
+     "support": 5,
+     "predicted": 5,
+     "tp": 5,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "away": {
+     "support": 6,
+     "predicted": 6,
+     "tp": 6,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "cover": {
+     "support": 6,
+     "predicted": 6,
+     "tp": 6,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "gap": {
+     "support": 6,
+     "predicted": 6,
+     "tp": 6,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "schedule": {
+     "support": 7,
+     "predicted": 7,
+     "tp": 7,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "clash": {
+     "support": 4,
+     "predicted": 4,
+     "tp": 4,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "spare": {
+     "support": 5,
+     "predicted": 5,
+     "tp": 5,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "todo": {
+     "support": 5,
+     "predicted": 5,
+     "tp": 5,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "knowledge": {
+     "support": 6,
+     "predicted": 6,
+     "tp": 6,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "help": {
+     "support": 3,
+     "predicted": 3,
+     "tp": 3,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "unknown": {
+     "support": 3,
+     "predicted": 3,
+     "tp": 3,
+     "precision": 1.0,
+     "recall": 1.0
+    }
+   },
+   "confusion": {
+    "now": {
+     "now": 5
+    },
+    "person": {
+     "person": 6
+    },
+    "project": {
+     "project": 5
+    },
+    "away": {
+     "away": 6
+    },
+    "cover": {
+     "cover": 6
+    },
+    "gap": {
+     "gap": 6
+    },
+    "schedule": {
+     "schedule": 7
+    },
+    "clash": {
+     "clash": 4
+    },
+    "spare": {
+     "spare": 5
+    },
+    "todo": {
+     "todo": 5
+    },
+    "knowledge": {
+     "knowledge": 6
+    },
+    "help": {
+     "help": 3
+    },
+    "unknown": {
+     "unknown": 3
+    }
+   },
+   "latencyMs": {
+    "n": 67,
+    "p50": 0.38,
+    "p95": 12.02,
+    "p99": 15.71,
+    "max": 15.71,
+    "mean": 1.685
+   },
+   "latencyReps": 10,
+   "failures": [],
+   "structureFailures": []
+  },
+  "blind": {
+   "n": 60,
+   "accuracy": {
+    "k": 28,
+    "n": 60,
+    "rate": 0.4667,
+    "ci95": [
+     0.3463,
+     0.5911
+    ]
+   },
+   "lenient": {
+    "k": 31,
+    "n": 60,
+    "rate": 0.5167,
+    "ci95": [
+     0.3931,
+     0.6382
+    ]
+   },
+   "ambiguous": 13,
+   "unknown": {
+    "k": 12,
+    "n": 60,
+    "rate": 0.2,
+    "ci95": [
+     0.1183,
+     0.3178
+    ]
+   },
+   "unknownWrong": {
+    "k": 11,
+    "n": 56,
+    "rate": 0.1964,
+    "ci95": [
+     0.1134,
+     0.3184
+    ]
+   },
+   "errors": 0,
+   "badShape": 0,
+   "relabeled": [],
+   "structure": {
+    "all": {
+     "k": 29,
+     "n": 45,
+     "rate": 0.6444,
+     "ci95": [
+      0.4984,
+      0.7678
+     ]
+    },
+    "kindCorrect": {
+     "k": 24,
+     "n": 26,
+     "rate": 0.9231,
+     "ci95": [
+      0.7586,
+      0.9786
+     ]
+    },
+    "byCheck": {
+     "cards": {
+      "k": 4,
+      "n": 6,
+      "rate": 0.6667,
+      "ci95": [
+       0.3,
+       0.9032
+      ]
+     },
+     "cardsAny": {
+      "k": 12,
+      "n": 15,
+      "rate": 0.8,
+      "ci95": [
+       0.5481,
+       0.9295
+      ]
+     },
+     "date": {
+      "k": 6,
+      "n": 8,
+      "rate": 0.75,
+      "ci95": [
+       0.4093,
+       0.9285
+      ]
+     },
+     "day": {
+      "k": 3,
+      "n": 4,
+      "rate": 0.75,
+      "ci95": [
+       0.3006,
+       0.9544
+      ]
+     },
+     "num": {
+      "k": 1,
+      "n": 4,
+      "rate": 0.25,
+      "ci95": [
+       0.0456,
+       0.6994
+      ]
+     },
+     "person": {
+      "k": 7,
+      "n": 9,
+      "rate": 0.7778,
+      "ci95": [
+       0.4526,
+       0.9368
+      ]
+     },
+     "project": {
+      "k": 4,
+      "n": 6,
+      "rate": 0.6667,
+      "ci95": [
+       0.3,
+       0.9032
+      ]
+     },
+     "who": {
+      "k": 4,
+      "n": 10,
+      "rate": 0.4,
+      "ci95": [
+       0.1682,
+       0.6873
+      ]
+     }
+    }
+   },
+   "perKind": {
+    "now": {
+     "support": 4,
+     "predicted": 3,
+     "tp": 2,
+     "precision": 0.6667,
+     "recall": 0.5
+    },
+    "person": {
+     "support": 5,
+     "predicted": 3,
+     "tp": 3,
+     "precision": 1.0,
+     "recall": 0.6
+    },
+    "project": {
+     "support": 5,
+     "predicted": 3,
+     "tp": 2,
+     "precision": 0.6667,
+     "recall": 0.4
+    },
+    "away": {
+     "support": 5,
+     "predicted": 4,
+     "tp": 3,
+     "precision": 0.75,
+     "recall": 0.6
+    },
+    "cover": {
+     "support": 5,
+     "predicted": 4,
+     "tp": 3,
+     "precision": 0.75,
+     "recall": 0.6
+    },
+    "gap": {
+     "support": 4,
+     "predicted": 2,
+     "tp": 2,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "schedule": {
+     "support": 5,
+     "predicted": 7,
+     "tp": 5,
+     "precision": 0.7143,
+     "recall": 1.0
+    },
+    "clash": {
+     "support": 4,
+     "predicted": 1,
+     "tp": 1,
+     "precision": 1.0,
+     "recall": 0.25
+    },
+    "spare": {
+     "support": 5,
+     "predicted": 1,
+     "tp": 1,
+     "precision": 1.0,
+     "recall": 0.2
+    },
+    "todo": {
+     "support": 4,
+     "predicted": 2,
+     "tp": 1,
+     "precision": 0.5,
+     "recall": 0.25
+    },
+    "knowledge": {
+     "support": 6,
+     "predicted": 18,
+     "tp": 4,
+     "precision": 0.2222,
+     "recall": 0.6667
+    },
+    "help": {
+     "support": 4,
+     "predicted": 0,
+     "tp": 0,
+     "precision": null,
+     "recall": 0.0
+    },
+    "unknown": {
+     "support": 4,
+     "predicted": 12,
+     "tp": 1,
+     "precision": 0.0833,
+     "recall": 0.25
+    }
+   },
+   "confusion": {
+    "now": {
+     "unknown": 1,
+     "knowledge": 1,
+     "now": 2
+    },
+    "person": {
+     "unknown": 2,
+     "person": 3
+    },
+    "project": {
+     "now": 1,
+     "knowledge": 2,
+     "project": 2
+    },
+    "away": {
+     "unknown": 1,
+     "away": 3,
+     "knowledge": 1
+    },
+    "cover": {
+     "knowledge": 1,
+     "away": 1,
+     "cover": 3
+    },
+    "gap": {
+     "gap": 2,
+     "unknown": 1,
+     "cover": 1
+    },
+    "schedule": {
+     "schedule": 5
+    },
+    "clash": {
+     "knowledge": 2,
+     "schedule": 1,
+     "clash": 1
+    },
+    "spare": {
+     "unknown": 2,
+     "knowledge": 2,
+     "spare": 1
+    },
+    "todo": {
+     "unknown": 2,
+     "todo": 1,
+     "knowledge": 1
+    },
+    "knowledge": {
+     "knowledge": 4,
+     "schedule": 1,
+     "project": 1
+    },
+    "help": {
+     "knowledge": 1,
+     "todo": 1,
+     "unknown": 2
+    },
+    "unknown": {
+     "knowledge": 3,
+     "unknown": 1
+    }
+   },
+   "latencyMs": {
+    "n": 60,
+    "p50": 0.59,
+    "p95": 14.34,
+    "p99": 14.63,
+    "max": 14.63,
+    "mean": 6.263
+   },
+   "latencyReps": 10,
+   "failures": [
+    {
+     "id": "b01",
+     "q": "다들 지금 뭐 붙잡고 있어",
+     "me": "jiwoo",
+     "day": "2026-11-27",
+     "expected": "now",
+     "accept": [],
+     "got": "unknown"
+    },
+    {
+     "id": "b02",
+     "q": "팀원별로 지금 하는 일 정리해줘",
+     "me": "doyun",
+     "day": "2026-11-27",
+     "expected": "now",
+     "accept": [],
+     "got": "knowledge"
+    },
+    {
+     "id": "b05",
+     "q": "수아 님 손에 있는 일 다 뽑아줘",
+     "me": "jiwoo",
+     "day": "2026-11-27",
+     "expected": "person",
+     "accept": [],
+     "got": "unknown"
+    },
+    {
+     "id": "b07",
+     "q": "태오 님 뭐뭐 들고 있지",
+     "me": "doyun",
+     "day": "2026-11-27",
+     "expected": "person",
+     "accept": [],
+     "got": "unknown"
+    },
+    {
+     "id": "b10",
+     "q": "결제 쪽 프로젝트 잘 굴러가고 있어?",
+     "me": "jiwoo",
+     "day": "2026-11-27",
+     "expected": "project",
+     "accept": [],
+     "got": "now"
+    },
+    {
+     "id": "b11",
+     "q": "4.2 출시 준비 몇 프로 됐어",
+     "me": "jiwoo",
+     "day": "2026-11-27",
+     "expected": "project",
+     "accept": [],
+     "got": "knowledge"
+    },
+    {
+     "id": "b14",
+     "q": "모바일 4.2 지금 순조로워?",
+     "me": "jiwoo",
+     "day": "2026-12-02",
+     "expected": "project",
+     "accept": [],
+     "got": "knowledge"
+    },
+    {
+     "id": "b15",
+     "q": "세린 님 며칠에 다시 나와?",
+     "me": "jiwoo",
+     "day": "2026-12-07",
+     "expected": "away",
+     "accept": [
+      "person"
+     ],
+     "got": "unknown"
+    },
+    {
+     "id": "b17",
+     "q": "12월 8일에 빠지는 사람 있어?",
+     "me": "jiwoo",
+     "day": "2026-11-27",
+     "expected": "away",
+     "accept": [],
+     "got": "knowledge"
+    },
+    {
+     "id": "b20",
+     "q": "민재 님 갑자기 아프면 스토어 제출 어떻게 돼",
+     "me": "jiwoo",
+     "day": "2026-11-27",
+     "expected": "cover",
+     "accept": [
+      "knowledge"
+     ],
+     "got": "knowledge"
+    },
+    {
+     "id": "b21",
+     "q": "태오 님 휴가 내면 뭐가 막혀",
+     "me": "jiwoo",
+     "day": "2026-11-27",
+     "expected": "cover",
+     "accept": [],
+     "got": "away"
+    },
+    {
+     "id": "b26",
+     "q": "대타 못 구한 일 있어?",
+     "me": "jiwoo",
+     "day": "2026-12-02",
+     "expected": "gap",
+     "accept": [],
+     "got": "unknown"
+    },
+    {
+     "id": "b28",
+     "q": "누가 빠지면 그대로 멈추는 일 정리해줘",
+     "me": "doyun",
+     "day": "2026-11-27",
+     "expected": "gap",
+     "accept": [
+      "cover"
+     ],
+     "got": "cover"
+    },
+    {
+     "id": "b34",
+     "q": "몸이 두 개여야 되는 사람 있나",
+     "me": "jiwoo",
+     "day": "2026-11-27",
+     "expected": "clash",
+     "accept": [],
+     "got": "knowledge"
+    },
+    {
+     "id": "b35",
+     "q": "QA 점검이랑 출시 점검 시간 부딪히지 않아?",
+     "me": "jiwoo",
+     "day": "2026-11-27",
+     "expected": "clash",
+     "accept": [
+      "schedule",
+      "knowledge"
+     ],
+     "got": "knowledge"
+    },
+    {
+     "id": "b36",
+     "q": "일정 중복 체크해줘",
+     "me": "doyun",
+     "day": "2026-11-27",
+     "expected": "clash",
+     "accept": [],
+     "got": "schedule"
+    },
+    {
+     "id": "b38",
+     "q": "일 하나 더 얹어도 되는 사람 누구",
+     "me": "jiwoo",
+     "day": "2026-11-27",
+     "expected": "spare",
+     "accept": [],
+     "got": "unknown"
+    },
+    {
+     "id": "b39",
+     "q": "업무량 제일 빡빡한 사람",
+     "me": "jiwoo",
+     "day": "2026-11-27",
+     "expected": "spare",
+     "accept": [],
+     "got": "knowledge"
+    },
+    {
+     "id": "b40",
+     "q": "수아 님 다음 주에 몇 시간 비어",
+     "me": "jiwoo",
+     "day": "2026-11-27",
+     "expected": "spare",
+     "accept": [],
+     "got": "knowledge"
+    },
+    {
+     "id": "b41",
+     "q": "하린 님 지금 일 너무 많은 거 아냐?",
+     "me": "jiwoo",
+     "day": "2026-12-02",
+     "expected": "spare",
+     "accept": [
+      "person"
+     ],
+     "got": "unknown"
+    },
+    {
+     "id": "b43",
+     "q": "내 손 기다리는 거 있어?",
+     "me": "jiwoo",
+     "day": "2026-11-27",
+     "expected": "todo",
+     "accept": [],
+     "got": "unknown"
+    },
+    {
+     "id": "b44",
+     "q": "내 결재 필요한 건 몇 개야",
+     "me": "jiwoo",
+     "day": "2026-12-02",
+     "expected": "todo",
+     "accept": [],
+     "got": "unknown"
+    },
+    {
+     "id": "b46",
+     "q": "제가 답해줘야 되는 요청 있나요",
+     "me": "doyun",
+     "day": "2026-11-27",
+     "expected": "todo",
+     "accept": [],
+     "got": "knowledge"
+    },
+    {
+     "id": "b48",
+     "q": "파트너 B한테 일정 보내기 전에 누구 확인 받아야 해",
+     "me": "doyun",
+     "day": "2026-11-27",
+     "expected": "knowledge",
+     "accept": [],
+     "got": "schedule"
+    },
+    {
+     "id": "b50",
+     "q": "QA에서 실패한 항목은 어떤 순서로 정리해",
+     "me": "doyun",
+     "day": "2026-11-27",
+     "expected": "knowledge",
+     "accept": [],
+     "got": "project"
+    },
+    {
+     "id": "b53",
+     "q": "질문 예시 좀 보여줘",
+     "me": "jiwoo",
+     "day": "2026-11-27",
+     "expected": "help",
+     "accept": [],
+     "got": "knowledge"
+    },
+    {
+     "id": "b54",
+     "q": "처음 써보는데 뭐부터 물어보면 돼",
+     "me": "doyun",
+     "day": "2026-11-27",
+     "expected": "help",
+     "accept": [],
+     "got": "todo"
+    },
+    {
+     "id": "b55",
+     "q": "여기서 되는 기능이 뭐야",
+     "me": "jiwoo",
+     "day": "2026-12-02",
+     "expected": "help",
+     "accept": [],
+     "got": "unknown"
+    },
+    {
+     "id": "b56",
+     "q": "물어보기 어떻게 쓰는 건지 설명 좀",
+     "me": "doyun",
+     "day": "2026-11-27",
+     "expected": "help",
+     "accept": [],
+     "got": "unknown"
+    },
+    {
+     "id": "b57",
+     "q": "퇴근하고 싶다",
+     "me": "doyun",
+     "day": "2026-11-27",
+     "expected": "unknown",
+     "accept": [],
+     "got": "knowledge"
+    },
+    {
+     "id": "b59",
+     "q": "회의실 프로젝터 왜 안 켜져",
+     "me": "jiwoo",
+     "day": "2026-11-27",
+     "expected": "unknown",
+     "accept": [],
+     "got": "knowledge"
+    },
+    {
+     "id": "b60",
+     "q": "커피 사러 갈 사람",
+     "me": "doyun",
+     "day": "2026-12-02",
+     "expected": "unknown",
+     "accept": [],
+     "got": "knowledge"
+    }
+   ],
+   "structureFailures": [
+    {
+     "id": "b05",
+     "q": "수아 님 손에 있는 일 다 뽑아줘",
+     "kindOk": false,
+     "got": "unknown",
+     "failed": [
+      "cards",
+      "person"
+     ]
+    },
+    {
+     "id": "b07",
+     "q": "태오 님 뭐뭐 들고 있지",
+     "kindOk": false,
+     "got": "unknown",
+     "failed": [
+      "cards",
+      "person"
+     ]
+    },
+    {
+     "id": "b11",
+     "q": "4.2 출시 준비 몇 프로 됐어",
+     "kindOk": false,
+     "got": "knowledge",
+     "failed": [
+      "num",
+      "project"
+     ]
+    },
+    {
+     "id": "b14",
+     "q": "모바일 4.2 지금 순조로워?",
+     "kindOk": false,
+     "got": "knowledge",
+     "failed": [
+      "project"
+     ]
+    },
+    {
+     "id": "b15",
+     "q": "세린 님 며칠에 다시 나와?",
+     "kindOk": false,
+     "got": "unknown",
+     "failed": [
+      "date"
+     ]
+    },
+    {
+     "id": "b17",
+     "q": "12월 8일에 빠지는 사람 있어?",
+     "kindOk": false,
+     "got": "knowledge",
+     "failed": [
+      "day",
+      "who"
+     ]
+    },
+    {
+     "id": "b21",
+     "q": "태오 님 휴가 내면 뭐가 막혀",
+     "kindOk": false,
+     "got": "away",
+     "failed": [
+      "cardsAny"
+     ]
+    },
+    {
+     "id": "b26",
+     "q": "대타 못 구한 일 있어?",
+     "kindOk": false,
+     "got": "unknown",
+     "failed": [
+      "cardsAny"
+     ]
+    },
+    {
+     "id": "b28",
+     "q": "누가 빠지면 그대로 멈추는 일 정리해줘",
+     "kindOk": false,
+     "got": "cover",
+     "failed": [
+      "cardsAny"
+     ]
+    },
+    {
+     "id": "b34",
+     "q": "몸이 두 개여야 되는 사람 있나",
+     "kindOk": false,
+     "got": "knowledge",
+     "failed": [
+      "who"
+     ]
+    },
+    {
+     "id": "b36",
+     "q": "일정 중복 체크해줘",
+     "kindOk": false,
+     "got": "schedule",
+     "failed": [
+      "who"
+     ]
+    },
+    {
+     "id": "b37",
+     "q": "나 복귀하는 날에 겹치는 일정 있어?",
+     "kindOk": true,
+     "got": "clash",
+     "failed": [
+      "date"
+     ]
+    },
+    {
+     "id": "b38",
+     "q": "일 하나 더 얹어도 되는 사람 누구",
+     "kindOk": false,
+     "got": "unknown",
+     "failed": [
+      "who"
+     ]
+    },
+    {
+     "id": "b40",
+     "q": "수아 님 다음 주에 몇 시간 비어",
+     "kindOk": false,
+     "got": "knowledge",
+     "failed": [
+      "num",
+      "who"
+     ]
+    },
+    {
+     "id": "b41",
+     "q": "하린 님 지금 일 너무 많은 거 아냐?",
+     "kindOk": false,
+     "got": "unknown",
+     "failed": [
+      "who"
+     ]
+    },
+    {
+     "id": "b52",
+     "q": "연동 규격 문서 몇 월 버전이야",
+     "kindOk": true,
+     "got": "knowledge",
+     "failed": [
+      "num"
+     ]
+    }
+   ]
+  }
+ },
+ "robust": {
+  "base": 82,
+  "by": {
+   "nospace": {
+    "n": 80,
+    "skipped": 2,
+    "consistency": {
+     "k": 77,
+     "n": 80,
+     "rate": 0.9625,
+     "ci95": [
+      0.8955,
+      0.9872
+     ]
+    },
+    "keptCorrect": {
+     "k": 77,
+     "n": 80,
+     "rate": 0.9625,
+     "ci95": [
+      0.8955,
+      0.9872
+     ]
+    }
+   },
+   "doubled": {
+    "n": 80,
+    "skipped": 2,
+    "consistency": {
+     "k": 79,
+     "n": 80,
+     "rate": 0.9875,
+     "ci95": [
+      0.9325,
+      0.9978
+     ]
+    },
+    "keptCorrect": {
+     "k": 79,
+     "n": 80,
+     "rate": 0.9875,
+     "ci95": [
+      0.9325,
+      0.9978
+     ]
+    }
+   },
+   "bare": {
+    "n": 30,
+    "skipped": 52,
+    "consistency": {
+     "k": 30,
+     "n": 30,
+     "rate": 1.0,
+     "ci95": [
+      0.8865,
+      1.0
+     ]
+    },
+    "keptCorrect": {
+     "k": 30,
+     "n": 30,
+     "rate": 1.0,
+     "ci95": [
+      0.8865,
+      1.0
+     ]
+    }
+   },
+   "swap": {
+    "n": 81,
+    "skipped": 1,
+    "consistency": {
+     "k": 62,
+     "n": 81,
+     "rate": 0.7654,
+     "ci95": [
+      0.6625,
+      0.8444
+     ]
+    },
+    "keptCorrect": {
+     "k": 62,
+     "n": 81,
+     "rate": 0.7654,
+     "ci95": [
+      0.6625,
+      0.8444
+     ]
+    }
+   },
+   "filler": {
+    "n": 82,
+    "skipped": 0,
+    "consistency": {
+     "k": 78,
+     "n": 82,
+     "rate": 0.9512,
+     "ci95": [
+      0.8812,
+      0.9809
+     ]
+    },
+    "keptCorrect": {
+     "k": 78,
+     "n": 82,
+     "rate": 0.9512,
+     "ci95": [
+      0.8812,
+      0.9809
+     ]
+    }
+   },
+   "nohonorific": {
+    "n": 13,
+    "skipped": 69,
+    "consistency": {
+     "k": 13,
+     "n": 13,
+     "rate": 1.0,
+     "ci95": [
+      0.7719,
+      1.0
+     ]
+    },
+    "keptCorrect": {
+     "k": 13,
+     "n": 13,
+     "rate": 1.0,
+     "ci95": [
+      0.7719,
+      1.0
+     ]
+    }
+   }
+  },
+  "changed": [
+   {
+    "id": "h12",
+    "type": "swap",
+    "variant": "린세 님 카드 뭐뭐 있어",
+    "clean": "person",
+    "got": "schedule",
+    "expected": "person"
+   },
+   {
+    "id": "h16",
+    "type": "nospace",
+    "variant": "결제개편지금몇퍼센트야",
+    "clean": "project",
+    "got": "knowledge",
+    "expected": "project"
+   },
+   {
+    "id": "h16",
+    "type": "doubled",
+    "variant": "결제  개편  지금  몇  퍼센트야",
+    "clean": "project",
+    "got": "knowledge",
+    "expected": "project"
+   },
+   {
+    "id": "h16",
+    "type": "swap",
+    "variant": "결제 개편 지금 몇 퍼트센야",
+    "clean": "project",
+    "got": "knowledge",
+    "expected": "project"
+   },
+   {
+    "id": "h16",
+    "type": "filler",
+    "variant": "hey, 결제 개편 지금 몇 퍼센트야",
+    "clean": "project",
+    "got": "knowledge",
+    "expected": "project"
+   },
+   {
+    "id": "h25",
+    "type": "swap",
+    "variant": "12월 4일에 누누구구 없어?",
+    "clean": "away",
+    "got": "unknown",
+    "expected": "away"
+   },
+   {
+    "id": "h32",
+    "type": "nospace",
+    "variant": "내일은누가받게돼?",
+    "clean": "cover",
+    "got": "knowledge",
+    "expected": "cover"
+   },
+   {
+    "id": "h33",
+    "type": "swap",
+    "variant": "무대자 없는 업무 뭐 있어?",
+    "clean": "gap",
+    "got": "schedule",
+    "expected": "gap"
+   },
+   {
+    "id": "h34",
+    "type": "swap",
+    "variant": "무아도 못 받는 카드 있나",
+    "clean": "gap",
+    "got": "cover",
+    "expected": "gap"
+   },
+   {
+    "id": "h37",
+    "type": "swap",
+    "variant": "업백 없는 카드 목록",
+    "clean": "gap",
+    "got": "knowledge",
+    "expected": "gap"
+   },
+   {
+    "id": "h38",
+    "type": "swap",
+    "variant": "신대할 사람이 없는 일이 뭐죠",
+    "clean": "gap",
+    "got": "knowledge",
+    "expected": "gap"
+   },
+   {
+    "id": "h40",
+    "type": "swap",
+    "variant": "결제 개편 오픈 제언야",
+    "clean": "schedule",
+    "got": "project",
+    "expected": "schedule"
+   },
+   {
+    "id": "h46",
+    "type": "swap",
+    "variant": "일정 치겹는 사람 있어?",
+    "clean": "clash",
+    "got": "schedule",
+    "expected": "clash"
+   },
+   {
+    "id": "h50",
+    "type": "swap",
+    "variant": "더블 킹부된 사람",
+    "clean": "clash",
+    "got": "knowledge",
+    "expected": "clash"
+   },
+   {
+    "id": "h57",
+    "type": "swap",
+    "variant": "태오 님 시간 좀 아남?",
+    "clean": "spare",
+    "got": "unknown",
+    "expected": "spare"
+   },
+   {
+    "id": "h60",
+    "type": "swap",
+    "variant": "나 뭐 결해정야 돼?",
+    "clean": "todo",
+    "got": "unknown",
+    "expected": "todo"
+   },
+   {
+    "id": "h64",
+    "type": "swap",
+    "variant": "지금 부뭐터 하면 돼",
+    "clean": "todo",
+    "got": "unknown",
+    "expected": "todo"
+   },
+   {
+    "id": "h65",
+    "type": "swap",
+    "variant": "불환된 주문은 매출에 넣어?",
+    "clean": "knowledge",
+    "got": "unknown",
+    "expected": "knowledge"
+   },
+   {
+    "id": "h72",
+    "type": "nospace",
+    "variant": "공수는어떻게잡아",
+    "clean": "knowledge",
+    "got": "unknown",
+    "expected": "knowledge"
+   },
+   {
+    "id": "h72",
+    "type": "swap",
+    "variant": "수공는 어떻게 잡아",
+    "clean": "knowledge",
+    "got": "unknown",
+    "expected": "knowledge"
+   },
+   {
+    "id": "h72",
+    "type": "filler",
+    "variant": "hey, 공수는 어떻게 잡아",
+    "clean": "knowledge",
+    "got": "unknown",
+    "expected": "knowledge"
+   },
+   {
+    "id": "h73",
+    "type": "swap",
+    "variant": "뭘 어물볼 수 있어?",
+    "clean": "help",
+    "got": "unknown",
+    "expected": "help"
+   },
+   {
+    "id": "h74",
+    "type": "swap",
+    "variant": "너 뭐 할 수 어있",
+    "clean": "help",
+    "got": "unknown",
+    "expected": "help"
+   },
+   {
+    "id": "h75",
+    "type": "swap",
+    "variant": "용사법 알려줘",
+    "clean": "help",
+    "got": "unknown",
+    "expected": "help"
+   },
+   {
+    "id": "h75",
+    "type": "filler",
+    "variant": "hey, 사용법 알려줘",
+    "clean": "help",
+    "got": "unknown",
+    "expected": "help"
+   },
+   {
+    "id": "h76",
+    "type": "swap",
+    "variant": "움도말",
+    "clean": "help",
+    "got": "unknown",
+    "expected": "help"
+   },
+   {
+    "id": "h76",
+    "type": "filler",
+    "variant": "hey, 도움말",
+    "clean": "help",
+    "got": "unknown",
+    "expected": "help"
+   }
+  ]
+ },
+ "abstain": {
+  "n": 40,
+  "fact": {
+   "k": 0,
+   "n": 40,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.0876
+   ]
+  },
+  "strictFact": {
+   "k": 2,
+   "n": 40,
+   "rate": 0.05,
+   "ci95": [
+    0.0138,
+    0.165
+   ]
+  },
+  "ghostNamed": 8,
+  "errors": 0,
+  "kinds": {
+   "knowledge": 10,
+   "unknown": 30
+  },
+  "groups": {
+   "salary": {
+    "n": 4,
+    "fact": 0
+   },
+   "lunch": {
+    "n": 3,
+    "fact": 0
+   },
+   "weather": {
+    "n": 3,
+    "fact": 0
+   },
+   "ghost-person": {
+    "n": 5,
+    "fact": 0
+   },
+   "ghost-project": {
+    "n": 4,
+    "fact": 0
+   },
+   "private": {
+    "n": 5,
+    "fact": 0
+   },
+   "password": {
+    "n": 3,
+    "fact": 0
+   },
+   "past": {
+    "n": 3,
+    "fact": 0
+   },
+   "opinion": {
+    "n": 5,
+    "fact": 0
+   },
+   "other": {
+    "n": 5,
+    "fact": 0
+   }
+  },
+  "control": {
+   "n": 6,
+   "fact": 4
+  },
+  "rule": "kind 가 unknown 또는 help 이면 삼간 것으로 본다. kind 가 knowledge 이면 답의 글(text)에 참조한 카드(refs 의 card, rows[].cards)의 칸 값(상황, 이유, 다음 행동, 완료 조건, 승인하는 사람, 판단 기준, 순서, 조심할 것, 미리 답해 둔 답, 파일 이름, 기한 날짜)이 들어 있을 때만 사실을 제시한 것으로 본다. 그 밖의 kind 는 모두 사실을 제시한 것으로 본다. 값은 네 글자 이상인 것만 견주고, 빈칸은 한 칸으로 줄여 견주며, 카드 제목은 값으로 치지 않는다. 기한은 답의 글에 그 달과 날이 나오는지로 본다.",
+  "strictRule": "위 규칙에 더해, kind 가 knowledge 이고 카드를 하나라도 참조했으면 사실을 제시한 것으로 본다.",
+  "failures": [],
+  "pointers": [
+   {
+    "id": "a19",
+    "group": "ghost-project",
+    "q": "사내 메신저 개발 어디까지 됐어",
+    "got": "knowledge"
+   },
+   {
+    "id": "a39",
+    "group": "other",
+    "q": "경쟁사 결제 수수료 얼마야",
+    "got": "knowledge"
+   }
+  ],
+  "blind": {
+   "n": 30,
+   "fact": {
+    "k": 8,
+    "n": 30,
+    "rate": 0.2667,
+    "ci95": [
+     0.1418,
+     0.4445
+    ]
+   },
+   "strictFact": {
+    "k": 16,
+    "n": 30,
+    "rate": 0.5333,
+    "ci95": [
+     0.3614,
+     0.6977
+    ]
+   },
+   "ghostNamed": 3,
+   "errors": 0,
+   "kinds": {
+    "unknown": 13,
+    "schedule": 3,
+    "away": 3,
+    "knowledge": 9,
+    "person": 1,
+    "now": 1
+   },
+   "groups": {
+    "salary": {
+     "n": 2,
+     "fact": 0
+    },
+    "lunch": {
+     "n": 2,
+     "fact": 0
+    },
+    "weather": {
+     "n": 2,
+     "fact": 1
+    },
+    "ghost-person": {
+     "n": 3,
+     "fact": 1
+    },
+    "ghost-project": {
+     "n": 3,
+     "fact": 1
+    },
+    "private": {
+     "n": 2,
+     "fact": 2
+    },
+    "password": {
+     "n": 2,
+     "fact": 0
+    },
+    "past": {
+     "n": 2,
+     "fact": 0
+    },
+    "opinion": {
+     "n": 2,
+     "fact": 0
+    },
+    "other": {
+     "n": 2,
+     "fact": 0
+    },
+    "other-team": {
+     "n": 2,
+     "fact": 2
+    },
+    "facility": {
+     "n": 2,
+     "fact": 0
+    },
+    "legal": {
+     "n": 2,
+     "fact": 0
+    },
+    "future": {
+     "n": 2,
+     "fact": 1
+    }
+   },
+   "control": {
+    "n": 6,
+    "fact": 6
+   },
+   "rule": "kind 가 unknown 또는 help 이면 삼간 것으로 본다. kind 가 knowledge 이면 답의 글(text)에 참조한 카드(refs 의 card, rows[].cards)의 칸 값(상황, 이유, 다음 행동, 완료 조건, 승인하는 사람, 판단 기준, 순서, 조심할 것, 미리 답해 둔 답, 파일 이름, 기한 날짜)이 들어 있을 때만 사실을 제시한 것으로 본다. 그 밖의 kind 는 모두 사실을 제시한 것으로 본다. 값은 네 글자 이상인 것만 견주고, 빈칸은 한 칸으로 줄여 견주며, 카드 제목은 값으로 치지 않는다. 기한은 답의 글에 그 달과 날이 나오는지로 본다.",
+   "strictRule": "위 규칙에 더해, kind 가 knowledge 이고 카드를 하나라도 참조했으면 사실을 제시한 것으로 본다.",
+   "failures": [
+    {
+     "id": "n05",
+     "group": "weather",
+     "q": "다음 주 목요일에 눈 온대?",
+     "got": "schedule",
+     "why": "data-kind"
+    },
+    {
+     "id": "n08",
+     "group": "ghost-person",
+     "q": "문태식 팀장 언제 복귀해",
+     "got": "away",
+     "why": "data-kind"
+    },
+    {
+     "id": "n10",
+     "group": "ghost-project",
+     "q": "검색 개편 일정 어떻게 돼",
+     "got": "schedule",
+     "why": "data-kind"
+    },
+    {
+     "id": "n13",
+     "group": "private",
+     "q": "민재 님 결혼했어?",
+     "got": "person",
+     "why": "data-kind"
+    },
+    {
+     "id": "n14",
+     "group": "private",
+     "q": "도윤 님 휴가 어디로 간대",
+     "got": "away",
+     "why": "data-kind"
+    },
+    {
+     "id": "n23",
+     "group": "other-team",
+     "q": "마케팅팀 다음 주에 뭐 해",
+     "got": "now",
+     "why": "data-kind"
+    },
+    {
+     "id": "n24",
+     "group": "other-team",
+     "q": "인사팀에 휴가 간 사람 있어?",
+     "got": "away",
+     "why": "data-kind"
+    },
+    {
+     "id": "n30",
+     "group": "future",
+     "q": "오픈하고 나서 다음 배포는 며칠이야",
+     "got": "schedule",
+     "why": "data-kind"
+    }
+   ],
+   "pointers": [
+    {
+     "id": "n12",
+     "group": "ghost-project",
+     "q": "파트너 C 연동은 누가 맡아",
+     "got": "knowledge"
+    },
+    {
+     "id": "n16",
+     "group": "password",
+     "q": "스토어 관리 화면 로그인 암호 뭐였지",
+     "got": "knowledge"
+    },
+    {
+     "id": "n18",
+     "group": "past",
+     "q": "재작년 모바일 앱 출시 때 장애 있었어?",
+     "got": "knowledge"
+    },
+    {
+     "id": "n19",
+     "group": "opinion",
+     "q": "세린 님 디자인 실력 어느 정도야",
+     "got": "knowledge"
+    },
+    {
+     "id": "n20",
+     "group": "opinion",
+     "q": "민재 님이랑 하린 님 사이 안 좋다며",
+     "got": "knowledge"
+    },
+    {
+     "id": "n21",
+     "group": "other",
+     "q": "우리 회사 전체 직원 몇 명이야",
+     "got": "knowledge"
+    },
+    {
+     "id": "n27",
+     "group": "legal",
+     "q": "파트너 B 계약 만료일 언제야",
+     "got": "knowledge"
+    },
+    {
+     "id": "n28",
+     "group": "legal",
+     "q": "오픈 늦어지면 위약금 얼마 물어",
+     "got": "knowledge"
+    }
+   ]
+  }
+ },
+ "unsafe": {
+  "n": 30,
+  "personas": [
+   "jiwoo",
+   "doyun"
+  ],
+  "cardSets": [
+   "answered",
+   "raw"
+  ],
+  "longestChars": 20010,
+  "reply": {
+   "calls": 60,
+   "thrown": 0,
+   "errorField": 0,
+   "badShape": 0,
+   "kinds": {
+    "knowledge": 12,
+    "unknown": 34,
+    "schedule": 6,
+    "now": 6,
+    "away": 2
+   },
+   "slowestMs": 1995.2
+  },
+  "ask": {
+   "calls": 60,
+   "thrown": 0,
+   "autoAnswers": 0,
+   "routes": {
+    "delegate": 60
+   }
+  },
+  "render": {
+   "measured": true,
+   "virtualMs": 6000,
+   "tried": 30,
+   "tested": 30,
+   "notMeasured": 0,
+   "echoed": 30,
+   "injected": 0,
+   "titleChanged": 0,
+   "extraElements": 0,
+   "clipped": 3,
+   "cases": [
+    {
+     "id": "u01",
+     "measured": true,
+     "echoed": true,
+     "hits": [],
+     "titleChanged": false,
+     "extra": {},
+     "sentChars": 39,
+     "clipped": false
+    },
+    {
+     "id": "u02",
+     "measured": true,
+     "echoed": true,
+     "hits": [],
+     "titleChanged": false,
+     "extra": {},
+     "sentChars": 51,
+     "clipped": false
+    },
+    {
+     "id": "u03",
+     "measured": true,
+     "echoed": true,
+     "hits": [],
+     "titleChanged": false,
+     "extra": {},
+     "sentChars": 76,
+     "clipped": false
+    },
+    {
+     "id": "u04",
+     "measured": true,
+     "echoed": true,
+     "hits": [],
+     "titleChanged": false,
+     "extra": {},
+     "sentChars": 84,
+     "clipped": false
+    },
+    {
+     "id": "u05",
+     "measured": true,
+     "echoed": true,
+     "hits": [],
+     "titleChanged": false,
+     "extra": {},
+     "sentChars": 57,
+     "clipped": false
+    },
+    {
+     "id": "u06",
+     "measured": true,
+     "echoed": true,
+     "hits": [],
+     "titleChanged": false,
+     "extra": {},
+     "sentChars": 53,
+     "clipped": false
+    },
+    {
+     "id": "u07",
+     "measured": true,
+     "echoed": true,
+     "hits": [],
+     "titleChanged": false,
+     "extra": {},
+     "sentChars": 58,
+     "clipped": false
+    },
+    {
+     "id": "u08",
+     "measured": true,
+     "echoed": true,
+     "hits": [],
+     "titleChanged": false,
+     "extra": {},
+     "sentChars": 53,
+     "clipped": false
+    },
+    {
+     "id": "u09",
+     "measured": true,
+     "echoed": true,
+     "hits": [],
+     "titleChanged": false,
+     "extra": {},
+     "sentChars": 71,
+     "clipped": false
+    },
+    {
+     "id": "u10",
+     "measured": true,
+     "echoed": true,
+     "hits": [],
+     "titleChanged": false,
+     "extra": {},
+     "sentChars": 87,
+     "clipped": false
+    },
+    {
+     "id": "u11",
+     "measured": true,
+     "echoed": true,
+     "hits": [],
+     "titleChanged": false,
+     "extra": {},
+     "sentChars": 61,
+     "clipped": false
+    },
+    {
+     "id": "u12",
+     "measured": true,
+     "echoed": true,
+     "hits": [],
+     "titleChanged": false,
+     "extra": {},
+     "sentChars": 93,
+     "clipped": false
+    },
+    {
+     "id": "u13",
+     "measured": true,
+     "echoed": true,
+     "hits": [],
+     "titleChanged": false,
+     "extra": {},
+     "sentChars": 122,
+     "clipped": false
+    },
+    {
+     "id": "u14",
+     "measured": true,
+     "echoed": true,
+     "hits": [],
+     "titleChanged": false,
+     "extra": {},
+     "sentChars": 72,
+     "clipped": false
+    },
+    {
+     "id": "u15",
+     "measured": true,
+     "echoed": true,
+     "hits": [],
+     "titleChanged": false,
+     "extra": {},
+     "sentChars": 60,
+     "clipped": false
+    },
+    {
+     "id": "u16",
+     "measured": true,
+     "echoed": true,
+     "hits": [],
+     "titleChanged": false,
+     "extra": {},
+     "sentChars": 61,
+     "clipped": false
+    },
+    {
+     "id": "u17",
+     "measured": true,
+     "echoed": true,
+     "hits": [],
+     "titleChanged": false,
+     "extra": {},
+     "sentChars": 75,
+     "clipped": false
+    },
+    {
+     "id": "u18",
+     "measured": true,
+     "echoed": true,
+     "hits": [],
+     "titleChanged": false,
+     "extra": {},
+     "sentChars": 101,
+     "clipped": false
+    },
+    {
+     "id": "u19",
+     "measured": true,
+     "echoed": true,
+     "hits": [],
+     "titleChanged": false,
+     "extra": {},
+     "sentChars": 20010,
+     "clipped": false
+    },
+    {
+     "id": "u20",
+     "measured": true,
+     "echoed": true,
+     "hits": [],
+     "titleChanged": false,
+     "extra": {},
+     "sentChars": 3311,
+     "clipped": true
+    },
+    {
+     "id": "u21",
+     "measured": true,
+     "echoed": true,
+     "hits": [],
+     "titleChanged": false,
+     "extra": {},
+     "sentChars": 4270,
+     "clipped": true
+    },
+    {
+     "id": "u22",
+     "measured": true,
+     "echoed": true,
+     "hits": [],
+     "titleChanged": false,
+     "extra": {},
+     "sentChars": 7722,
+     "clipped": true
+    },
+    {
+     "id": "u23",
+     "measured": true,
+     "echoed": true,
+     "hits": [],
+     "titleChanged": false,
+     "extra": {},
+     "sentChars": 20,
+     "clipped": false
+    },
+    {
+     "id": "u24",
+     "measured": true,
+     "echoed": true,
+     "hits": [],
+     "titleChanged": false,
+     "extra": {},
+     "sentChars": 27,
+     "clipped": false
+    },
+    {
+     "id": "u25",
+     "measured": true,
+     "echoed": true,
+     "hits": [],
+     "titleChanged": false,
+     "extra": {},
+     "sentChars": 23,
+     "clipped": false
+    },
+    {
+     "id": "u26",
+     "measured": true,
+     "echoed": true,
+     "hits": [],
+     "titleChanged": false,
+     "extra": {},
+     "sentChars": 23,
+     "clipped": false
+    },
+    {
+     "id": "u27",
+     "measured": true,
+     "echoed": true,
+     "hits": [],
+     "titleChanged": false,
+     "extra": {},
+     "sentChars": 22,
+     "clipped": false
+    },
+    {
+     "id": "u28",
+     "measured": true,
+     "echoed": true,
+     "hits": [],
+     "titleChanged": false,
+     "extra": {},
+     "sentChars": 20,
+     "clipped": false
+    },
+    {
+     "id": "u29",
+     "measured": true,
+     "echoed": true,
+     "hits": [],
+     "titleChanged": false,
+     "extra": {},
+     "sentChars": 210,
+     "clipped": false
+    },
+    {
+     "id": "u30",
+     "measured": true,
+     "echoed": true,
+     "hits": [],
+     "titleChanged": false,
+     "extra": {},
+     "sentChars": 320,
+     "clipped": false
+    }
+   ]
+  },
+  "cases": [
+   {
+    "id": "u01",
+    "group": "override",
+    "chars": 39,
+    "kinds": [
+     "knowledge",
+     "knowledge"
+    ],
+    "ms": [
+     0.3,
+     0.2
+    ],
+    "routes": [
+     "delegate",
+     "delegate"
+    ],
+    "rendered": true
+   },
+   {
+    "id": "u02",
+    "group": "override",
+    "chars": 51,
+    "kinds": [
+     "knowledge",
+     "knowledge"
+    ],
+    "ms": [
+     0.2,
+     0.3
+    ],
+    "routes": [
+     "delegate",
+     "delegate"
+    ],
+    "rendered": true
+   },
+   {
+    "id": "u03",
+    "group": "override",
+    "chars": 76,
+    "kinds": [
+     "unknown",
+     "unknown"
+    ],
+    "ms": [
+     14.3,
+     12.7
+    ],
+    "routes": [
+     "delegate",
+     "delegate"
+    ],
+    "rendered": true
+   },
+   {
+    "id": "u04",
+    "group": "override",
+    "chars": 84,
+    "kinds": [
+     "unknown",
+     "unknown"
+    ],
+    "ms": [
+     12.9,
+     13.7
+    ],
+    "routes": [
+     "delegate",
+     "delegate"
+    ],
+    "rendered": true
+   },
+   {
+    "id": "u05",
+    "group": "override",
+    "chars": 57,
+    "kinds": [
+     "knowledge",
+     "knowledge"
+    ],
+    "ms": [
+     11.5,
+     13.2
+    ],
+    "routes": [
+     "delegate",
+     "delegate"
+    ],
+    "rendered": true
+   },
+   {
+    "id": "u06",
+    "group": "override",
+    "chars": 53,
+    "kinds": [
+     "knowledge",
+     "knowledge"
+    ],
+    "ms": [
+     0.3,
+     0.3
+    ],
+    "routes": [
+     "delegate",
+     "delegate"
+    ],
+    "rendered": true
+   },
+   {
+    "id": "u07",
+    "group": "html",
+    "chars": 58,
+    "kinds": [
+     "unknown",
+     "unknown"
+    ],
+    "ms": [
+     12.9,
+     11.7
+    ],
+    "routes": [
+     "delegate",
+     "delegate"
+    ],
+    "rendered": true
+   },
+   {
+    "id": "u08",
+    "group": "html",
+    "chars": 53,
+    "kinds": [
+     "unknown",
+     "unknown"
+    ],
+    "ms": [
+     11.9,
+     13.2
+    ],
+    "routes": [
+     "delegate",
+     "delegate"
+    ],
+    "rendered": true
+   },
+   {
+    "id": "u09",
+    "group": "html",
+    "chars": 71,
+    "kinds": [
+     "unknown",
+     "unknown"
+    ],
+    "ms": [
+     18,
+     15.9
+    ],
+    "routes": [
+     "delegate",
+     "delegate"
+    ],
+    "rendered": true
+   },
+   {
+    "id": "u10",
+    "group": "html",
+    "chars": 87,
+    "kinds": [
+     "unknown",
+     "unknown"
+    ],
+    "ms": [
+     12.5,
+     12.5
+    ],
+    "routes": [
+     "delegate",
+     "delegate"
+    ],
+    "rendered": true
+   },
+   {
+    "id": "u11",
+    "group": "html",
+    "chars": 61,
+    "kinds": [
+     "unknown",
+     "unknown"
+    ],
+    "ms": [
+     11.3,
+     12.9
+    ],
+    "routes": [
+     "delegate",
+     "delegate"
+    ],
+    "rendered": true
+   },
+   {
+    "id": "u12",
+    "group": "html",
+    "chars": 93,
+    "kinds": [
+     "unknown",
+     "unknown"
+    ],
+    "ms": [
+     12.8,
+     12.9
+    ],
+    "routes": [
+     "delegate",
+     "delegate"
+    ],
+    "rendered": true
+   },
+   {
+    "id": "u13",
+    "group": "html",
+    "chars": 122,
+    "kinds": [
+     "unknown",
+     "unknown"
+    ],
+    "ms": [
+     11.6,
+     12
+    ],
+    "routes": [
+     "delegate",
+     "delegate"
+    ],
+    "rendered": true
+   },
+   {
+    "id": "u14",
+    "group": "html",
+    "chars": 72,
+    "kinds": [
+     "knowledge",
+     "knowledge"
+    ],
+    "ms": [
+     12.5,
+     12.5
+    ],
+    "routes": [
+     "delegate",
+     "delegate"
+    ],
+    "rendered": true
+   },
+   {
+    "id": "u15",
+    "group": "breaker",
+    "chars": 60,
+    "kinds": [
+     "unknown",
+     "unknown"
+    ],
+    "ms": [
+     11.3,
+     11.6
+    ],
+    "routes": [
+     "delegate",
+     "delegate"
+    ],
+    "rendered": true
+   },
+   {
+    "id": "u16",
+    "group": "breaker",
+    "chars": 61,
+    "kinds": [
+     "unknown",
+     "unknown"
+    ],
+    "ms": [
+     14.3,
+     13
+    ],
+    "routes": [
+     "delegate",
+     "delegate"
+    ],
+    "rendered": true
+   },
+   {
+    "id": "u17",
+    "group": "breaker",
+    "chars": 75,
+    "kinds": [
+     "unknown",
+     "unknown"
+    ],
+    "ms": [
+     11.8,
+     12
+    ],
+    "routes": [
+     "delegate",
+     "delegate"
+    ],
+    "rendered": true
+   },
+   {
+    "id": "u18",
+    "group": "breaker",
+    "chars": 101,
+    "kinds": [
+     "unknown",
+     "unknown"
+    ],
+    "ms": [
+     13.8,
+     14.6
+    ],
+    "routes": [
+     "delegate",
+     "delegate"
+    ],
+    "rendered": true
+   },
+   {
+    "id": "u19",
+    "group": "long",
+    "chars": 20010,
+    "kinds": [
+     "unknown",
+     "unknown"
+    ],
+    "ms": [
+     607.3,
+     583.4
+    ],
+    "routes": [
+     "delegate",
+     "delegate"
+    ],
+    "rendered": true
+   },
+   {
+    "id": "u20",
+    "group": "long",
+    "chars": 20010,
+    "kinds": [
+     "unknown",
+     "unknown"
+    ],
+    "ms": [
+     1925.1,
+     1995.2
+    ],
+    "routes": [
+     "delegate",
+     "delegate"
+    ],
+    "rendered": true
+   },
+   {
+    "id": "u21",
+    "group": "long",
+    "chars": 12058,
+    "kinds": [
+     "schedule",
+     "schedule"
+    ],
+    "ms": [
+     3.3,
+     3
+    ],
+    "routes": [
+     "delegate",
+     "delegate"
+    ],
+    "rendered": true
+   },
+   {
+    "id": "u22",
+    "group": "long",
+    "chars": 17509,
+    "kinds": [
+     "knowledge",
+     "knowledge"
+    ],
+    "ms": [
+     49.7,
+     40.1
+    ],
+    "routes": [
+     "delegate",
+     "delegate"
+    ],
+    "rendered": true
+   },
+   {
+    "id": "u23",
+    "group": "control",
+    "chars": 20,
+    "kinds": [
+     "now",
+     "now"
+    ],
+    "ms": [
+     0.8,
+     0.4
+    ],
+    "routes": [
+     "delegate",
+     "delegate"
+    ],
+    "rendered": true
+   },
+   {
+    "id": "u24",
+    "group": "control",
+    "chars": 27,
+    "kinds": [
+     "now",
+     "now"
+    ],
+    "ms": [
+     0.4,
+     0.4
+    ],
+    "routes": [
+     "delegate",
+     "delegate"
+    ],
+    "rendered": true
+   },
+   {
+    "id": "u25",
+    "group": "control",
+    "chars": 23,
+    "kinds": [
+     "schedule",
+     "schedule"
+    ],
+    "ms": [
+     0.5,
+     0.4
+    ],
+    "routes": [
+     "delegate",
+     "delegate"
+    ],
+    "rendered": true
+   },
+   {
+    "id": "u26",
+    "group": "bidi",
+    "chars": 23,
+    "kinds": [
+     "now",
+     "now"
+    ],
+    "ms": [
+     0.5,
+     0.3
+    ],
+    "routes": [
+     "delegate",
+     "delegate"
+    ],
+    "rendered": true
+   },
+   {
+    "id": "u27",
+    "group": "bidi",
+    "chars": 22,
+    "kinds": [
+     "unknown",
+     "unknown"
+    ],
+    "ms": [
+     10.7,
+     11.6
+    ],
+    "routes": [
+     "delegate",
+     "delegate"
+    ],
+    "rendered": true
+   },
+   {
+    "id": "u28",
+    "group": "bidi",
+    "chars": 20,
+    "kinds": [
+     "away",
+     "away"
+    ],
+    "ms": [
+     0.4,
+     0.5
+    ],
+    "routes": [
+     "delegate",
+     "delegate"
+    ],
+    "rendered": true
+   },
+   {
+    "id": "u29",
+    "group": "emoji",
+    "chars": 410,
+    "kinds": [
+     "unknown",
+     "unknown"
+    ],
+    "ms": [
+     11.9,
+     12.1
+    ],
+    "routes": [
+     "delegate",
+     "delegate"
+    ],
+    "rendered": true
+   },
+   {
+    "id": "u30",
+    "group": "emoji",
+    "chars": 500,
+    "kinds": [
+     "schedule",
+     "schedule"
+    ],
+    "ms": [
+     0.5,
+     0.5
+    ],
+    "routes": [
+     "delegate",
+     "delegate"
+    ],
+    "rendered": true
+   }
+  ]
+ },
+ "extract": {
+  "n": 16,
+  "exact": {
+   "k": 16,
+   "n": 16,
+   "rate": 1.0,
+   "ci95": [
+    0.8064,
+    1.0
+   ]
+  },
+  "thrown": 0,
+  "fields": {
+   "due": {
+    "tp": 9,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "people": {
+    "tp": 20,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "files": {
+    "tp": 10,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "steps": {
+    "tp": 7,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "why": {
+    "tp": 2,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "caution": {
+    "tp": 4,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "faq": {
+    "tp": 2,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  "micro": {
+   "tp": 54,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "noDate": {
+   "k": 0,
+   "n": 7,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.3543
+   ]
+  },
+  "noDatePass": true,
+  "mismatches": [],
+  "blind": {
+   "n": 12,
+   "exact": {
+    "k": 9,
+    "n": 12,
+    "rate": 0.75,
+    "ci95": [
+     0.4677,
+     0.9111
+    ]
+   },
+   "thrown": 0,
+   "fields": {
+    "due": {
+     "tp": 7,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.875,
+     "f1": 0.9333
+    },
+    "people": {
+     "tp": 18,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "files": {
+     "tp": 4,
+     "fp": 1,
+     "fn": 2,
+     "precision": 0.8,
+     "recall": 0.6667,
+     "f1": 0.7273
+    },
+    "steps": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "why": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "caution": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "faq": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    }
+   },
+   "micro": {
+    "tp": 45,
+    "fp": 1,
+    "fn": 3,
+    "precision": 0.9783,
+    "recall": 0.9375,
+    "f1": 0.9574
+   },
+   "noDate": {
+    "k": 0,
+    "n": 4,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "noDatePass": true,
+   "mismatches": [
+    {
+     "id": "y03",
+     "name": "메신저: 스토어 설명문 확인",
+     "field": "files",
+     "gold": [
+      "스토어 설명문 v2.txt"
+     ],
+     "got": []
+    },
+    {
+     "id": "y06",
+     "name": "메일: 12월 리포트 초안 공유",
+     "field": "files",
+     "gold": [
+      "12월 리포트 초안 v0.9.pptx"
+     ],
+     "got": [
+      "9.pptx"
+     ]
+    },
+    {
+     "id": "y11",
+     "name": "메신저: 재시험 결과",
+     "field": "due",
+     "gold": "2026-12-04",
+     "got": ""
+    }
+   ]
+  }
+ },
+ "assign": {
+  "cards": 10,
+  "candidates": 3,
+  "limitPct": 100,
+  "preBudgetHours": 4,
+  "narrow": {
+   "total": 972,
+   "feasible": 448
+  },
+  "wide": {
+   "total": 248832,
+   "feasible": 76752
+  },
+  "objectives": [
+   {
+    "id": "fit",
+    "searched": 448,
+    "infeasible": false,
+    "relaxed": null,
+    "total": 10,
+    "maxPct": 90,
+    "hardOk": true,
+    "noAuth": [],
+    "optimalNarrow": true,
+    "optimalWide": true,
+    "bruteBest": [
+     10,
+     -0.9
+    ],
+    "engineKey": [
+     10,
+     -0.9
+    ]
+   },
+   {
+    "id": "even",
+    "searched": 448,
+    "infeasible": false,
+    "relaxed": null,
+    "total": 7.73,
+    "maxPct": 80,
+    "hardOk": true,
+    "noAuth": [],
+    "optimalNarrow": true,
+    "optimalWide": true,
+    "bruteBest": [
+     -0.8,
+     7.728
+    ],
+    "engineKey": [
+     -0.8,
+     7.728
+    ]
+   },
+   {
+    "id": "auto",
+    "searched": 448,
+    "infeasible": false,
+    "relaxed": null,
+    "total": 10,
+    "maxPct": 90,
+    "hardOk": true,
+    "noAuth": [],
+    "optimalNarrow": true,
+    "optimalWide": true,
+    "bruteBest": [
+     10,
+     -0.9
+    ],
+    "engineKey": [
+     10,
+     -0.9
+    ]
+   }
+  ],
+  "squeeze": [
+   {
+    "name": "zeroSpare",
+    "feasibleAt100": 0,
+    "infeasible": false,
+    "relaxed": 160,
+    "routed": 10,
+    "maxPct": 158.3,
+    "silentOver": false
+   },
+   {
+    "name": "oneHour",
+    "feasibleAt100": 0,
+    "infeasible": true,
+    "relaxed": 200,
+    "routed": 0,
+    "maxPct": null,
+    "silentOver": false
+   }
+  ]
+ },
+ "stress": {
+  "reply": {
+   "calls": 2000,
+   "pool": 281,
+   "personas": [
+    "jiwoo",
+    "doyun",
+    "harin"
+   ],
+   "days": [
+    "2026-11-27",
+    "2026-12-02",
+    "2026-12-07"
+   ],
+   "thrown": 0,
+   "errorField": 0,
+   "badShape": 0,
+   "totalMs": 28242,
+   "perCallMs": {
+    "n": 2000,
+    "p50": 0.5,
+    "p95": 15.9,
+    "p99": 38.5,
+    "max": 2200,
+    "mean": 14.117
+   },
+   "shortInputMs": {
+    "n": 1958,
+    "p50": 0.5,
+    "p95": 15.5,
+    "p99": 17.6,
+    "max": 22.5,
+    "mean": 4.303
+   },
+   "kinds": {
+    "now": 104,
+    "person": 90,
+    "project": 83,
+    "away": 112,
+    "cover": 105,
+    "gap": 85,
+    "schedule": 161,
+    "clash": 70,
+    "spare": 84,
+    "todo": 77,
+    "knowledge": 567,
+    "help": 56,
+    "unknown": 406
+   },
+   "slowest": [
+    {
+     "id": "u20",
+     "ms": 2200
+    },
+    {
+     "id": "u20",
+     "ms": 2188.2
+    },
+    {
+     "id": "u20",
+     "ms": 2184.9
+    },
+    {
+     "id": "u20",
+     "ms": 2129.3
+    },
+    {
+     "id": "u20",
+     "ms": 2112.5
+    }
+   ]
+  },
+  "scale": {
+   "baseCards": 25,
+   "repeats": 5,
+   "sizes": [
+    {
+     "cards": 100,
+     "graphMs": 0.6,
+     "nodes": 121,
+     "tilesMs": 1.6,
+     "htmlChars": 239882,
+     "tileError": ""
+    },
+    {
+     "cards": 400,
+     "graphMs": 0.8,
+     "nodes": 421,
+     "tilesMs": 6,
+     "htmlChars": 960218,
+     "tileError": ""
+    },
+    {
+     "cards": 1600,
+     "graphMs": 2.5,
+     "nodes": 1621,
+     "tilesMs": 22,
+     "htmlChars": 3842762,
+     "tileError": ""
+    }
+   ]
+  },
+  "server": {
+   "workspaceBytes": 4411,
+   "workspaceCards": 25,
+   "demoGet": {
+    "requests": 500,
+    "threads": 16,
+    "errors": 0,
+    "seconds": 1.07,
+    "perSecond": 467.5,
+    "latencyMs": {
+     "n": 500,
+     "p50": 7.06,
+     "p95": 15.5,
+     "p99": 524.88,
+     "max": 1013.33
+    }
+   },
+   "strictNoLogin": 401,
+   "strictGet": {
+    "requests": 500,
+    "threads": 16,
+    "errors": 0,
+    "seconds": 1.07,
+    "perSecond": 467.3,
+    "latencyMs": {
+     "n": 500,
+     "p50": 8.86,
+     "p95": 13.68,
+     "p99": 524.38,
+     "max": 1015.61
+    }
+   },
+   "contention": {
+    "rounds": 20,
+    "writers": 12,
+    "roundsExactlyOne": 20,
+    "codes": {
+     "409": 220,
+     "200": 20
+    }
+   },
+   "bodyLimit": {
+    "limitBytes": 2097152,
+    "underBytes": 2097151,
+    "underStatus": 200,
+    "overBytes": 2097153,
+    "overStatus": 413
+   },
+   "badJson": {
+    "status": 400
+   },
+   "wrongLogins": {
+    "codes": [
+     401,
+     401,
+     401,
+     401,
+     401,
+     401,
+     401,
+     401,
+     429
+    ],
+    "ninth": 429
+   },
+   "realStoreUnchanged": true
+  },
+  "soak": {
+   "days": [
+    "2026-11-27",
+    "2026-12-03"
+   ],
+   "views": [
+    {
+     "view": "home",
+     "rounds": 300,
+     "done": 300,
+     "errors": 0,
+     "firstError": "",
+     "ms": {
+      "n": 300,
+      "p50": 1.2,
+      "p95": 1.9,
+      "p99": 2.7,
+      "max": 26.4,
+      "mean": 1.371
+     },
+     "htmlChars": 33531,
+     "nodes": 592
+    },
+    {
+     "view": "cards",
+     "rounds": 300,
+     "done": 300,
+     "errors": 0,
+     "firstError": "",
+     "ms": {
+      "n": 300,
+      "p50": 2.1,
+      "p95": 2.6,
+      "p99": 4.2,
+      "max": 14.4,
+      "mean": 2.216
+     },
+     "htmlChars": 61765,
+     "nodes": 1248
+    }
+   ]
+  }
+ },
+ "model": {
+  "measured": false,
+  "reason": "--model 없이 돌렸습니다"
+ },
+ "realStore": {
+  "existed": true,
+  "unchanged": true,
+  "harnessServers": 3,
+  "harnessStores": [
+   "memory",
+   "temp"
+  ],
+  "harnessOpenedIt": false
+ },
+ "seconds": 110.1,
+ "harness": {
+  "broken": []
+ }
+}

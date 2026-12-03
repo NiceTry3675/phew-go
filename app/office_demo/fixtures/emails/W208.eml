@@ -1,0 +1,17 @@
+From: =?utf-8?b?7Iug7J6s7JuQ?= <jaewon@skala.example>
+To: =?utf-8?b?7KGw7J2A7ISc?= <eunseo@skala.example>, =?utf-8?b?7Jyk7LGE7JuQ?= <chaewon@skala.example>
+Cc: =?utf-8?b?7LWc7Zic7KeE?= <hyejin@skala.example>
+Subject: =?utf-8?b?6riI7JWhIOyJvO2RnCDsnoXroKXqs7wg67mIIOyeheugpeydmCDsoIDsnqUg7LCo7J20?=
+Date: Fri, 27 Nov 2026 13:14:00 +0900
+Message-ID: <w208@mail.skala.example>
+X-Synthetic-Data: true
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+149,600처럼 쉼표를 넣은 금액을 숫자로 변환하는 경로를 확인 중입니다. 공백 입력을 같은 변환 함수에 넣으면 0으로 바뀌는 문제가 있어 별도 검증이 필요합니다.
+0원, 빈 값, 숫자가 아닌 값은 서로 다릅니다. 저장 전에 필수 입력과 금액 형식을 순서대로 확인하겠습니다.
+
+관련 현재 문서: DOC-BR01, DOC-BR04
+
+[가상 업무 기록]
